@@ -63,7 +63,178 @@
       "transcription_status": "done",
       "yt_id": "tBwb-lY0avY",
       "sha256": "793ef7da2f35dd96656f1fd3ff6729890d1419c4281dabb59468ad38d4769297",
-      "duration_s": 96.883
+      "duration_s": 96.883,
+      "visual_attempts": 1,
+      "visual_description": "A series of frames from an outdoor farm visit showing a wooden structure, people walking through a field, and a man speaking to the camera.",
+      "description": "A series of frames from an outdoor farm visit showing a wooden structure, people walking through a field, and a man speaking to the camera.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "wooden structure",
+        "field",
+        "trees",
+        "bags"
+      ],
+      "product_in_frame": true,
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "wooden structure",
+            "cacao_beans",
+            "boots"
+          ],
+          "caption": "A wooden structure with cacao beans spread out on a drying floor in the background.",
+          "t_s": 4.037
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "fence",
+            "motorcycle",
+            "truck"
+          ],
+          "caption": "A man walks through a dirt path near a wooden fence and a parked motorcycle.",
+          "t_s": 12.11
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "wooden structure",
+            "tree"
+          ],
+          "caption": "A man points toward the distance while standing next to a woman near a wooden building.",
+          "t_s": 20.184
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "tree"
+          ],
+          "caption": "A man in a black t-shirt takes a selfie outdoors with trees in the background.",
+          "t_s": 28.258
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A woman wearing sunglasses and a brown t-shirt stands in a grassy field.",
+          "t_s": 36.331
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "tree"
+          ],
+          "caption": "A medium shot of a man in a tan polo shirt speaking.",
+          "t_s": 44.405
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "tree"
+          ],
+          "caption": "The man in the tan polo shirt continues speaking while looking slightly off-camera.",
+          "t_s": 52.478
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "tree"
+          ],
+          "caption": "The man gestures with his hand toward the camera.",
+          "t_s": 60.552
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "tree"
+          ],
+          "caption": "The man is seen from behind walking away across a grassy field.",
+          "t_s": 68.625
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A medium shot of the man in the tan polo shirt looking at the camera.",
+          "t_s": 76.699
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "bags",
+            "tree"
+          ],
+          "caption": "Several white and blue bags are spread out on the grass in a field.",
+          "t_s": 84.773
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "tree"
+          ],
+          "caption": "The man raises his fist while holding a phone in his other hand.",
+          "t_s": 92.846
+        }
+      ],
+      "cacao_visible_frames": [
+        4.037
+      ],
+      "frame_times": [
+        4.037,
+        12.11,
+        20.184,
+        28.258,
+        36.331,
+        44.405,
+        52.478,
+        60.552,
+        68.625,
+        76.699,
+        84.773,
+        92.846
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T11:10:37Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9493.MOV"
     },
     {
       "file": "IMG_9495.MOV",
@@ -76,7 +247,184 @@
       "transcription_status": "done",
       "yt_id": "R-UAgsRw328",
       "sha256": "69a18a5c0eaa0c842bdd612ed465c78633d19c5cc492a1b2f69faeff922afef9",
-      "duration_s": 13.51
+      "duration_s": 13.51,
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a wooden drying platform where cacao beans are spread out in different stages of the drying process under a translucent roof.",
+      "description": "A handheld camera pans across a wooden drying platform where cacao beans are spread out in different stages of the drying process under a translucent roof.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao_bean",
+        "drying_bed"
+      ],
+      "product_in_frame": true,
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "Cacao beans are spread across a wooden drying bed under a white tarp structure.",
+          "t_s": 0.563
+        },
+        {
+          "index": 1,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A closer view of the brown cacao beans scattered on the wooden planks.",
+          "t_s": 1.689
+        },
+        {
+          "index": 2,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The camera moves across the surface of the drying bed covered in beans.",
+          "t_s": 2.815
+        },
+        {
+          "index": 3,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The beans are spread out to dry in a large, open-sided structure.",
+          "t_s": 3.94
+        },
+        {
+          "index": 4,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The camera pans right, revealing a separate section of lighter-colored beans.",
+          "t_s": 5.066
+        },
+        {
+          "index": 5,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A wooden divider separates two different batches of drying cacao beans.",
+          "t_s": 6.192
+        },
+        {
+          "index": 6,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The camera focuses on the transition between the darker and lighter beans.",
+          "t_s": 7.318
+        },
+        {
+          "index": 7,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "Lighter, wetter-looking cacao beans are spread in rows on the wooden platform.",
+          "t_s": 8.444
+        },
+        {
+          "index": 8,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The camera pans further across the section of lighter cacao beans.",
+          "t_s": 9.57
+        },
+        {
+          "index": 9,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A wide shot shows the rows of lighter beans drying under the tarp.",
+          "t_s": 10.695
+        },
+        {
+          "index": 10,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The camera continues to pan across the wooden drying floor.",
+          "t_s": 11.821
+        },
+        {
+          "index": 11,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The final frame shows the edge of the drying platform and the beans spread upon it.",
+          "t_s": 12.947
+        }
+      ],
+      "cacao_visible_frames": [
+        0.563,
+        1.689,
+        2.815,
+        3.94,
+        5.066,
+        6.192,
+        7.318,
+        8.444,
+        9.57,
+        10.695,
+        11.821,
+        12.947
+      ],
+      "frame_times": [
+        0.563,
+        1.689,
+        2.815,
+        3.94,
+        5.066,
+        6.192,
+        7.318,
+        8.444,
+        9.57,
+        10.695,
+        11.821,
+        12.947
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T11:11:01Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9495.MOV"
     },
     {
       "file": "IMG_9496.MOV",
@@ -89,7 +437,189 @@
       "transcription_status": "done",
       "yt_id": "VnjaKiA5xlM",
       "sha256": "9ed6a326a8dd006c6ccd42f8d3bbeaa5dea90e806693e4bf1b9a416b465c8549",
-      "duration_s": 19.217
+      "duration_s": 19.217,
+      "visual_attempts": 1,
+      "visual_description": "A woman and a man stand near large wooden drying beds where cacao beans are spread out to dry under a translucent roof. The camera pans across different sections of the drying beds, showing beans in various states of the drying process.",
+      "description": "A woman and a man stand near large wooden drying beds where cacao beans are spread out to dry under a translucent roof. The camera pans across different sections of the drying beds, showing beans in various states of the drying process.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "woman",
+        "man",
+        "cacao beans",
+        "drying bed",
+        "greenhouse structure"
+      ],
+      "product_in_frame": true,
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A woman in sunglasses stands next to a wooden drying bed covered in cacao beans.",
+          "t_s": 0.801
+        },
+        {
+          "index": 1,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The woman reaches down to touch the drying cacao beans on the wooden surface.",
+          "t_s": 2.402
+        },
+        {
+          "index": 2,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean"
+          ],
+          "caption": "A close-up view of the woman's hand holding several brown cacao beans over the bed.",
+          "t_s": 4.004
+        },
+        {
+          "index": 3,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A wide view of many cacao beans spread out across the wooden drying platform.",
+          "t_s": 5.605
+        },
+        {
+          "index": 4,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A man stands next to the drying beds which are divided into sections of lighter and darker beans.",
+          "t_s": 7.206
+        },
+        {
+          "index": 5,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The camera pans across the drying beds showing a clear division between bean batches.",
+          "t_s": 8.808
+        },
+        {
+          "index": 6,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A view of the drying beds under a white translucent roof structure.",
+          "t_s": 10.409
+        },
+        {
+          "index": 7,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A closer look at the lighter-colored wet or partially dried beans on the wooden slats.",
+          "t_s": 12.011
+        },
+        {
+          "index": 8,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A close-up of a pile of pale cacao beans mixed with some organic debris.",
+          "t_s": 13.612
+        },
+        {
+          "index": 9,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The camera focuses on the texture of the pale beans and the wooden drying surface.",
+          "t_s": 15.213
+        },
+        {
+          "index": 10,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A close-up shot of darker, more dried cacao beans spread on the wood.",
+          "t_s": 16.815
+        },
+        {
+          "index": 11,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The final frame shows a dense layer of drying cacao beans on the wooden bed.",
+          "t_s": 18.416
+        }
+      ],
+      "cacao_visible_frames": [
+        0.801,
+        2.402,
+        4.004,
+        5.605,
+        7.206,
+        8.808,
+        10.409,
+        12.011,
+        13.612,
+        15.213,
+        16.815,
+        18.416
+      ],
+      "frame_times": [
+        0.801,
+        2.402,
+        4.004,
+        5.605,
+        7.206,
+        8.808,
+        10.409,
+        12.011,
+        13.612,
+        15.213,
+        16.815,
+        18.416
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T11:11:31Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9496.MOV"
     },
     {
       "file": "IMG_9497.MOV",
@@ -102,7 +632,171 @@
       "transcription_status": "done",
       "yt_id": "zZcz_a_hsOA",
       "sha256": "fef2f808d33284b729d87f486cbc70e8d1dd01c567c93d810059206ab1d5f90c",
-      "duration_s": 11.408
+      "duration_s": 11.408,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows cacao beans at different stages of the drying process spread out on wooden platforms. The camera pans across piles of lighter, wet-looking beans and darker, more dried beans.",
+      "description": "A handheld video shows cacao beans at different stages of the drying process spread out on wooden platforms. The camera pans across piles of lighter, wet-looking beans and darker, more dried beans.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao_bean",
+        "drying_bed"
+      ],
+      "product_in_frame": true,
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A close-up view of light-colored cacao beans spread on a wooden drying bed.",
+          "t_s": 0.5
+        },
+        {
+          "index": 1,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The camera remains focused on the pile of light cacao beans on the wooden surface.",
+          "t_s": 1.5
+        },
+        {
+          "index": 2,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The view shifts to a different section of the bed where darker, more dried cacao beans are scattered.",
+          "t_s": 2.5
+        },
+        {
+          "index": 3,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A dense layer of brown cacao beans is shown drying on the wooden slats.",
+          "t_s": 3.5
+        },
+        {
+          "index": 4,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A wider angle shows a large expanse of cacao beans spread out for drying.",
+          "t_s": 4.5
+        },
+        {
+          "index": 5,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The camera continues to show the vast field of drying cacao beans.",
+          "t_s": 5.5
+        },
+        {
+          "index": 6,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The focus remains on the brown cacao beans covering the wooden platform.",
+          "t_s": 6.5
+        },
+        {
+          "index": 7,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The camera pans across the textured surface of the drying cacao beans.",
+          "t_s": 7.5
+        },
+        {
+          "index": 8,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The camera moves toward the edge of the drying area, showing a wooden beam.",
+          "t_s": 8.5
+        },
+        {
+          "index": 9,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The camera returns to a close-up of the lighter-colored, less dry cacao beans.",
+          "t_s": 9.5
+        },
+        {
+          "index": 10,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A final view of the mixed piles of cacao beans on the wooden drying platform.",
+          "t_s": 10.5
+        }
+      ],
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T11:12:06Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9497.MOV"
     },
     {
       "file": "IMG_9498.MOV",
@@ -115,7 +809,122 @@
       "transcription_status": "done",
       "yt_id": "QaMAjKSp6UI",
       "sha256": "9d069f339e461cf9af3b34fe5e080e8a82fbcecab6ec902fdfcead38b264cbc2",
-      "duration_s": 6.805
+      "duration_s": 6.805,
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a wooden drying platform where cacao beans are spread out in different stages of the drying process.",
+      "description": "A handheld camera pans across a wooden drying platform where cacao beans are spread out in different stages of the drying process.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao beans",
+        "drying bed",
+        "wooden planks"
+      ],
+      "product_in_frame": true,
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "Cacao beans with some white pulp remaining are spread across a wooden drying bed.",
+          "t_s": 0.5
+        },
+        {
+          "index": 1,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A close-up view shows cacao beans and organic debris on the wooden surface.",
+          "t_s": 1.5
+        },
+        {
+          "index": 2,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The camera remains focused on a cluster of drying cacao beans and dried leaves.",
+          "t_s": 2.5
+        },
+        {
+          "index": 3,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The camera pans to a section of darker, more dried cacao beans.",
+          "t_s": 3.5
+        },
+        {
+          "index": 4,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A close-up view of the darker cacao beans spread on the wooden planks.",
+          "t_s": 4.5
+        },
+        {
+          "index": 5,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed",
+            "wooden_plank"
+          ],
+          "caption": "A wide shot shows two distinct sections of beans separated by a wooden divider.",
+          "t_s": 5.5
+        },
+        {
+          "index": 6,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed",
+            "wooden_plank"
+          ],
+          "caption": "The camera pans further to show the extent of the drying platform and the different bean colors.",
+          "t_s": 6.5
+        }
+      ],
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T11:12:18Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9498.MOV"
     },
     {
       "file": "IMG_9501.MOV",
@@ -128,7 +937,123 @@
       "transcription_status": "done",
       "yt_id": "XGUD9-Czxrg",
       "sha256": "c88f73e1ed9b0e52c2d414b7bcf4fb763d66382b9678624793683cc3d89d5f2a",
-      "duration_s": 7.84
+      "duration_s": 7.84,
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a field where large plastic sheets are spread on the ground, possibly for drying agricultural products.",
+      "description": "A handheld camera pans across a field where large plastic sheets are spread on the ground, possibly for drying agricultural products.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "plastic sheet",
+        "grass",
+        "trees",
+        "wooden plank"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "plastic sheet",
+            "banana tree",
+            "trees"
+          ],
+          "caption": "A wide shot shows a field with plastic sheets and a banana tree in the background.",
+          "t_s": 0.5
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "plastic sheet",
+            "grass"
+          ],
+          "caption": "The camera moves closer to a large, dirty plastic sheet spread on the grass.",
+          "t_s": 1.5
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "plastic sheet",
+            "wooden plank"
+          ],
+          "caption": "A wooden plank rests on the edge of the plastic sheet.",
+          "t_s": 2.5
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "plastic sheet",
+            "wooden plank"
+          ],
+          "caption": "The camera focuses on the texture and stains on the plastic sheet.",
+          "t_s": 3.5
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "plastic sheet"
+          ],
+          "caption": "A close-up view of the wrinkled and stained surface of the plastic.",
+          "t_s": 4.5
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "plastic sheet"
+          ],
+          "caption": "The camera continues to pan across the folds of the plastic material.",
+          "t_s": 5.5
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "plastic sheet"
+          ],
+          "caption": "The shot shows more of the plastic sheet spread across the dry grass.",
+          "t_s": 6.5
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "plastic sheet",
+            "wooden plank"
+          ],
+          "caption": "The camera pans to show other sheets and a wooden plank in the field.",
+          "t_s": 7.5
+        }
+      ],
+      "cacao_visible_frames": [],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T11:12:32Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9501.MOV"
     },
     {
       "file": "IMG_9503.MOV",
@@ -141,7 +1066,175 @@
       "transcription_status": "done",
       "yt_id": "w5sHEoWkE8k",
       "sha256": "cb7702e4ade12e931209ef072c5a6d628c2c1655002bcace74d2d843e22a074c",
-      "duration_s": 28.925
+      "duration_s": 28.925,
+      "visual_attempts": 1,
+      "visual_description": "A man and a woman stand outdoors in front of a rustic wooden building, with the man speaking and gesturing towards the camera.",
+      "description": "A man and a woman stand outdoors in front of a rustic wooden building, with the man speaking and gesturing towards the camera.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "wooden building",
+        "trees"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "woman",
+            "wooden building"
+          ],
+          "caption": "A woman in sunglasses and a man stand in front of a wooden structure.",
+          "t_s": 1.205
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "woman",
+            "wooden building"
+          ],
+          "caption": "The camera zooms in slightly as the man begins to speak.",
+          "t_s": 3.616
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "wooden building"
+          ],
+          "caption": "The camera pans to focus on the man speaking in front of the building.",
+          "t_s": 6.026
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "wooden building"
+          ],
+          "caption": "The man continues speaking while gesturing with his hands.",
+          "t_s": 8.436
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "wooden building"
+          ],
+          "caption": "The man gestures broadly with both hands while talking.",
+          "t_s": 10.847
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "woman",
+            "wooden building"
+          ],
+          "caption": "The camera pans back to the woman who is smiling at the camera.",
+          "t_s": 13.257
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "wooden building"
+          ],
+          "caption": "The camera returns to the man as he continues his explanation.",
+          "t_s": 15.668
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "wooden building"
+          ],
+          "caption": "The man brings his hands together while speaking.",
+          "t_s": 18.078
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "wooden building"
+          ],
+          "caption": "The man gestures with open palms towards the camera.",
+          "t_s": 20.489
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "wooden building"
+          ],
+          "caption": "The man looks down slightly while continuing to speak.",
+          "t_s": 22.899
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "woman",
+            "wooden building"
+          ],
+          "caption": "The camera pans back to the woman standing in the same position.",
+          "t_s": 25.309
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "wooden building"
+          ],
+          "caption": "The man laughs while looking towards the camera.",
+          "t_s": 27.72
+        }
+      ],
+      "cacao_visible_frames": [],
+      "frame_times": [
+        1.205,
+        3.616,
+        6.026,
+        8.436,
+        10.847,
+        13.257,
+        15.668,
+        18.078,
+        20.489,
+        22.899,
+        25.309,
+        27.72
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T11:12:50Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9503.MOV"
     },
     {
       "file": "IMG_9508.MOV",
@@ -154,7 +1247,184 @@
       "transcription_status": "done",
       "yt_id": "aEsQPY4ghV8",
       "sha256": "49a2dbec34c3f9ba376a8291d63dffb42d8fe20c0cec11fe658a28dc17927e3c",
-      "duration_s": 52.745
+      "duration_s": 52.745,
+      "visual_attempts": 1,
+      "visual_description": "A video showing the process of fermenting and drying cacao beans, featuring workers handling banana leaves and beans spread on drying beds.",
+      "description": "A video showing the process of fermenting and drying cacao beans, featuring workers handling banana leaves and beans spread on drying beds.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_bean",
+        "fermentation_box",
+        "banana_leaf",
+        "drying_bed"
+      ],
+      "product_in_frame": true,
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "fermenting",
+          "objects": [
+            "person",
+            "fermentation_box",
+            "banana_leaf"
+          ],
+          "caption": "A person reaches into a wooden fermentation box lined with banana leaves.",
+          "t_s": 2.198
+        },
+        {
+          "index": 1,
+          "cacao_visible": true,
+          "cacao_stage": "wet_beans",
+          "objects": [
+            "person",
+            "cacao_bean",
+            "jute_sack"
+          ],
+          "caption": "A close-up view of wet cacao beans inside a sack being handled by a person.",
+          "t_s": 6.593
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "fermenting",
+          "objects": [
+            "person",
+            "fermentation_box",
+            "banana_leaf"
+          ],
+          "caption": "Two people stand over a wooden fermentation box filled with banana leaves.",
+          "t_s": 10.989
+        },
+        {
+          "index": 3,
+          "cacao_visible": true,
+          "cacao_stage": "wet_beans",
+          "objects": [
+            "person",
+            "cacao_bean",
+            "banana_leaf"
+          ],
+          "caption": "A hand lifts a banana leaf to reveal wet cacao beans underneath.",
+          "t_s": 15.384
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "fermenting",
+          "objects": [
+            "person",
+            "banana_leaf"
+          ],
+          "caption": "A hand points at a stack of green banana leaves used for fermentation.",
+          "t_s": 19.779
+        },
+        {
+          "index": 5,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "Cacao beans are spread out across a large wooden drying bed under a canopy.",
+          "t_s": 24.175
+        },
+        {
+          "index": 6,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A close-up shot of cacao beans in the process of drying on a wooden surface.",
+          "t_s": 28.57
+        },
+        {
+          "index": 7,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The camera pans across the drying bed covered in brown cacao beans.",
+          "t_s": 32.966
+        },
+        {
+          "index": 8,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "Wet or partially fermented cacao beans are arranged in rows on a drying bed.",
+          "t_s": 37.361
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man wearing glasses and a black shirt looks toward the camera.",
+          "t_s": 41.756
+        },
+        {
+          "index": 10,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A close-up view of clumps of cacao beans drying on a wooden platform.",
+          "t_s": 46.152
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man in a black shirt stands in front of a white tarp structure.",
+          "t_s": 50.547
+        }
+      ],
+      "cacao_visible_frames": [
+        6.593,
+        15.384,
+        24.175,
+        28.57,
+        32.966,
+        37.361,
+        46.152
+      ],
+      "frame_times": [
+        2.198,
+        6.593,
+        10.989,
+        15.384,
+        19.779,
+        24.175,
+        28.57,
+        32.966,
+        37.361,
+        41.756,
+        46.152,
+        50.547
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T11:13:07Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9508.MOV"
     },
     {
       "file": "IMG_9509.MOV",
@@ -167,7 +1437,45 @@
       "transcription_status": "done",
       "yt_id": "orQ-QmWD6BY",
       "sha256": "74d162ea618cda0082a02b12c7f3b24e73d9318c507cd3ed9b3a4c7ed67b7ed2",
-      "duration_s": 0.333
+      "duration_s": 0.333,
+      "visual_attempts": 1,
+      "visual_description": "A low-angle shot shows a large quantity of cacao beans spread out on a wooden platform for drying, with a wooden structure and two people in the background.",
+      "description": "A low-angle shot shows a large quantity of cacao beans spread out on a wooden platform for drying, with a wooden structure and two people in the background.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao beans",
+        "person",
+        "wooden structure",
+        "rake"
+      ],
+      "product_in_frame": true,
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "person",
+            "wooden_structure",
+            "rake"
+          ],
+          "caption": "Cacao beans are spread across a wooden drying floor in the foreground while people stand near a rustic shelter.",
+          "t_s": 0.167
+        }
+      ],
+      "cacao_visible_frames": [
+        0.167
+      ],
+      "frame_times": [
+        0.167
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T13:27:28Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9509.MOV"
     },
     {
       "file": "IMG_9512.MOV",
@@ -178,7 +1486,210 @@
       "transcription_status": "done",
       "yt_id": "s68bUb4NzJ4",
       "sha256": "51e8f566023bb69634f292801f1ec8eb756e27d4feb84ab6c35b96d70fd01a31",
-      "duration_s": 35.628
+      "duration_s": 35.628,
+      "visual_attempts": 1,
+      "visual_description": "A woman uses a wooden rake to spread cacao beans across a drying bed under a plastic-covered structure. The camera moves closer to her as she finishes raking and reaches out to hold someone's hand.",
+      "description": "A woman uses a wooden rake to spread cacao beans across a drying bed under a plastic-covered structure. The camera moves closer to her as she finishes raking and reaches out to hold someone's hand.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "woman",
+        "cacao beans",
+        "drying bed",
+        "rake"
+      ],
+      "product_in_frame": true,
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "A woman stands on a drying bed and begins to rake cacao beans.",
+          "t_s": 1.484
+        },
+        {
+          "index": 1,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "The woman pulls the rake through the layer of brown cacao beans.",
+          "t_s": 4.454
+        },
+        {
+          "index": 2,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "The woman leans forward while pulling the long-handled rake.",
+          "t_s": 7.422
+        },
+        {
+          "index": 3,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "The woman continues raking the beans across the wooden surface.",
+          "t_s": 10.391
+        },
+        {
+          "index": 4,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "The woman moves the rake in a wide arc across the drying bed.",
+          "t_s": 13.361
+        },
+        {
+          "index": 5,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A close-up shot shows the texture of the drying cacao beans on the wood.",
+          "t_s": 16.329
+        },
+        {
+          "index": 6,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "The woman rakes the beans from a different angle under the plastic roof.",
+          "t_s": 19.299
+        },
+        {
+          "index": 7,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "The woman continues to spread the beans evenly with the rake.",
+          "t_s": 22.267
+        },
+        {
+          "index": 8,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "The woman pulls the rake toward the camera.",
+          "t_s": 25.236
+        },
+        {
+          "index": 9,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "drying_bed",
+            "cacao_bean",
+            "smartphone"
+          ],
+          "caption": "The woman walks forward with the rake, a phone visible in her pocket.",
+          "t_s": 28.205
+        },
+        {
+          "index": 10,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "drying_bed",
+            "cacao_bean",
+            "smartphone"
+          ],
+          "caption": "The woman smiles as she approaches the camera with the rake held upright.",
+          "t_s": 31.174
+        },
+        {
+          "index": 11,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "drying_bed",
+            "cacao_bean",
+            "hand"
+          ],
+          "caption": "The woman reaches out her hand to grasp the hand of the person filming.",
+          "t_s": 34.143
+        }
+      ],
+      "cacao_visible_frames": [
+        1.484,
+        4.454,
+        7.422,
+        10.391,
+        13.361,
+        16.329,
+        19.299,
+        22.267,
+        25.236,
+        28.205,
+        31.174,
+        34.143
+      ],
+      "frame_times": [
+        1.484,
+        4.454,
+        7.422,
+        10.391,
+        13.361,
+        16.329,
+        19.299,
+        22.267,
+        25.236,
+        28.205,
+        31.174,
+        34.143
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T13:27:46Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9512.MOV"
     },
     {
       "file": "IMG_9513.MOV",
@@ -191,7 +1702,211 @@
       "transcription_status": "done",
       "yt_id": "NB2r9gyMb4Q",
       "sha256": "288681c622e6d6a7fedc3e58e44eec7dd9a16006e70f4b629de14d05d4f54444",
-      "duration_s": 33.028
+      "duration_s": 33.028,
+      "visual_attempts": 1,
+      "visual_description": "A man stands in a greenhouse-style drying facility, demonstrating the use of a wooden rake to spread cacao beans across a drying floor.",
+      "description": "A man stands in a greenhouse-style drying facility, demonstrating the use of a wooden rake to spread cacao beans across a drying floor.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_bean",
+        "drying_bed",
+        "rake",
+        "greenhouse"
+      ],
+      "product_in_frame": true,
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "A man stands holding a long-handled rake over a bed of drying cacao beans.",
+          "t_s": 1.376
+        },
+        {
+          "index": 1,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The man gestures while holding the rake upright on the drying floor.",
+          "t_s": 4.128
+        },
+        {
+          "index": 2,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The man begins to position the rake to move the beans.",
+          "t_s": 6.881
+        },
+        {
+          "index": 3,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The man leans forward and pushes the rake through the layer of cacao beans.",
+          "t_s": 9.633
+        },
+        {
+          "index": 4,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The man pulls the rake back toward himself across the drying bed.",
+          "t_s": 12.385
+        },
+        {
+          "index": 5,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The man continues to rake the beans while looking toward the camera.",
+          "t_s": 15.138
+        },
+        {
+          "index": 6,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The man bends low to spread the beans evenly with the rake.",
+          "t_s": 17.89
+        },
+        {
+          "index": 7,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The man uses the rake to push a section of beans away from his feet.",
+          "t_s": 20.642
+        },
+        {
+          "index": 8,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The man stands up and adjusts his glasses while holding the rake.",
+          "t_s": 23.395
+        },
+        {
+          "index": 9,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The man pulls the rake across the floor to turn the drying beans.",
+          "t_s": 26.147
+        },
+        {
+          "index": 10,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The man stops raking and begins to speak while gesturing with one hand.",
+          "t_s": 28.899
+        },
+        {
+          "index": 11,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "rake",
+            "cacao_bean",
+            "drying_bed"
+          ],
+          "caption": "The man stands still holding the rake upright among the spread cacao beans.",
+          "t_s": 31.652
+        }
+      ],
+      "cacao_visible_frames": [
+        1.376,
+        4.128,
+        6.881,
+        9.633,
+        12.385,
+        15.138,
+        17.89,
+        20.642,
+        23.395,
+        26.147,
+        28.899,
+        31.652
+      ],
+      "frame_times": [
+        1.376,
+        4.128,
+        6.881,
+        9.633,
+        12.385,
+        15.138,
+        17.89,
+        20.642,
+        23.395,
+        26.147,
+        28.899,
+        31.652
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T13:28:08Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9513.MOV"
     },
     {
       "file": "IMG_9514.MOV",
@@ -204,7 +1919,183 @@
       "transcription_status": "done",
       "yt_id": "xKDr_2MAK_g",
       "sha256": "6e1498d24a5e952d112d54bb361ffe5051de4a7be3fda3a448c6b4b5221e8039",
-      "duration_s": 41.837
+      "duration_s": 41.837,
+      "visual_attempts": 1,
+      "visual_description": "A man speaks in front of a wooden fermentation box, followed by a woman inspecting cacao beans spread out on a drying floor under a greenhouse structure.",
+      "description": "A man speaks in front of a wooden fermentation box, followed by a woman inspecting cacao beans spread out on a drying floor under a greenhouse structure.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "cacao beans",
+        "fermentation box",
+        "drying floor"
+      ],
+      "product_in_frame": true,
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "fermentation_box"
+          ],
+          "caption": "A man in a tan polo shirt gestures while standing next to a wooden fermentation box.",
+          "t_s": 1.743
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "fermentation_box"
+          ],
+          "caption": "The man continues speaking with his hands raised.",
+          "t_s": 5.23
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "fermentation_box"
+          ],
+          "caption": "The man looks toward the camera while gesturing with open palms.",
+          "t_s": 8.716
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "fermentation_box"
+          ],
+          "caption": "The man looks down slightly while resting his arm on the wooden box.",
+          "t_s": 12.202
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "fermentation_box"
+          ],
+          "caption": "The man gestures with his hands near his waist.",
+          "t_s": 15.689
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "fermentation_box"
+          ],
+          "caption": "The man looks directly at the camera while speaking.",
+          "t_s": 19.175
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "fermentation_box"
+          ],
+          "caption": "The man continues his explanation while leaning against the fermentation box.",
+          "t_s": 22.662
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "fermentation_box"
+          ],
+          "caption": "The man brings his hands together while speaking.",
+          "t_s": 26.148
+        },
+        {
+          "index": 8,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "woman",
+            "cacao_bean",
+            "drying_floor"
+          ],
+          "caption": "A woman in a brown shirt bends over to inspect cacao beans drying on a floor.",
+          "t_s": 29.635
+        },
+        {
+          "index": 9,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "woman",
+            "cacao_bean",
+            "drying_floor"
+          ],
+          "caption": "The woman stands up and smiles while standing on the drying floor covered in beans.",
+          "t_s": 33.121
+        },
+        {
+          "index": 10,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "woman",
+            "cacao_bean",
+            "drying_floor"
+          ],
+          "caption": "A close-up view of the woman bending down to touch the drying cacao beans.",
+          "t_s": 36.607
+        },
+        {
+          "index": 11,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "woman",
+            "cacao_bean",
+            "drying_floor"
+          ],
+          "caption": "The woman picks up a handful of drying cacao beans from the floor.",
+          "t_s": 40.094
+        }
+      ],
+      "cacao_visible_frames": [
+        29.635,
+        33.121,
+        36.607,
+        40.094
+      ],
+      "frame_times": [
+        1.743,
+        5.23,
+        8.716,
+        12.202,
+        15.689,
+        19.175,
+        22.662,
+        26.148,
+        29.635,
+        33.121,
+        36.607,
+        40.094
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T13:28:25Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9514.MOV"
     },
     {
       "file": "IMG_9524.MOV",
@@ -217,7 +2108,132 @@
       "transcription_status": "done",
       "yt_id": "QPt93CXhvMU",
       "sha256": "b67ffdbbca4db0b8e26634d912bc41da2849a008b4c4225fd8f83bd02dcb8cd2",
-      "duration_s": 9.273
+      "duration_s": 9.273,
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a grassy field with wooden stakes marking planting spots, bordered by a dense tropical forest.",
+      "description": "A handheld camera pans across a grassy field with wooden stakes marking planting spots, bordered by a dense tropical forest.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "grass",
+        "wooden stakes",
+        "trees",
+        "tropical forest"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "wooden stake"
+          ],
+          "caption": "A wooden stake stands in a field of tall, dry grass.",
+          "t_s": 0.5
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "wooden stake"
+          ],
+          "caption": "The camera moves slightly, showing another wooden stake in the overgrown field.",
+          "t_s": 1.5
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "wooden stake"
+          ],
+          "caption": "A wooden stake is visible in the foreground with a line of trees in the background.",
+          "t_s": 2.5
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "wooden stake",
+            "tree"
+          ],
+          "caption": "The camera pans right, revealing a dense tropical forest edge and a large tree trunk.",
+          "t_s": 3.5
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "wooden stake",
+            "tree"
+          ],
+          "caption": "The view continues across the grassy field toward the forest.",
+          "t_s": 4.5
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "wooden stake",
+            "tree"
+          ],
+          "caption": "A wooden stake is centered in the frame against the backdrop of the woods.",
+          "t_s": 5.5
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "wooden stake",
+            "tree"
+          ],
+          "caption": "The camera continues its rightward pan across the vegetation.",
+          "t_s": 6.5
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "tree"
+          ],
+          "caption": "The camera moves closer to a large tree trunk on the right side of the field.",
+          "t_s": 7.5
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "wooden stake"
+          ],
+          "caption": "The camera pans back toward the open field with another stake visible.",
+          "t_s": 8.5
+        }
+      ],
+      "cacao_visible_frames": [],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T13:28:43Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9524.MOV"
     },
     {
       "file": "IMG_9528.MOV",
@@ -230,7 +2246,161 @@
       "transcription_status": "done",
       "yt_id": "YCnphzAO3wA",
       "sha256": "87c630a77470d6360a8948311f3ce662a48936b4501de603a5e4162adbc62431",
-      "duration_s": 37.365
+      "duration_s": 37.365,
+      "visual_attempts": 1,
+      "visual_description": "A man in a black t-shirt speaks to the camera while standing in a grassy field with wooden stakes and cacao trees in the background.",
+      "description": "A man in a black t-shirt speaks to the camera while standing in a grassy field with wooden stakes and cacao trees in the background.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "field",
+        "cacao trees",
+        "wooden stakes"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man wearing glasses and a black t-shirt speaks directly to the camera.",
+          "t_s": 1.557
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man continues speaking with a lush green forest background.",
+          "t_s": 4.671
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [],
+          "caption": "A wide shot of a dry grassy field with distant trees under a cloudy sky.",
+          "t_s": 7.784
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "wooden stake"
+          ],
+          "caption": "A view of the field showing several wooden stakes driven into the ground.",
+          "t_s": 10.898
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "wooden stake",
+            "cacao tree"
+          ],
+          "caption": "A close-up of a wooden stake in the grass with a cacao tree visible on the right.",
+          "t_s": 14.012
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "wooden stake",
+            "cacao tree"
+          ],
+          "caption": "The camera pans across the field showing more stakes and mature cacao trees.",
+          "t_s": 17.126
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man returns to the frame, speaking while looking slightly off-camera.",
+          "t_s": 20.239
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man adjusts his hair while standing in the open field.",
+          "t_s": 23.353
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A profile view of the man as he looks across the landscape.",
+          "t_s": 26.467
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man is partially visible on the left side of the frame.",
+          "t_s": 29.581
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "wooden stake"
+          ],
+          "caption": "A view of the field showing the spacing of the wooden stakes.",
+          "t_s": 32.694
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "wooden stake"
+          ],
+          "caption": "A close-up shot of a single wooden stake surrounded by dry and green grass.",
+          "t_s": 35.808
+        }
+      ],
+      "cacao_visible_frames": [],
+      "frame_times": [
+        1.557,
+        4.671,
+        7.784,
+        10.898,
+        14.012,
+        17.126,
+        20.239,
+        23.353,
+        26.467,
+        29.581,
+        32.694,
+        35.808
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T13:29:04Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9528.MOV"
     },
     {
       "file": "IMG_9531.MOV",
@@ -243,7 +2413,166 @@
       "transcription_status": "done",
       "yt_id": "Aet59voqC98",
       "sha256": "17d11d9ed1bf7df017c95fe4bbab424376eab0f3d6744e960ad54be73f385ad8",
-      "duration_s": 24.083
+      "duration_s": 24.083,
+      "visual_attempts": 1,
+      "visual_description": "A man in an Agroverse t-shirt stands in an outdoor setting near several cacao seedlings in black nursery bags. The camera moves from a close-up of the seedlings to a medium shot of the man speaking.",
+      "description": "A man in an Agroverse t-shirt stands in an outdoor setting near several cacao seedlings in black nursery bags. The camera moves from a close-up of the seedlings to a medium shot of the man speaking.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao seedlings",
+        "trees"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao seedlings"
+          ],
+          "caption": "A close-up view of young cacao seedlings in black plastic nursery bags.",
+          "t_s": 1.003
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao seedlings",
+            "tree"
+          ],
+          "caption": "The camera pulls back to show the seedlings arranged at the base of a large tree.",
+          "t_s": 3.01
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao seedlings",
+            "tree"
+          ],
+          "caption": "A slightly wider view of the seedlings and the surrounding orchard environment.",
+          "t_s": 5.017
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man wearing glasses and a black t-shirt appears in a selfie-style shot.",
+          "t_s": 7.024
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks off-camera while standing under the canopy of a tree.",
+          "t_s": 9.031
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man continues to speak while the camera remains in a medium shot.",
+          "t_s": 11.038
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "tree",
+            "cacao seedlings"
+          ],
+          "caption": "The camera focuses back on the trunk of the tree and the seedlings below.",
+          "t_s": 13.045
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "tree",
+            "cacao seedlings"
+          ],
+          "caption": "A wide shot showing the tree, the seedlings, and a hose on the ground.",
+          "t_s": 15.052
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "tree",
+            "cacao seedlings"
+          ],
+          "caption": "The camera tilts up to show the full height and canopy of the tree.",
+          "t_s": 17.059
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "tree",
+            "cacao seedlings"
+          ],
+          "caption": "A blurry, fast-moving shot looking down at the seedlings from above.",
+          "t_s": 19.066
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man is shown again from a low angle, looking directly at the camera.",
+          "t_s": 21.073
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man stands in the orchard with the tree canopy visible behind him.",
+          "t_s": 23.08
+        }
+      ],
+      "cacao_visible_frames": [],
+      "frame_times": [
+        1.003,
+        3.01,
+        5.017,
+        7.024,
+        9.031,
+        11.038,
+        13.045,
+        15.052,
+        17.059,
+        19.066,
+        21.073,
+        23.08
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T13:29:20Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9531.MOV"
     },
     {
       "file": "IMG_9532.MOV",
@@ -254,7 +2583,163 @@
       "transcription_status": "done",
       "yt_id": "r9QzD8YXHcA",
       "sha256": "5fb3834a8872680802697b0b28329748f45eba65a0d32b21e089f1604c126abe",
-      "duration_s": 35.33
+      "duration_s": 35.33,
+      "visual_attempts": 1,
+      "visual_description": "A man walks through a field of dry grass and young plants, then speaks directly to the camera in a selfie-style shot. The video shows close-ups of withered leaves and a wider view of the surrounding tropical forest.",
+      "description": "A man walks through a field of dry grass and young plants, then speaks directly to the camera in a selfie-style shot. The video shows close-ups of withered leaves and a wider view of the surrounding tropical forest.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "dry grass",
+        "withered leaves",
+        "trees",
+        "path"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "withered leaves"
+          ],
+          "caption": "A close-up shot of brown, withered leaves on a small plant in dry grass.",
+          "t_s": 1.472
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "plant"
+          ],
+          "caption": "A man walks past a small green plant in a field of dry grass.",
+          "t_s": 4.416
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "withered leaves"
+          ],
+          "caption": "A close-up of a plant with dried, brown leaves among tall grass.",
+          "t_s": 7.36
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man in a tan shirt and hat walks away down a dirt path.",
+          "t_s": 10.305
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man wearing glasses and a black shirt speaks to the camera.",
+          "t_s": 13.249
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man continues speaking while looking slightly off-camera.",
+          "t_s": 16.193
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks to the side while speaking outdoors.",
+          "t_s": 19.137
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A close-up of the man speaking with trees in the background.",
+          "t_s": 22.081
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks upward while speaking in the field.",
+          "t_s": 25.025
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks down and continues his explanation.",
+          "t_s": 27.97
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man in a sun hat walks away through a grassy field toward a forest.",
+          "t_s": 30.914
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "trees"
+          ],
+          "caption": "A view of a lush green forest edge bordering a grassy field.",
+          "t_s": 33.858
+        }
+      ],
+      "cacao_visible_frames": [],
+      "frame_times": [
+        1.472,
+        4.416,
+        7.36,
+        10.305,
+        13.249,
+        16.193,
+        19.137,
+        22.081,
+        25.025,
+        27.97,
+        30.914,
+        33.858
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T13:29:39Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9532.MOV"
     },
     {
       "file": "IMG_9533.MOV",
@@ -267,7 +2752,165 @@
       "transcription_status": "done",
       "yt_id": "A507SJm6LjA",
       "sha256": "154588b9d196ea8e1bf1d589d270b8ff428ee1ee0543691282c082a6d828a148",
-      "duration_s": 33.428
+      "duration_s": 33.428,
+      "visual_attempts": 1,
+      "visual_description": "A man in a sun hat and polo shirt stands in a grassy field with small saplings and a forest background. He gestures with his hands while speaking to someone off-camera.",
+      "description": "A man in a sun hat and polo shirt stands in a grassy field with small saplings and a forest background. He gestures with his hands while speaking to someone off-camera.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "field",
+        "saplings",
+        "forest"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "sapling",
+            "wooden_stake"
+          ],
+          "caption": "A grassy field with small saplings marked by wooden stakes.",
+          "t_s": 1.393
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "sapling",
+            "wooden_stake"
+          ],
+          "caption": "The camera pans slightly across the field of young plants.",
+          "t_s": 4.178
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man wearing a wide-brimmed sun hat is seen from the side.",
+          "t_s": 6.964
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "wooden_stake"
+          ],
+          "caption": "The man stands in the field near a wooden stake.",
+          "t_s": 9.75
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "wooden_stake"
+          ],
+          "caption": "The man faces the camera while holding a mobile phone.",
+          "t_s": 12.535
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man gestures with his right hand while speaking.",
+          "t_s": 15.321
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man points toward the field to his left.",
+          "t_s": 18.107
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks down toward the ground while standing in the field.",
+          "t_s": 20.892
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man continues to gesture with his hand while looking off-camera.",
+          "t_s": 23.678
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man stands still and speaks toward the camera.",
+          "t_s": 26.464
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks directly at the camera while speaking.",
+          "t_s": 29.249
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks slightly to the side while standing in the sunlight.",
+          "t_s": 32.035
+        }
+      ],
+      "cacao_visible_frames": [],
+      "frame_times": [
+        1.393,
+        4.178,
+        6.964,
+        9.75,
+        12.535,
+        15.321,
+        18.107,
+        20.892,
+        23.678,
+        26.464,
+        29.249,
+        32.035
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T13:47:23Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9533.MOV"
     },
     {
       "file": "IMG_9534.MOV",
@@ -280,7 +2923,152 @@
       "transcription_status": "done",
       "yt_id": "8W98d8r3O2k",
       "sha256": "dd7f9925c37ce5a2fa06052b650ea68eb647bf50e2e0b8fd61eb7b10e7e10dc5",
-      "duration_s": 11.442
+      "duration_s": 11.442,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video transitions from a close-up of a small plant growing next to a wooden post to a low-angle selfie shot of a man outdoors.",
+      "description": "A handheld video transitions from a close-up of a small plant growing next to a wooden post to a low-angle selfie shot of a man outdoors.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "plant",
+        "wooden post",
+        "sky"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "plant",
+            "wooden post"
+          ],
+          "caption": "A close-up shot of a small green plant growing beside a weathered wooden post in a grassy field.",
+          "t_s": 0.5
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "plant",
+            "wooden post"
+          ],
+          "caption": "The camera remains focused on the plant and the wooden post amidst dry grass.",
+          "t_s": 1.5
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A low-angle shot of a man wearing glasses and a black t-shirt against a cloudy sky.",
+          "t_s": 2.5
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks slightly upward as the wind blows through his hair.",
+          "t_s": 3.5
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A side profile of the man looking off-camera under a bright, cloudy sky.",
+          "t_s": 4.5
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man continues to look towards the side with a tree visible in the background.",
+          "t_s": 5.5
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The camera angle shifts slightly while maintaining the focus on the man's face.",
+          "t_s": 6.5
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man remains in the frame, looking towards the left side of the shot.",
+          "t_s": 7.5
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A low-angle view of the man looking away from the camera against the sky.",
+          "t_s": 8.5
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man turns his head slightly back towards the center of the frame.",
+          "t_s": 9.5
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks directly towards the camera lens in a low-angle selfie perspective.",
+          "t_s": 10.5
+        }
+      ],
+      "cacao_visible_frames": [],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T13:47:39Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9534.MOV"
     },
     {
       "file": "IMG_9535.MOV",
@@ -293,7 +3081,96 @@
       "transcription_status": "no_speech",
       "yt_id": "66YaR_gmPXs",
       "sha256": "a7cc1818a0f3af193c518d80143b05eade1692c5c031d33a986627b110fdede3",
-      "duration_s": 5.37
+      "duration_s": 5.37,
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a grassy field toward a line of trees before a person walking on a dirt path comes into view.",
+      "description": "A handheld camera pans across a grassy field toward a line of trees before a person walking on a dirt path comes into view.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "grass",
+        "trees",
+        "person",
+        "path"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "grass",
+            "trees",
+            "palm_tree"
+          ],
+          "caption": "A wide shot of a grassy hillside under a cloudy sky.",
+          "t_s": 0.5
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "grass",
+            "trees",
+            "wooden_post"
+          ],
+          "caption": "The camera pans across the field showing tall grass and a distant tree line.",
+          "t_s": 1.5
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "grass",
+            "trees",
+            "banana_tree"
+          ],
+          "caption": "The view continues across the field toward dense tropical vegetation.",
+          "t_s": 2.5
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "grass",
+            "trees",
+            "dirt_path"
+          ],
+          "caption": "A narrow dirt path becomes visible cutting through the tall grass.",
+          "t_s": 3.5
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "hat",
+            "dirt_path",
+            "grass",
+            "trees"
+          ],
+          "caption": "A person wearing a sun hat and tan clothing walks away from the camera along the path.",
+          "t_s": 4.5
+        }
+      ],
+      "cacao_visible_frames": [],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T13:47:50Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9535.MOV"
     },
     {
       "file": "IMG_9537.MOV",
@@ -306,7 +3183,182 @@
       "transcription_status": "done",
       "yt_id": "O7lX6tCbDKo",
       "sha256": "6383209d6390f73d63f239d0f8e9e123fb46e16c35e96f411083c8bd3ee056fe",
-      "duration_s": 34.062
+      "duration_s": 34.062,
+      "visual_attempts": 1,
+      "visual_description": "A man wearing an Agroverse t-shirt walks through a cacao plantation while talking to the camera. He passes by cacao trees with visible pods hanging from the branches.",
+      "description": "A man wearing an Agroverse t-shirt walks through a cacao plantation while talking to the camera. He passes by cacao trees with visible pods hanging from the branches.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao trees",
+        "cacao pods",
+        "field"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "hat",
+            "field",
+            "trees"
+          ],
+          "caption": "A man in a hat stands in a grassy field with trees in the background.",
+          "t_s": 1.419
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "glasses"
+          ],
+          "caption": "A man wearing glasses and a black t-shirt speaks directly to the camera.",
+          "t_s": 4.258
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "glasses",
+            "trees"
+          ],
+          "caption": "The man looks off to the side while standing under tree cover.",
+          "t_s": 7.096
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "glasses",
+            "trees"
+          ],
+          "caption": "The man continues talking with a person in a hat visible in the distant background.",
+          "t_s": 9.935
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "glasses",
+            "trees"
+          ],
+          "caption": "The man speaks while walking through a wooded area.",
+          "t_s": 12.773
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "glasses",
+            "trees"
+          ],
+          "caption": "The man looks toward the camera while surrounded by green foliage.",
+          "t_s": 15.612
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "glasses",
+            "trees"
+          ],
+          "caption": "The man makes a facial expression while looking away from the camera.",
+          "t_s": 18.45
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "glasses",
+            "trees"
+          ],
+          "caption": "The man tilts his head while walking under the canopy.",
+          "t_s": 21.289
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "glasses",
+            "trees"
+          ],
+          "caption": "The man is seen in profile as he moves through the plantation.",
+          "t_s": 24.127
+        },
+        {
+          "index": 9,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "person",
+            "glasses",
+            "cacao_pod",
+            "trees"
+          ],
+          "caption": "The man speaks with several cacao pods visible on the branches behind him.",
+          "t_s": 26.966
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [],
+          "caption": "A blurry, motion-streaked shot of the ground and trees.",
+          "t_s": 29.804
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao_tree"
+          ],
+          "caption": "A close-up view of a cacao tree trunk in the plantation.",
+          "t_s": 32.643
+        }
+      ],
+      "cacao_visible_frames": [
+        26.966
+      ],
+      "frame_times": [
+        1.419,
+        4.258,
+        7.096,
+        9.935,
+        12.773,
+        15.612,
+        18.45,
+        21.289,
+        24.127,
+        26.966,
+        29.804,
+        32.643
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T13:48:12Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9537.MOV"
     },
     {
       "file": "IMG_9538.MOV",
@@ -319,7 +3371,150 @@
       "transcription_status": "done",
       "yt_id": "9hkFmhK9HtQ",
       "sha256": "f573d966dd8f864ddb4584ab94361b9877e4e2643e90f7c7ed2094297532d1a4",
-      "duration_s": 29.692
+      "duration_s": 29.692,
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans through a lush outdoor cacao plantation, showing tall shade trees and cacao trees with green pods.",
+      "description": "A handheld camera pans through a lush outdoor cacao plantation, showing tall shade trees and cacao trees with green pods.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao tree",
+        "cacao pod",
+        "shade tree",
+        "foliage"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "cacao_pod"
+          ],
+          "caption": "A tall tree stands in the center of a dense green forest.",
+          "t_s": 1.237
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [],
+          "caption": "The camera looks up through the canopy of tall trees toward a bright sky.",
+          "t_s": 3.712
+        },
+        {
+          "index": 2,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "cacao_pod"
+          ],
+          "caption": "A cacao tree with green leaves and small pods is shown in a medium shot.",
+          "t_s": 6.186
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [],
+          "caption": "The ground is covered in fallen brown leaves beneath the shade of the trees.",
+          "t_s": 8.66
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [],
+          "caption": "A view of the plantation floor with tall grass in the foreground and trees in the background.",
+          "t_s": 11.135
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [],
+          "caption": "A very tall, thin tree reaches up toward the cloudy sky.",
+          "t_s": 13.609
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [],
+          "caption": "Dense green foliage of cacao trees fills the frame.",
+          "t_s": 16.083
+        },
+        {
+          "index": 7,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "cacao_pod"
+          ],
+          "caption": "A cacao tree with several green pods hanging from its branches.",
+          "t_s": 18.558
+        },
+        {
+          "index": 8,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "cacao_pod"
+          ],
+          "caption": "The camera captures a cacao tree with pods amidst a grassy area.",
+          "t_s": 21.032
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [],
+          "caption": "Looking up at the tall canopy of the shade trees in the plantation.",
+          "t_s": 23.506
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [],
+          "caption": "The upper branches of a tall tree are silhouetted against the bright sky.",
+          "t_s": 25.981
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [],
+          "caption": "A narrow dirt path winds through the tall grass and trees of the farm.",
+          "t_s": 28.455
+        }
+      ],
+      "cacao_visible_frames": [
+        1.237,
+        6.186,
+        18.558,
+        21.032
+      ],
+      "frame_times": [
+        1.237,
+        3.712,
+        6.186,
+        8.66,
+        11.135,
+        13.609,
+        16.083,
+        18.558,
+        21.032,
+        23.506,
+        25.981,
+        28.455
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T13:48:33Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9538.MOV"
     },
     {
       "file": "IMG_9539.MOV",
@@ -332,7 +3527,166 @@
       "transcription_status": "done",
       "yt_id": "ppoCjII2biM",
       "sha256": "70b7ec1d4b6e9f7d09f153a7cc42313adede1c7b569c97cc6ca9cfd347bfc035",
-      "duration_s": 30.927
+      "duration_s": 30.927,
+      "visual_attempts": 1,
+      "visual_description": "A person walks through a cacao plantation and shows green cacao pods growing on a tree trunk before speaking to the camera.",
+      "description": "A person walks through a cacao plantation and shows green cacao pods growing on a tree trunk before speaking to the camera.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "plantation"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "cacao tree"
+          ],
+          "caption": "A person walks through a grove of cacao trees.",
+          "t_s": 1.289
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao tree"
+          ],
+          "caption": "The camera moves past a cacao tree trunk.",
+          "t_s": 3.866
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "cacao tree"
+          ],
+          "caption": "A person in a hat walks away from the camera through the plantation.",
+          "t_s": 6.443
+        },
+        {
+          "index": 3,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "cacao_pod",
+            "hand"
+          ],
+          "caption": "A hand reaches out to touch three green cacao pods growing on a branch.",
+          "t_s": 9.02
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao tree"
+          ],
+          "caption": "A blurry view of the plantation floor and trees.",
+          "t_s": 11.598
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A person in a hat walks through the trees.",
+          "t_s": 14.175
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao tree"
+          ],
+          "caption": "A wide shot of a cacao tree trunk in the plantation.",
+          "t_s": 16.752
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao tree"
+          ],
+          "caption": "A view of the ground covered in dry leaves within the grove.",
+          "t_s": 19.329
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao tree"
+          ],
+          "caption": "A small sapling grows among the leaf litter.",
+          "t_s": 21.907
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man with glasses and a black shirt looks toward the camera.",
+          "t_s": 24.484
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks off to the side while standing under the trees.",
+          "t_s": 27.061
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man speaks directly to the camera in a medium close-up.",
+          "t_s": 29.638
+        }
+      ],
+      "cacao_visible_frames": [
+        9.02
+      ],
+      "frame_times": [
+        1.289,
+        3.866,
+        6.443,
+        9.02,
+        11.598,
+        14.175,
+        16.752,
+        19.329,
+        21.907,
+        24.484,
+        27.061,
+        29.638
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T13:48:51Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9539.MOV"
     },
     {
       "file": "IMG_9541.MOV",
@@ -345,7 +3699,131 @@
       "transcription_status": "no_speech",
       "yt_id": "2zLf74yrE1g",
       "sha256": "bfa4e29630966e62e07b74e055b0bf29b6e5e5bafb11a456e378847e6715bbfa",
-      "duration_s": 8.207
+      "duration_s": 8.207,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows a person's hand pointing at various cacao trees in an outdoor plantation setting.",
+      "description": "A handheld video shows a person's hand pointing at various cacao trees in an outdoor plantation setting.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao tree",
+        "hand",
+        "forest",
+        "plantation"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "cacao tree"
+          ],
+          "caption": "A wide shot of a cacao tree in a lush forest setting.",
+          "t_s": 0.5
+        },
+        {
+          "index": 1,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "cacao tree",
+            "hand"
+          ],
+          "caption": "A hand enters the frame, partially obscuring the view of the cacao trees.",
+          "t_s": 1.5
+        },
+        {
+          "index": 2,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "cacao tree",
+            "hand"
+          ],
+          "caption": "A finger points toward the base of a cacao tree.",
+          "t_s": 2.5
+        },
+        {
+          "index": 3,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "cacao tree",
+            "hand"
+          ],
+          "caption": "A finger points toward the upper branches of the trees.",
+          "t_s": 3.5
+        },
+        {
+          "index": 4,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "cacao tree",
+            "hand"
+          ],
+          "caption": "The hand remains in the upper right corner of the frame.",
+          "t_s": 4.5
+        },
+        {
+          "index": 5,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "cacao tree",
+            "hand"
+          ],
+          "caption": "A finger points toward the lower trunk of the central cacao tree.",
+          "t_s": 5.5
+        },
+        {
+          "index": 6,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "cacao tree"
+          ],
+          "caption": "The hand is removed, showing the full view of the cacao plantation.",
+          "t_s": 6.5
+        },
+        {
+          "index": 7,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "cacao tree"
+          ],
+          "caption": "The camera pans slightly to the right, showing more of the surrounding forest.",
+          "t_s": 7.5
+        }
+      ],
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T13:49:08Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9541.MOV"
     },
     {
       "file": "IMG_9542.MOV",
@@ -358,7 +3836,171 @@
       "transcription_status": "done",
       "yt_id": "5r2wMzY5tyg",
       "sha256": "0260f675c6c7143237a0c80dd8eeec9bd21d0d30ae69c3004d7b93fac052291b",
-      "duration_s": 61.953
+      "duration_s": 61.953,
+      "visual_attempts": 1,
+      "visual_description": "A person walks through a cacao plantation, passing by trees with pods and a spiky trunk. The video captures the lush environment and the individual navigating the leaf-strewn path.",
+      "description": "A person walks through a cacao plantation, passing by trees with pods and a spiky trunk. The video captures the lush environment and the individual navigating the leaf-strewn path.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao trees",
+        "cacao pods",
+        "forest"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "cacao_pod"
+          ],
+          "caption": "A wide shot of a lush green forest with cacao trees.",
+          "t_s": 2.581
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [],
+          "caption": "A close-up of a tree trunk covered in sharp, conical thorns.",
+          "t_s": 7.744
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [],
+          "caption": "A blurry shot through green leaves looking into the forest canopy.",
+          "t_s": 12.907
+        },
+        {
+          "index": 3,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "person",
+            "cacao_pod"
+          ],
+          "caption": "A person in a sun hat walks away down a path covered in dry leaves.",
+          "t_s": 18.07
+        },
+        {
+          "index": 4,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "person",
+            "cacao_pod"
+          ],
+          "caption": "The person continues walking past a fallen branch and scattered pods.",
+          "t_s": 23.232
+        },
+        {
+          "index": 5,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "person",
+            "cacao_pod"
+          ],
+          "caption": "The person walks deeper into the plantation under the shade of cacao trees.",
+          "t_s": 28.395
+        },
+        {
+          "index": 6,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "person",
+            "cacao_pod"
+          ],
+          "caption": "The person walks along a narrow trail surrounded by dense vegetation.",
+          "t_s": 33.558
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A close-up of a man wearing glasses looking towards the camera.",
+          "t_s": 38.721
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The person in the sun hat walks away through a grassy clearing.",
+          "t_s": 43.883
+        },
+        {
+          "index": 9,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "person",
+            "cacao_pod"
+          ],
+          "caption": "The person walks on a leaf-covered path beneath cacao branches.",
+          "t_s": 49.046
+        },
+        {
+          "index": 10,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "person",
+            "cacao_pod"
+          ],
+          "caption": "The person continues walking, passing a tree with a large yellow cacao pod.",
+          "t_s": 54.209
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The person walks away through the forest, framed by tree trunks.",
+          "t_s": 59.372
+        }
+      ],
+      "cacao_visible_frames": [
+        2.581,
+        18.07,
+        23.232,
+        28.395,
+        33.558,
+        49.046,
+        54.209
+      ],
+      "frame_times": [
+        2.581,
+        7.744,
+        12.907,
+        18.07,
+        23.232,
+        28.395,
+        33.558,
+        38.721,
+        43.883,
+        49.046,
+        54.209,
+        59.372
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T13:49:28Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9542.MOV"
     },
     {
       "file": "IMG_9543.MOV",
@@ -371,7 +4013,171 @@
       "transcription_status": "no_speech",
       "yt_id": "84limG_TUI4",
       "sha256": "cb7558e1c85861df608df57ff4798b5788de28a5e9d32624c1cb4752ed8174e5",
-      "duration_s": 28.658
+      "duration_s": 28.658,
+      "visual_attempts": 1,
+      "visual_description": "A person wearing a wide-brimmed hat walks through a dense cacao plantation under a canopy of trees.",
+      "description": "A person wearing a wide-brimmed hat walks through a dense cacao plantation under a canopy of trees.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao trees",
+        "foliage"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "cacao trees"
+          ],
+          "caption": "A person in a hat walks away from the camera through a cacao grove.",
+          "t_s": 1.194
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "trees",
+            "sky"
+          ],
+          "caption": "The camera tilts up towards the tall canopy trees and the sky.",
+          "t_s": 3.582
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao trees"
+          ],
+          "caption": "A view of the dense green foliage of the cacao trees.",
+          "t_s": 5.97
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "cacao trees"
+          ],
+          "caption": "The person continues walking down a leaf-strewn path.",
+          "t_s": 8.359
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "cacao trees"
+          ],
+          "caption": "The person walks deeper into the shaded plantation.",
+          "t_s": 10.747
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "cacao trees"
+          ],
+          "caption": "The camera follows the person from behind as they navigate the path.",
+          "t_s": 13.135
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "cacao trees"
+          ],
+          "caption": "The person walks past a large tree trunk on the right.",
+          "t_s": 15.523
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "cacao trees"
+          ],
+          "caption": "The person holds a mobile phone in their hand while walking.",
+          "t_s": 17.911
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "cacao trees"
+          ],
+          "caption": "The person moves through a patch of sunlight on the forest floor.",
+          "t_s": 20.299
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "cacao trees"
+          ],
+          "caption": "The camera gets closer to the person as they walk.",
+          "t_s": 22.688
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "cacao trees"
+          ],
+          "caption": "The person continues along the trail under the cacao canopy.",
+          "t_s": 25.076
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "cacao trees"
+          ],
+          "caption": "The person walks further ahead into the dense vegetation.",
+          "t_s": 27.464
+        }
+      ],
+      "cacao_visible_frames": [],
+      "frame_times": [
+        1.194,
+        3.582,
+        5.97,
+        8.359,
+        10.747,
+        13.135,
+        15.523,
+        17.911,
+        20.299,
+        22.688,
+        25.076,
+        27.464
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T15:03:24Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9543.MOV"
     },
     {
       "file": "IMG_9544.MOV",
@@ -384,7 +4190,169 @@
       "transcription_status": "done",
       "yt_id": "8mhxDam_PzM",
       "sha256": "368eb5249c9051e9250dde6c7e7d8addf2c6a40cc565a87167140115f93c413f",
-      "duration_s": 12.577
+      "duration_s": 12.577,
+      "visual_attempts": 1,
+      "visual_description": "A person wearing a sun hat and tan clothing walks through a cacao plantation, stopping to look at a leaf and check their phone.",
+      "description": "A person wearing a sun hat and tan clothing walks through a cacao plantation, stopping to look at a leaf and check their phone.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "leaf",
+        "phone"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A person in a sun hat stands in a forest setting with dry leaves on the ground.",
+          "t_s": 0.524
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [],
+          "caption": "A view of the forest floor covered in rocks and dry leaves under cacao trees.",
+          "t_s": 1.572
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The person holds a phone while standing among the trees.",
+          "t_s": 2.62
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The person looks at their phone screen while standing near a large green leaf.",
+          "t_s": 3.668
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The person continues to hold their phone up in the plantation.",
+          "t_s": 4.716
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The person lowers their phone while standing on the rocky ground.",
+          "t_s": 5.764
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The person stands still, holding their phone by their side.",
+          "t_s": 6.813
+        },
+        {
+          "index": 7,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "person",
+            "cacao_pod"
+          ],
+          "caption": "A green cacao pod is visible hanging from a branch above the person.",
+          "t_s": 7.861
+        },
+        {
+          "index": 8,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "person",
+            "cacao_pod"
+          ],
+          "caption": "The person begins to walk forward under the hanging cacao pod.",
+          "t_s": 8.909
+        },
+        {
+          "index": 9,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "person",
+            "cacao_pod"
+          ],
+          "caption": "The person walks past the camera, with the cacao pod visible in the upper frame.",
+          "t_s": 9.957
+        },
+        {
+          "index": 10,
+          "cacao_visible": true,
+          "cacao_stage": "whole_pod",
+          "objects": [
+            "person",
+            "cacao_pod"
+          ],
+          "caption": "The person walks away from the camera through the plantation.",
+          "t_s": 11.005
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The person continues walking deeper into the grove of trees.",
+          "t_s": 12.053
+        }
+      ],
+      "cacao_visible_frames": [
+        7.861,
+        8.909,
+        9.957,
+        11.005
+      ],
+      "frame_times": [
+        0.524,
+        1.572,
+        2.62,
+        3.668,
+        4.716,
+        5.764,
+        6.813,
+        7.861,
+        8.909,
+        9.957,
+        11.005,
+        12.053
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T15:03:47Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9544.MOV"
     },
     {
       "file": "IMG_9545.MOV",
@@ -397,7 +4365,161 @@
       "transcription_status": "done",
       "yt_id": "6lbVS8QHsJs",
       "sha256": "0ab9b3409c23e97b385b4396d8d9a2f2323fc125329c720fd09fa2720443a6f6",
-      "duration_s": 78.387
+      "duration_s": 78.387,
+      "visual_attempts": 1,
+      "visual_description": "A man in a wide-brimmed hat and tan clothing squats in a forest setting, gesturing and speaking toward the camera.",
+      "description": "A man in a wide-brimmed hat and tan clothing squats in a forest setting, gesturing and speaking toward the camera.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "forest",
+        "trees",
+        "rocks"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man in a tan hat and shirt squats in a rocky forest area looking to the side.",
+          "t_s": 3.266
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks up and gestures with his right hand toward a tree branch.",
+          "t_s": 9.798
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks down and gestures with his hand while speaking.",
+          "t_s": 16.331
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man turns his head to look toward the right side of the frame.",
+          "t_s": 22.863
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks back toward the camera and continues speaking.",
+          "t_s": 29.395
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks slightly away from the camera while gesturing.",
+          "t_s": 35.927
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks directly at the camera while squatting on the forest floor.",
+          "t_s": 42.46
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man maintains his position, looking toward the camera lens.",
+          "t_s": 48.992
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man speaks while looking slightly off-camera to the right.",
+          "t_s": 55.524
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man raises his left hand in a small gesture while speaking.",
+          "t_s": 62.056
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man continues to look toward the camera with a neutral expression.",
+          "t_s": 68.589
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man remains squatting in the forest, looking directly at the camera.",
+          "t_s": 75.121
+        }
+      ],
+      "cacao_visible_frames": [],
+      "frame_times": [
+        3.266,
+        9.798,
+        16.331,
+        22.863,
+        29.395,
+        35.927,
+        42.46,
+        48.992,
+        55.524,
+        62.056,
+        68.589,
+        75.121
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T15:04:08Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9545.MOV"
     },
     {
       "file": "IMG_9546.MOV",
@@ -410,7 +4532,160 @@
       "transcription_status": "done",
       "yt_id": "258c8N4YevI",
       "sha256": "638a3174862250702f106029e4a6fb460c8e168f815d553c9581cd90a41a8e0b",
-      "duration_s": 11.71
+      "duration_s": 11.71,
+      "visual_attempts": 1,
+      "visual_description": "A man in a wide-brimmed hat and tan uniform squats in a wooded area with cacao trees in the background. He looks toward the camera and speaks while gesturing slightly.",
+      "description": "A man in a wide-brimmed hat and tan uniform squats in a wooded area with cacao trees in the background. He looks toward the camera and speaks while gesturing slightly.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao trees",
+        "forest floor"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man in a tan hat and shirt squats in a forest setting looking at the camera.",
+          "t_s": 0.5
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man remains in a squatting position, looking directly forward.",
+          "t_s": 1.5
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man continues to look at the camera while squatting on the forest floor.",
+          "t_s": 2.5
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man is seen from a medium shot, positioned among rocks and leaves.",
+          "t_s": 3.5
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man maintains his position, looking slightly to the side of the lens.",
+          "t_s": 4.5
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks directly at the camera again while squatting.",
+          "t_s": 5.5
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man turns his head slightly to his right while speaking.",
+          "t_s": 6.5
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks back toward the camera lens.",
+          "t_s": 7.5
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man continues squatting in the wooded area, looking forward.",
+          "t_s": 8.5
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks slightly upward and to the side.",
+          "t_s": 9.5
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man maintains his squatting posture in the forest.",
+          "t_s": 10.5
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks off-camera to his right while remaining in a squat.",
+          "t_s": 11.5
+        }
+      ],
+      "cacao_visible_frames": [],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5,
+        11.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T15:04:28Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9546.MOV"
     },
     {
       "file": "IMG_9547.MOV",
@@ -423,7 +4698,183 @@
       "transcription_status": "done",
       "yt_id": "lIWvD5x5jMY",
       "sha256": "3b6346f964d843cf226c283875296c2c2ba7996d654a417617ea38b3d1217149",
-      "duration_s": 16.733
+      "duration_s": 16.733,
+      "visual_attempts": 1,
+      "visual_description": "A man in a tan shirt and sun hat stands in an open field before the camera pans to another man in a black shirt standing in front of cacao trees.",
+      "description": "A man in a tan shirt and sun hat stands in an open field before the camera pans to another man in a black shirt standing in front of cacao trees.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "sun hat",
+        "field",
+        "cacao trees",
+        "glasses"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "sun hat"
+          ],
+          "caption": "A man in a tan shirt and sun hat stands in a grassy field.",
+          "t_s": 0.697
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "sun hat",
+            "smartphone"
+          ],
+          "caption": "The man in the sun hat holds a smartphone and gestures with his arm.",
+          "t_s": 2.092
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "sun hat",
+            "smartphone"
+          ],
+          "caption": "The man in the sun hat smiles and looks to the side while holding a phone.",
+          "t_s": 3.486
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "sun hat",
+            "smartphone"
+          ],
+          "caption": "The man in the sun hat stands in the field holding his phone.",
+          "t_s": 4.88
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "sun hat"
+          ],
+          "caption": "The man in the sun hat points toward the camera.",
+          "t_s": 6.275
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "sun hat"
+          ],
+          "caption": "The man in the sun hat smiles with his eyes closed.",
+          "t_s": 7.669
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "glasses",
+            "cacao tree"
+          ],
+          "caption": "The camera pans to a man in glasses standing in front of green foliage.",
+          "t_s": 9.064
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "glasses",
+            "cacao tree"
+          ],
+          "caption": "The man in glasses speaks while standing in a cacao grove.",
+          "t_s": 10.458
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "glasses",
+            "cacao tree"
+          ],
+          "caption": "The man in glasses looks directly at the camera.",
+          "t_s": 11.853
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "glasses",
+            "cacao tree"
+          ],
+          "caption": "The man in glasses continues speaking in the outdoor setting.",
+          "t_s": 13.247
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "glasses",
+            "cacao tree"
+          ],
+          "caption": "The man in glasses looks slightly downward while talking.",
+          "t_s": 14.641
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "glasses",
+            "cacao tree"
+          ],
+          "caption": "The man in glasses smiles while standing among the trees.",
+          "t_s": 16.036
+        }
+      ],
+      "cacao_visible_frames": [],
+      "frame_times": [
+        0.697,
+        2.092,
+        3.486,
+        4.88,
+        6.275,
+        7.669,
+        9.064,
+        10.458,
+        11.853,
+        13.247,
+        14.641,
+        16.036
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T15:04:51Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9547.MOV"
     },
     {
       "file": "IMG_9549.MOV",
@@ -436,7 +4887,95 @@
       "transcription_status": "no_speech",
       "yt_id": "Jqp5PMCCy60",
       "sha256": "11cf7e049cfc5b66f0baf6b9118ec301c15bca140ced472eab5b0e18cdb6f569",
-      "duration_s": 5.437
+      "duration_s": 5.437,
+      "visual_attempts": 1,
+      "visual_description": "A person in a hat walks down a dirt path through a tropical landscape with tall trees and palm fronds. The camera tilts down from the treetops to follow the person as they walk away from the viewer.",
+      "description": "A person in a hat walks down a dirt path through a tropical landscape with tall trees and palm fronds. The camera tilts down from the treetops to follow the person as they walk away from the viewer.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "trees",
+        "palm trees",
+        "dirt path"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "trees",
+            "palm trees"
+          ],
+          "caption": "A low-angle shot looking up at tall tropical trees against a cloudy sky.",
+          "t_s": 0.5
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "trees",
+            "palm trees"
+          ],
+          "caption": "The camera remains pointed upward at the canopy of tropical trees.",
+          "t_s": 1.5
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "trees",
+            "palm trees",
+            "dirt path"
+          ],
+          "caption": "The camera tilts down to show a person in a hat walking away on a dirt path.",
+          "t_s": 2.5
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "trees",
+            "palm trees",
+            "dirt path"
+          ],
+          "caption": "The person continues walking down the path surrounded by dry grass and tropical vegetation.",
+          "t_s": 3.5
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "trees",
+            "palm trees",
+            "dirt path"
+          ],
+          "caption": "The person walks further into the distance along the dirt trail.",
+          "t_s": 4.5
+        }
+      ],
+      "cacao_visible_frames": [],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T15:05:02Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9549.MOV"
     },
     {
       "file": "IMG_9550.MOV",
@@ -449,7 +4988,56 @@
       "transcription_status": "done",
       "yt_id": "efPtmMXx1hc",
       "sha256": "793356326c2bcc065a1ab381fbc98ea928c534c06af2f726fc56fd927df4b3f4",
-      "duration_s": 2.033
+      "duration_s": 2.033,
+      "visual_attempts": 1,
+      "visual_description": "A handheld panning shot of a rural outdoor setting featuring tall trees, palm trees, and a wooden structure.",
+      "description": "A handheld panning shot of a rural outdoor setting featuring tall trees, palm trees, and a wooden structure.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "trees",
+        "palm trees",
+        "wooden structure",
+        "blue barrel",
+        "grass"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "wooden structure",
+            "blue barrel",
+            "trees"
+          ],
+          "caption": "A wide shot of a wooden structure and a blue barrel surrounded by tall, thin trees.",
+          "t_s": 0.5
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "palm tree",
+            "wooden structure",
+            "trees"
+          ],
+          "caption": "The camera pans left to reveal a large palm tree and more dense tropical vegetation.",
+          "t_s": 1.5
+        }
+      ],
+      "cacao_visible_frames": [],
+      "frame_times": [
+        0.5,
+        1.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T15:05:08Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9550.MOV"
     },
     {
       "file": "IMG_9555.MOV",
@@ -462,7 +5050,172 @@
       "transcription_status": "done",
       "yt_id": "w5Qvev7W2XU",
       "sha256": "6ba278c9bbd64b1c48c14324d7c22cb8ba0ba2d8230a0b7d0413da85a8e11683",
-      "duration_s": 33.328
+      "duration_s": 33.328,
+      "visual_attempts": 1,
+      "visual_description": "A man in a sun hat inspects and photographs young cacao seedlings growing in black nursery bags outdoors.",
+      "description": "A man in a sun hat inspects and photographs young cacao seedlings growing in black nursery bags outdoors.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao seedlings",
+        "nursery bags",
+        "smartphone"
+      ],
+      "product_in_frame": false,
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "smartphone",
+            "cacao seedlings"
+          ],
+          "caption": "A man in a tan shirt and sun hat uses a smartphone to take a photo of green seedlings.",
+          "t_s": 1.389
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "cacao seedlings"
+          ],
+          "caption": "The man reaches down toward the base of the young plants near a tree trunk.",
+          "t_s": 4.166
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "smartphone",
+            "cacao seedlings"
+          ],
+          "caption": "The man stands up and looks toward the camera while holding his phone.",
+          "t_s": 6.943
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "smartphone",
+            "cacao seedlings"
+          ],
+          "caption": "The man leans over to inspect the leaves of the seedlings again.",
+          "t_s": 9.721
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "smartphone",
+            "cacao seedlings"
+          ],
+          "caption": "The man stands upright and speaks while gesturing toward the plants.",
+          "t_s": 12.498
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao seedlings"
+          ],
+          "caption": "A close-up view of the vibrant green leaves of the young plants.",
+          "t_s": 15.275
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao seedlings"
+          ],
+          "caption": "The camera moves closer to the foliage of the seedlings.",
+          "t_s": 18.053
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao seedlings"
+          ],
+          "caption": "A blurry close-up shot focusing on the center of the plant cluster.",
+          "t_s": 20.83
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao seedlings"
+          ],
+          "caption": "The camera focuses on individual leaves with some visible damage or spots.",
+          "t_s": 23.607
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao seedlings",
+            "nursery bags"
+          ],
+          "caption": "A low-angle shot shows the seedlings growing out of black plastic nursery bags on the ground.",
+          "t_s": 26.385
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao seedlings",
+            "nursery bags"
+          ],
+          "caption": "A slightly blurred view of several nursery bags lined up on the dirt.",
+          "t_s": 29.162
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao seedlings"
+          ],
+          "caption": "A very blurry, motion-heavy shot of the green plants and a tree trunk.",
+          "t_s": 31.939
+        }
+      ],
+      "cacao_visible_frames": [],
+      "frame_times": [
+        1.389,
+        4.166,
+        6.943,
+        9.721,
+        12.498,
+        15.275,
+        18.053,
+        20.83,
+        23.607,
+        26.385,
+        29.162,
+        31.939
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T15:05:25Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9555.MOV"
     },
     {
       "file": "IMG_9556.MOV",
@@ -475,7 +5228,197 @@
       "transcription_status": "done",
       "yt_id": "6TWK1uKk6qA",
       "sha256": "58e266d1b8a96be42cdf648662563f7c6aa93855e9febce34314215b9e059361",
-      "duration_s": 26.455
+      "duration_s": 26.455,
+      "visual_attempts": 1,
+      "visual_description": "A man in a sun hat stands next to a wooden drying bed filled with cacao beans at different stages of the drying process. He gestures toward the beans while speaking to the camera in an outdoor greenhouse setting.",
+      "description": "A man in a sun hat stands next to a wooden drying bed filled with cacao beans at different stages of the drying process. He gestures toward the beans while speaking to the camera in an outdoor greenhouse setting.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "drying bed",
+        "greenhouse"
+      ],
+      "product_in_frame": true,
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "A man stands beside a drying bed covered in light-colored cacao beans.",
+          "t_s": 1.102
+        },
+        {
+          "index": 1,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "The man points his hand toward the drying cacao beans.",
+          "t_s": 3.307
+        },
+        {
+          "index": 2,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "The man looks toward the camera while gesturing over the drying bed.",
+          "t_s": 5.511
+        },
+        {
+          "index": 3,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "The man looks down at the beans while continuing to speak.",
+          "t_s": 7.716
+        },
+        {
+          "index": 4,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "The man gestures with his hand extended over the wooden frame of the bed.",
+          "t_s": 9.921
+        },
+        {
+          "index": 5,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "The man gestures broadly with his hand while facing the camera.",
+          "t_s": 12.125
+        },
+        {
+          "index": 6,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "A close-up view shows two sections of the drying bed with beans of different colors.",
+          "t_s": 14.33
+        },
+        {
+          "index": 7,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "The man points toward a section of darker, more dried cacao beans.",
+          "t_s": 16.534
+        },
+        {
+          "index": 8,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "The man stands at full height next to the drying bed gesturing with his hand.",
+          "t_s": 18.739
+        },
+        {
+          "index": 9,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "The man looks at the camera while standing beside the wooden structure.",
+          "t_s": 20.944
+        },
+        {
+          "index": 10,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "The man gestures with an open palm toward the drying area.",
+          "t_s": 23.148
+        },
+        {
+          "index": 11,
+          "cacao_visible": true,
+          "cacao_stage": "drying",
+          "objects": [
+            "person",
+            "drying_bed",
+            "cacao_bean"
+          ],
+          "caption": "The man stands still and looks directly into the camera lens.",
+          "t_s": 25.353
+        }
+      ],
+      "cacao_visible_frames": [
+        1.102,
+        3.307,
+        5.511,
+        7.716,
+        9.921,
+        12.125,
+        14.33,
+        16.534,
+        18.739,
+        20.944,
+        23.148,
+        25.353
+      ],
+      "frame_times": [
+        1.102,
+        3.307,
+        5.511,
+        7.716,
+        9.921,
+        12.125,
+        14.33,
+        16.534,
+        18.739,
+        20.944,
+        23.148,
+        25.353
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-11-29T16:24:49Z",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cacau-na-veia-pacaje/IMG_9556.MOV"
     },
     {
       "file": "IMG_9494.HEIC",
