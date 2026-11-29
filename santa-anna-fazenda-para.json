@@ -22,7 +22,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 3150976
+      "size_bytes": 3150976,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7702.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7703.HEIC",
@@ -98,7 +99,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 3828485
+      "size_bytes": 3828485,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7708.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7709.HEIC",
@@ -108,7 +110,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 3678665
+      "size_bytes": 3678665,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7709.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7710.HEIC",
@@ -128,7 +131,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 3239808
+      "size_bytes": 3239808,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7712.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7713.MOV",
@@ -165,7 +169,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 3947662
+      "size_bytes": 3947662,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7715.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7716.MOV",
@@ -189,7 +194,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 4291458
+      "size_bytes": 4291458,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7717.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7718.HEIC",
@@ -199,7 +205,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 3322741
+      "size_bytes": 3322741,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7718.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7721.MOV",
@@ -237,7 +244,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 1675828
+      "size_bytes": 1675828,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7723.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7724.HEIC",
@@ -247,7 +255,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 1765156
+      "size_bytes": 1765156,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7724.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7725.HEIC",
@@ -257,7 +266,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 2087285
+      "size_bytes": 2087285,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7725.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7726.MOV",
@@ -291,7 +301,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 3548515
+      "size_bytes": 3548515,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7731.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7732.HEIC",
@@ -301,7 +312,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 3709709
+      "size_bytes": 3709709,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7732.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7733.HEIC",
@@ -311,7 +323,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 1859405
+      "size_bytes": 1859405,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7733.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7734.MOV",
@@ -335,7 +348,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 3278540
+      "size_bytes": 3278540,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7735.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7736.HEIC",
@@ -345,7 +359,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 2022872
+      "size_bytes": 2022872,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7736.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7737.HEIC",
@@ -355,7 +370,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 2426940
+      "size_bytes": 2426940,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7737.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7738.HEIC",
@@ -365,7 +381,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 2985264
+      "size_bytes": 2985264,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7738.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7739.HEIC",
@@ -375,7 +392,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 2609338
+      "size_bytes": 2609338,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7739.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7740.MOV",
@@ -413,7 +431,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 4209158
+      "size_bytes": 4209158,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7742.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7743.HEIC",
@@ -423,7 +442,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 3228334
+      "size_bytes": 3228334,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7743.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7744.HEIC",
@@ -433,7 +453,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 2462424
+      "size_bytes": 2462424,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7744.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7745.HEIC",
@@ -443,7 +464,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 2066836
+      "size_bytes": 2066836,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7745.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7746.HEIC",
@@ -453,7 +475,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 3983354
+      "size_bytes": 3983354,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7746.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7747.HEIC",
@@ -463,7 +486,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 3157312
+      "size_bytes": 3157312,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7747.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7748.HEIC",
@@ -473,7 +497,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 2979749
+      "size_bytes": 2979749,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7748.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7749.HEIC",
@@ -483,7 +508,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 2986497
+      "size_bytes": 2986497,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7749.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7750.HEIC",
@@ -493,7 +519,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 1967200
+      "size_bytes": 1967200,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7750.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7751.HEIC",
@@ -503,7 +530,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 2312472
+      "size_bytes": 2312472,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7751.HEIC"
     },
     {
       "file": "santa_anna_fazenda/IMG_7752.HEIC",
@@ -513,7 +541,8 @@
       "latitude": 3.0,
       "longitude": 52.0,
       "gps_raw": "3.0, 52.0",
-      "size_bytes": 3001581
+      "size_bytes": 3001581,
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7752.HEIC"
     }
   ]
 }

@@ -309,7 +309,8 @@
       "transcription": null,
       "objects": [],
       "yt_id": null,
-      "status": "PENDING"
+      "status": "PENDING",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2162.HEIC"
     },
     {
       "file": "IMG_2163.HEIC",
@@ -324,7 +325,8 @@
       "transcription": null,
       "objects": [],
       "yt_id": null,
-      "status": "PENDING"
+      "status": "PENDING",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2163.HEIC"
     },
     {
       "file": "IMG_2165.MOV",
@@ -776,7 +778,8 @@
       "transcription": null,
       "objects": [],
       "yt_id": null,
-      "status": "PENDING"
+      "status": "PENDING",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2191.HEIC"
     },
     {
       "file": "IMG_2192.HEIC",
@@ -791,7 +794,8 @@
       "transcription": null,
       "objects": [],
       "yt_id": null,
-      "status": "PENDING"
+      "status": "PENDING",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2192.HEIC"
     },
     {
       "file": "IMG_2193.HEIC",
@@ -806,7 +810,8 @@
       "transcription": null,
       "objects": [],
       "yt_id": null,
-      "status": "PENDING"
+      "status": "PENDING",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2193.HEIC"
     },
     {
       "file": "IMG_2194.MOV",
