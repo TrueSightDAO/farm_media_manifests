@@ -204,7 +204,7 @@
       "error": null,
       "visual_error": "no frames extracted",
       "transcription_error": "IndexError: tuple index out of range",
-      "visual_attempts": 2
+      "visual_attempts": 3
     },
     {
       "file": "IMG_1090.MOV",
@@ -226,7 +226,9 @@
       "yt_id": null,
       "uploaded_at": null,
       "error": null,
-      "transcription_error": "IndexError: tuple index out of range"
+      "transcription_error": "IndexError: tuple index out of range",
+      "visual_attempts": 3,
+      "visual_error": "no frames extracted"
     },
     {
       "file": "IMG_1091.MOV",
@@ -248,7 +250,9 @@
       "yt_id": null,
       "uploaded_at": null,
       "error": null,
-      "transcription_error": "IndexError: tuple index out of range"
+      "transcription_error": "IndexError: tuple index out of range",
+      "visual_attempts": 3,
+      "visual_error": "no frames extracted"
     },
     {
       "file": "IMG_1093.MOV",
@@ -270,7 +274,9 @@
       "yt_id": null,
       "uploaded_at": null,
       "error": null,
-      "transcription_error": "IndexError: tuple index out of range"
+      "transcription_error": "IndexError: tuple index out of range",
+      "visual_attempts": 1,
+      "visual_error": "no frames extracted"
     },
     {
       "file": "IMG_2767.MOV",
