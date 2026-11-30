@@ -26,7 +26,7 @@
       "longitude": -51.1037,
       "gps_raw": "3 deg 33' 25.20\" S, 51 deg 6' 13.32\" W, 108.156 m Above Sea Level",
       "objects": null,
-      "description": "Young farmers taking on field roles at Cristo Rei — a generational handover moment.\n\n📍 Anapu, Pará\n\nIt's important to pay attention to the fact that they are young, young people who are assuming a function in the field, it's a very important moment. We call it this change in the field work, so the young people start doing a work in the field, replacing the activities that before were the parents. We call it family succession. Young people of the cacau. Young people of the cacau.",
+      "description": "Young farmers taking on field roles at Cristo Rei — a generational handover moment.\n\n📍 Anapu, Pará\n\nIt's important to pay attention to the fact that they are young, young people who are assuming a function in the field, it's a very important moment. We call it this change in the field work, so the young people start doing a work in the field, replacing the activities that before were the parents. We call it family succession. Young people of the cacau. Young people of the cacau.\n\nA man in a wide-brimmed hat speaks to the camera while another man stands nearby holding a young cacao sapling in a nursery setting.",
       "place_name": "Anapu",
       "place_address": "CVVW+5G Anapu, Pará, Brazil",
       "place_id": "Egs2ODhDQ1ZWVys1RyImOiQKCg2wPuH9FbgxiuEQChoUChIJT23W_UeGlJIRo4Xq3rF7WLI",
@@ -34,7 +34,189 @@
       "uploaded_at": null,
       "error": null,
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9562.MOV",
-      "preview_url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9562_t1.278.jpg"
+      "preview_url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9562_t1.278.jpg",
+      "transcribed_at_utc": "2026-11-29T19:28:25Z",
+      "visual_setting": "outdoor",
+      "product_in_frame": false,
+      "visual_subjects": [
+        "man",
+        "worker",
+        "cacao sapling",
+        "nursery"
+      ],
+      "transcription_model": "base",
+      "visual_framing": "medium",
+      "transcription_en": "It's important to call attention that are young, but young that are assuming the new function in the field, it's a very important moment. We call this change in the field work. So the young start doing work in the field, substituting the activity that was before the parents. We call this a family succession. Young from the cocoa. Young from the cocoa.",
+      "visual_recorded_at": "2026-11-29T23:50:20Z",
+      "transcription_language": "pt",
+      "frame_times": [
+        1.278,
+        3.833,
+        6.388,
+        8.944,
+        11.499,
+        14.054,
+        16.61,
+        19.165,
+        21.72,
+        24.276,
+        26.831,
+        29.386
+      ],
+      "visual_attempts": 1,
+      "visual_camera": "handheld",
+      "transcription": "É importante chamar atenção que são jovens, só jovens que estão assumindo a função no campo, é um momento muito importante, chamamos isso dessa mudança, né, no trabalho do campo, então jovens começam a fazer um trabalho no campo, substituindo as atividades que antes eram dos pais, chamamos isso de sucessão familiar, jovens do cacau, jovens do cacau, bom.",
+      "cacao_stage": "none",
+      "visual_description": "A man in a wide-brimmed hat speaks to the camera while another man stands nearby holding a young cacao sapling in a nursery setting.",
+      "transcription_status": "done",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "hat"
+          ],
+          "caption": "A man in a wide-brimmed hat gestures while speaking.",
+          "t_s": 1.278
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "person",
+            "hat",
+            "phone"
+          ],
+          "caption": "The man in the hat stands next to another man in a grey shirt.",
+          "t_s": 3.833
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "person",
+            "hat",
+            "phone"
+          ],
+          "caption": "The man in the hat continues to speak while holding a phone.",
+          "t_s": 6.388
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "person",
+            "hat",
+            "phone"
+          ],
+          "caption": "The man in the hat gestures with his hand while talking.",
+          "t_s": 8.944
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "person",
+            "hat",
+            "phone",
+            "cacao sapling"
+          ],
+          "caption": "The man in the grey shirt holds a young cacao sapling in a black plastic bag.",
+          "t_s": 11.499
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "cacao sapling"
+          ],
+          "caption": "A medium shot of the man in the grey shirt holding the sapling.",
+          "t_s": 14.054
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "hat",
+            "phone"
+          ],
+          "caption": "The man in the hat looks directly at the camera.",
+          "t_s": 16.61
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "hat",
+            "phone"
+          ],
+          "caption": "The man in the hat continues his explanation.",
+          "t_s": 19.165
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "hat",
+            "phone"
+          ],
+          "caption": "The man in the hat stands in the nursery path.",
+          "t_s": 21.72
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "hat",
+            "phone"
+          ],
+          "caption": "The man in the hat looks slightly to the side while speaking.",
+          "t_s": 24.276
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "cacao sapling"
+          ],
+          "caption": "The man in the grey shirt smiles while holding the sapling as a hand reaches into the frame.",
+          "t_s": 26.831
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "cacao sapling"
+          ],
+          "caption": "The man in the grey shirt looks down at the cacao sapling he is holding.",
+          "t_s": 29.386
+        }
+      ],
+      "visual_model": "gemini-3-flash-preview"
     },
     {
       "file": "IMG_9569.MOV",
@@ -47,7 +229,7 @@
       "longitude": -51.1034,
       "gps_raw": "3 deg 33' 25.92\" S, 51 deg 6' 12.24\" W, 119.146 m Above Sea Level",
       "objects": null,
-      "description": "The farm sign at Cristo Rei being unveiled.\n\n📍 Anapu, Pará\n\nWe are taking a walk along the boundaries of this plot right now, it's being restored. Move on, new wallet, new farming. Yes, yes.",
+      "description": "The farm sign at Cristo Rei being unveiled.\n\n📍 Anapu, Pará\n\nWe are taking a walk along the boundaries of this plot right now, it's being restored. Move on, new wallet, new farming. Yes, yes.\n\nA group of men walk through an outdoor agricultural field with young plants and a distant pond. One man wears a shirt with a cacao leaf print.",
       "place_name": "Anapu",
       "place_address": "CVVW+5G Anapu, Pará, Brazil",
       "place_id": "Egs2ODhDQ1ZWVys1RyImOiQKCg2wPuH9FbgxiuEQChoUChIJT23W_UeGlJIRo4Xq3rF7WLI",
@@ -55,7 +237,169 @@
       "uploaded_at": null,
       "error": null,
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9569.MOV",
-      "preview_url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9569_t1.004.jpg"
+      "preview_url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9569_t1.004.jpg",
+      "transcribed_at_utc": "2026-11-29T19:29:10Z",
+      "visual_setting": "outdoor",
+      "product_in_frame": false,
+      "visual_subjects": [
+        "person",
+        "field",
+        "plants",
+        "irrigation pipe"
+      ],
+      "transcription_model": "base",
+      "visual_framing": "medium",
+      "transcription_en": "We're taking a walk along the boundaries of this plot right now, it's being restored. Move on, new area, new farm. Yes, yes.",
+      "visual_recorded_at": "2026-11-29T23:50:36Z",
+      "transcription_language": "pt",
+      "frame_times": [
+        1.004,
+        3.013,
+        5.022,
+        7.031,
+        9.04,
+        11.049,
+        13.057,
+        15.066,
+        17.075,
+        19.084,
+        21.093,
+        23.102
+      ],
+      "visual_attempts": 1,
+      "visual_camera": "handheld",
+      "transcription": "E a gente se vê para o encontro dos bão de pão da sua placa. Agora, é o que está na sua espalda. Numa, nuaria, nuaria, nuaria, nuaria. Sim, sim.",
+      "cacao_stage": "none",
+      "visual_description": "A group of men walk through an outdoor agricultural field with young plants and a distant pond. One man wears a shirt with a cacao leaf print.",
+      "transcription_status": "done",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "irrigation pipe"
+          ],
+          "caption": "A man in a green shirt and patterned shorts walks past an irrigation pipe in a field.",
+          "t_s": 1.004
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "Two men walk away from the camera on a dirt path through a field.",
+          "t_s": 3.013
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man in a green shirt walks toward a distant pond surrounded by trees.",
+          "t_s": 5.022
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "Three men walk along a dirt path in a rural landscape.",
+          "t_s": 7.031
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man in a green shirt walks past a row of small leafy plants.",
+          "t_s": 9.04
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "irrigation pipe"
+          ],
+          "caption": "Two men stand in a field, with one pointing toward the distance.",
+          "t_s": 11.049
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "irrigation pipe"
+          ],
+          "caption": "A man in a grey hoodie walks along a path next to an irrigation pipe.",
+          "t_s": 13.057
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "Three men walk together through a field toward a large palm tree.",
+          "t_s": 15.066
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The men continue walking away from the camera on the uneven ground.",
+          "t_s": 17.075
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "irrigation pipe"
+          ],
+          "caption": "A man in a green shirt follows another man in a grey hoodie near a pipe.",
+          "t_s": 19.084
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "irrigation pipe"
+          ],
+          "caption": "A man in a green shirt walks past a black irrigation pipe on the ground.",
+          "t_s": 21.093
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man wearing a wide-brimmed hat and tan clothing stands in the field looking at the camera.",
+          "t_s": 23.102
+        }
+      ],
+      "visual_model": "gemini-3-flash-preview"
     },
     {
       "file": "IMG_9570.MOV",
@@ -68,7 +412,7 @@
       "longitude": -51.103300000000004,
       "gps_raw": "3 deg 33' 26.28\" S, 51 deg 6' 11.88\" W, 107.2 m Above Sea Level",
       "objects": null,
-      "description": "Degraded pasture that will be recovered with cloned cacao under an agroforestry system.\n\n📍 Anapu, Pará\n\nHere is a pasture area and we are going to do the recovery and plant the cacao associated with some agro-pollastase.",
+      "description": "Degraded pasture that will be recovered with cloned cacao under an agroforestry system.\n\n📍 Anapu, Pará\n\nHere is a pasture area and we are going to do the recovery and plant the cacao associated with some agro-pollastase.\n\nA man in a grey long-sleeved shirt stands in a grassy field and speaks to the camera while gesturing with his hands. Another man wearing a sun hat briefly walks behind him in the background.",
       "place_name": "Anapu",
       "place_address": "CVVW+5G Anapu, Pará, Brazil",
       "place_id": "Egs2ODhDQ1ZWVys1RyImOiQKCg2wPuH9FbgxiuEQChoUChIJT23W_UeGlJIRo4Xq3rF7WLI",
@@ -76,7 +420,143 @@
       "uploaded_at": null,
       "error": null,
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9570.MOV",
-      "preview_url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9570_t0.500.jpg"
+      "preview_url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9570_t0.500.jpg",
+      "transcribed_at_utc": "2026-11-29T19:29:17Z",
+      "visual_setting": "outdoor",
+      "product_in_frame": false,
+      "visual_subjects": [
+        "man",
+        "field",
+        "trees"
+      ],
+      "transcription_model": "base",
+      "visual_framing": "medium",
+      "transcription_en": "Here is a area that is from pastas, and we are going to do the recovery and plant the cacau with associated with some agroforests.",
+      "visual_recorded_at": "2026-11-30T00:51:20Z",
+      "transcription_language": "pt",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "visual_attempts": 1,
+      "visual_camera": "handheld",
+      "transcription": "Aqui é uma área que era de pastaz, e a gente vai fazer recuperação e plantar o cacau com o associado com algumas agressuras das tais.",
+      "cacao_stage": "none",
+      "visual_description": "A man in a grey long-sleeved shirt stands in a grassy field and speaks to the camera while gesturing with his hands. Another man wearing a sun hat briefly walks behind him in the background.",
+      "transcription_status": "done",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man in a grey shirt gestures with his hand while standing in a field.",
+          "t_s": 0.5
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "person"
+          ],
+          "caption": "The man speaks with both hands open as another man in a hat appears behind him.",
+          "t_s": 1.5
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "person"
+          ],
+          "caption": "The man in the foreground continues speaking while the man in the hat walks past.",
+          "t_s": 2.5
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man gestures with his left hand while looking slightly off-camera.",
+          "t_s": 3.5
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man stands with his hands at his sides in the middle of the field.",
+          "t_s": 4.5
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man gestures outward with his left hand while speaking.",
+          "t_s": 5.5
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man brings his hands together in front of him.",
+          "t_s": 6.5
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man gestures with his left hand again while looking at the camera.",
+          "t_s": 7.5
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man holds his hands together and looks directly forward.",
+          "t_s": 8.5
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks off to the side while holding his hands together.",
+          "t_s": 9.5
+        }
+      ],
+      "visual_model": "gemini-3-flash-preview"
     },
     {
       "file": "IMG_9571.MOV",
@@ -89,7 +569,7 @@
       "longitude": -51.103300000000004,
       "gps_raw": "3 deg 33' 26.28\" S, 51 deg 6' 11.88\" W, 112.487 m Above Sea Level",
       "objects": null,
-      "description": "Site Cristo Rei — land previously used for cattle by the former owner, now being converted.\n\n📍 Anapu, Pará\n\nHere is the Christ King site, here is an area that we had here the old owner before, he moved with the pecuária, we arrived, we are doing the recovery of this area, which is the area that used to be pasture, we moved with the cattle, we removed the deer, we are going to do a recovery of this area that is degraded, we are going to recover with the cacau and with the Agrofrostal system, here we still have it in the cappine, we are eliminating the little cappine to plant the cacau and recover this area and leave a more propitious area in case of more organic matter, because in this area that has little organic matter, we came to structure with the cacau cloned, which is a cacau that comes with a financial result a little faster, because it produces first than the hybrid cacau and faster, so we did this recovery also aiming at the wolf and the recovery of the area good",
+      "description": "Site Cristo Rei — land previously used for cattle by the former owner, now being converted.\n\n📍 Anapu, Pará\n\nHere is the Christ King site, here is an area that we had here the old owner before, he moved with the pecuária, we arrived, we are doing the recovery of this area, which is the area that used to be pasture, we moved with the cattle, we removed the deer, we are going to do a recovery of this area that is degraded, we are going to recover with the cacau and with the Agrofrostal system, here we still have it in the cappine, we are eliminating the little cappine to plant the cacau and recover this area and leave a more propitious area in case of more organic matter, because in this area that has little organic matter, we came to structure with the cacau cloned, which is a cacau that comes with a financial result a little faster, because it produces first than the hybrid cacau and faster, so we did this recovery also aiming at the wolf and the recovery of the area good\n\nA man stands in a rural field with a forested hill in the background, speaking and gesturing with his hands.",
       "place_name": "Anapu",
       "place_address": "CVVW+5G Anapu, Pará, Brazil",
       "place_id": "Egs2ODhDQ1ZWVys1RyImOiQKCg2wPuH9FbgxiuEQChoUChIJT23W_UeGlJIRo4Xq3rF7WLI",
@@ -97,7 +577,164 @@
       "uploaded_at": null,
       "error": null,
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9571.MOV",
-      "preview_url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9571_t2.533.jpg"
+      "preview_url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9571_t2.533.jpg",
+      "transcribed_at_utc": "2026-11-29T19:30:57Z",
+      "visual_setting": "outdoor",
+      "product_in_frame": false,
+      "visual_subjects": [
+        "man",
+        "field",
+        "forest",
+        "hill"
+      ],
+      "transcription_model": "base",
+      "visual_framing": "medium",
+      "transcription_en": "It's the name, right? The name, right? It's the site here. Here is the king's site. This is a area where we had the antidote. We got here, we got it. We are going to make this area's recovery. The area where we were passing by. We got it. We removed it. We are going to make this area's recovery. It's degraded. We are going to cover this area's recovery. This area, yet, is in the engine. We have a littlebew danke backup. From this area, we are going to cover this area's recovery. We're going to cover this area's recovery. This area is almost in the former petroleum tank. From this area, we have a structural tank become columns filled, so this district is much higher and more active. Here there are much water export. Because it produces the firstzieh of equilibrium Vanu czyli ra. and produces more RAM. also the loop and the recovery of the air",
+      "visual_recorded_at": "2026-11-30T00:51:38Z",
+      "transcription_language": "pt",
+      "frame_times": [
+        2.533,
+        7.6,
+        12.666,
+        17.733,
+        22.8,
+        27.866,
+        32.933,
+        37.999,
+        43.066,
+        48.133,
+        53.199,
+        58.266
+      ],
+      "visual_attempts": 1,
+      "visual_camera": "handheld",
+      "transcription": "Fazendo a nome? A nome fazenda? O sítio aqui. Aqui é o sítio Cristo Rei. Aqui é uma área que... A gente... Tinha aqui o antigo dono, antes da gente... Ele mexia com o pecuária, a gente chegou... A gente vai fazendo a recuperação dessa área, que é a área que era de pastagem, mexia com o gado. A gente retirou, no caso o gado, a gente vai fazer uma recuperação dessa área, que está degradada, a gente vai recuperar com o cacau. E com o sistema agrofora e tal. Aqui ainda tem aí um capim, a gente está eliminando aos poucos capim, para plantar o cacau, recuperar essa área e deixar uma área mais propícia, no caso, mais material gâmbia. Porque no caso, essa área tem um pouco material gâmbia. A gente veio com estruturar o cacau colonado, que é um cacau que chega um resultado financeiro um pouco mais rápido, porque ele produz primeiro do que o cacau, o híbrido, né? E mais rápido. Então a gente fez essa recuperação também, o lucro e a recuperação também da área. Bom.",
+      "cacao_stage": "none",
+      "visual_description": "A man stands in a rural field with a forested hill in the background, speaking and gesturing with his hands.",
+      "transcription_status": "done",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man in a grey long-sleeved shirt smiles at the camera in a field.",
+          "t_s": 2.533
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks directly at the camera and begins to speak.",
+          "t_s": 7.6
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man turns his head slightly to the side while talking.",
+          "t_s": 12.666
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man gestures with his hands clasped together in front of him.",
+          "t_s": 17.733
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man continues speaking with one hand raised slightly.",
+          "t_s": 22.8
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man gestures with both hands while looking towards the camera.",
+          "t_s": 27.866
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man points his arm out to the side towards the landscape.",
+          "t_s": 32.933
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks at the camera with a neutral expression and one hand raised.",
+          "t_s": 37.999
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man gestures with his right hand while speaking.",
+          "t_s": 43.066
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks down at his hands while gesturing.",
+          "t_s": 48.133
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man continues his explanation with active hand movements.",
+          "t_s": 53.199
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man gestures with both hands open while looking off-camera.",
+          "t_s": 58.266
+        }
+      ],
+      "visual_model": "gemini-3-flash-preview"
     },
     {
       "file": "IMG_9572.MOV",
@@ -110,7 +747,7 @@
       "longitude": -51.103300000000004,
       "gps_raw": "3 deg 33' 26.28\" S, 51 deg 6' 11.88\" W, 111.698 m Above Sea Level",
       "objects": null,
-      "description": "Counting the seedlings: 1,300 cloned cacao plants in the ground.\n\n📍 Anapu, Pará\n\n1,300 plants, 1,500 and more 300 plants Ok Good, 1,300 Ok",
+      "description": "Counting the seedlings: 1,300 cloned cacao plants in the ground.\n\n📍 Anapu, Pará\n\n1,300 plants, 1,500 and more 300 plants Ok Good, 1,300 Ok\n\nA man in a wide-brimmed hat speaks to the camera in a field of young cacao saplings, followed by a shot of the field and another man giving a thumbs up.",
       "place_name": "Anapu",
       "place_address": "CVVW+5G Anapu, Pará, Brazil",
       "place_id": "Egs2ODhDQ1ZWVys1RyImOiQKCg2wPuH9FbgxiuEQChoUChIJT23W_UeGlJIRo4Xq3rF7WLI",
@@ -118,7 +755,127 @@
       "uploaded_at": null,
       "error": null,
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9572.MOV",
-      "preview_url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9572_t0.500.jpg"
+      "preview_url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9572_t0.500.jpg",
+      "transcribed_at_utc": "2026-11-29T19:31:13Z",
+      "visual_setting": "outdoor",
+      "product_in_frame": false,
+      "visual_subjects": [
+        "man",
+        "cacao saplings",
+        "field",
+        "irrigation pipe"
+      ],
+      "transcription_model": "base",
+      "visual_framing": "medium",
+      "transcription_en": "And there are over 300 plants. New plants? New and more 300 plants. Ok, here we go. Ok.",
+      "visual_recorded_at": "2026-11-30T01:52:17Z",
+      "transcription_language": "pt",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_attempts": 1,
+      "visual_camera": "handheld",
+      "transcription": "trezentas plantas, meu e mais trezentas plantas, ok aqui, bom, ok",
+      "cacao_stage": "none",
+      "visual_description": "A man in a wide-brimmed hat speaks to the camera in a field of young cacao saplings, followed by a shot of the field and another man giving a thumbs up.",
+      "transcription_status": "done",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "hat",
+            "irrigation pipe"
+          ],
+          "caption": "A man in a tan polo shirt and wide-brimmed hat stands in a field.",
+          "t_s": 0.5
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "hat"
+          ],
+          "caption": "The man looks directly at the camera while standing in the field.",
+          "t_s": 1.5
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "hat"
+          ],
+          "caption": "The man raises one finger while speaking.",
+          "t_s": 2.5
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "hat"
+          ],
+          "caption": "The man raises three fingers toward the camera.",
+          "t_s": 3.5
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man",
+            "hat"
+          ],
+          "caption": "The man continues speaking in the outdoor setting.",
+          "t_s": 4.5
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao saplings",
+            "irrigation pipe"
+          ],
+          "caption": "A view of the field showing young cacao saplings and irrigation lines.",
+          "t_s": 5.5
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man"
+          ],
+          "caption": "A different man in a grey long-sleeved shirt stands in the field.",
+          "t_s": 6.5
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "man"
+          ],
+          "caption": "The man in the grey shirt gives a thumbs up to the camera.",
+          "t_s": 7.5
+        }
+      ],
+      "visual_model": "gemini-3-flash-preview"
     },
     {
       "file": "IMG_9577.MOV",
@@ -131,7 +888,7 @@
       "longitude": -51.1032,
       "gps_raw": "3 deg 33' 27.36\" S, 51 deg 6' 11.52\" W, 96.513 m Above Sea Level",
       "objects": null,
-      "description": "The irrigation system being opened for inspection.\n\n📍 Anapu, Pará\n\nSo, the irrigation system is up and running. Look at this. It's all here. Yes, okay.",
+      "description": "The irrigation system being opened for inspection.\n\n📍 Anapu, Pará\n\nSo, the irrigation system is up and running. Look at this. It's all here. Yes, okay.\n\nA handheld video captures a hillside cacao plantation with young saplings and an irrigation system under a cloudy sky. The camera pans across the field, showing the black irrigation pipes and small cacao plants supported by stakes.",
       "place_name": "Anapu",
       "place_address": "CVVW+5G Anapu, Pará, Brazil",
       "place_id": "Egs2ODhDQ1ZWVys1RyImOiQKCg2wPuH9FbgxiuEQChoUChIJT23W_UeGlJIRo4Xq3rF7WLI",
@@ -139,7 +896,179 @@
       "uploaded_at": null,
       "error": null,
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9577.MOV",
-      "preview_url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9577_t0.615.jpg"
+      "preview_url": "https://raw.githubusercontent.com/TrueSightDAO/farm-media-raw/main/cristo-rei-pacaje-para/frames/IMG_9577_t0.615.jpg",
+      "transcribed_at_utc": "2026-11-29T19:31:25Z",
+      "visual_setting": "outdoor",
+      "product_in_frame": false,
+      "visual_subjects": [
+        "cacao saplings",
+        "irrigation pipe",
+        "hillside",
+        "field",
+        "person"
+      ],
+      "transcription_model": "base",
+      "visual_framing": "wide",
+      "transcription_en": "So, the irrigation system is up and running, look at this.",
+      "visual_recorded_at": "2026-11-30T01:52:35Z",
+      "transcription_language": "pt",
+      "frame_times": [
+        0.615,
+        1.845,
+        3.075,
+        4.306,
+        5.536,
+        6.766,
+        7.996,
+        9.226,
+        10.456,
+        11.687,
+        12.917,
+        14.147
+      ],
+      "visual_attempts": 1,
+      "visual_camera": "handheld",
+      "transcription": "Então, o sistema de irrigação está acreditado. Olha isso.",
+      "cacao_stage": "none",
+      "visual_description": "A handheld video captures a hillside cacao plantation with young saplings and an irrigation system under a cloudy sky. The camera pans across the field, showing the black irrigation pipes and small cacao plants supported by stakes.",
+      "transcription_status": "done",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "field"
+          ],
+          "caption": "A wide shot of a grassy hillside with a person standing in the distance under a cloudy sky.",
+          "t_s": 0.615
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "irrigation pipe",
+            "stump"
+          ],
+          "caption": "A black irrigation pipe runs across a patch of dry and green grass near a tree stump.",
+          "t_s": 1.845
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "irrigation pipe",
+            "cacao sapling"
+          ],
+          "caption": "The camera focuses on a young cacao sapling next to an irrigation line.",
+          "t_s": 3.075
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "irrigation pipe",
+            "cacao sapling",
+            "person"
+          ],
+          "caption": "A view of the hillside showing the irrigation pipe leading toward a small plant with a person in the background.",
+          "t_s": 4.306
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "irrigation pipe",
+            "grass"
+          ],
+          "caption": "The camera pans down toward a patch of thick green grass and the end of an irrigation pipe.",
+          "t_s": 5.536
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "irrigation pipe",
+            "grass"
+          ],
+          "caption": "An irrigation pipe cuts through a field of mixed weeds and grasses.",
+          "t_s": 6.766
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "irrigation pipe",
+            "stake"
+          ],
+          "caption": "A wooden stake stands near a black irrigation pipe in a weedy area.",
+          "t_s": 7.996
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "irrigation pipe",
+            "stake"
+          ],
+          "caption": "The camera moves closer to the irrigation pipe and a support stake.",
+          "t_s": 9.226
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "irrigation pipe",
+            "stake",
+            "cacao sapling"
+          ],
+          "caption": "A small cacao sapling is visible near the base of a support stake and the irrigation line.",
+          "t_s": 10.456
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "irrigation pipe",
+            "stake"
+          ],
+          "caption": "A close-up view of the irrigation pipe passing by a wooden stake in the soil.",
+          "t_s": 11.687
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "irrigation pipe",
+            "cacao sapling"
+          ],
+          "caption": "A wide view of the hillside showing the irrigation pipe spraying water near young plants.",
+          "t_s": 12.917
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "irrigation pipe",
+            "stake"
+          ],
+          "caption": "The camera looks down at the irrigation pipe and a stake surrounded by low-lying vegetation.",
+          "t_s": 14.147
+        }
+      ],
+      "visual_model": "gemini-3-flash-preview"
     },
     {
       "file": "IMG_9578.MOV",
@@ -152,14 +1081,176 @@
       "longitude": -51.103300000000004,
       "gps_raw": "3 deg 33' 27.36\" S, 51 deg 6' 11.88\" W, 102.316 m Above Sea Level",
       "objects": null,
-      "description": "A different irrigation setup from the Bahia farms — good water pressure.\n\n📍 Anapu, Pará\n\nlook at the rows of cantesia soo the system of this farm irrigation is quite different from powers it doesn't seem as likely to jam as what we saw when I was on powers farm the other day",
+      "description": "A different irrigation setup from the Bahia farms — good water pressure.\n\n📍 Anapu, Pará\n\nlook at the rows of cantesia soo the system of this farm irrigation is quite different from powers it doesn't seem as likely to jam as what we saw when I was on powers farm the other day\n\nA handheld video shows a hillside cacao plantation with young saplings and irrigation lines, ending with a close-up of a man in a branded t-shirt.",
       "place_name": "Anapu",
       "place_address": "CVVW+5G Anapu, Pará, Brazil",
       "place_id": "Egs2ODhDQ1ZWVys1RyImOiQKCg2wPuH9FbgxiuEQChoUChIJT23W_UeGlJIRo4Xq3rF7WLI",
       "yt_id": "JhT6G6_fbxo",
       "uploaded_at": null,
       "error": null,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9578.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9578.MOV",
+      "transcribed_at_utc": "2026-11-29T19:32:04Z",
+      "visual_setting": "outdoor",
+      "product_in_frame": false,
+      "visual_subjects": [
+        "cacao saplings",
+        "irrigation pipe",
+        "man",
+        "hillside"
+      ],
+      "transcription_model": "base",
+      "visual_framing": "mixed",
+      "transcription_en": "Look at the rows of kenters here, soot. The system of this farm, where irrigation is quite different from farmers. It doesn't seem as likely to jam as what we saw when I was on a farm the other day.",
+      "visual_recorded_at": "2026-11-30T02:53:11Z",
+      "transcription_language": "pt",
+      "frame_times": [
+        1.464,
+        4.392,
+        7.32,
+        10.248,
+        13.176,
+        16.104,
+        19.032,
+        21.96,
+        24.888,
+        27.816,
+        30.744,
+        33.672
+      ],
+      "visual_attempts": 1,
+      "visual_camera": "handheld",
+      "transcription": "A gente tem o rosto de câncero, a câncero é um sistema de fã. A sistema de fã é muito diferente da fã. Não tem nada que ser muito legal para o jane, como vimos em que eu tinha fã de fã de fã de fã.",
+      "cacao_stage": "none",
+      "visual_description": "A handheld video shows a hillside cacao plantation with young saplings and irrigation lines, ending with a close-up of a man in a branded t-shirt.",
+      "transcription_status": "done",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao saplings",
+            "irrigation pipe"
+          ],
+          "caption": "A wide view of a hillside with young cacao saplings and black irrigation lines.",
+          "t_s": 1.464
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "weeds"
+          ],
+          "caption": "A close-up view of weeds and dry soil on the ground.",
+          "t_s": 4.392
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao sapling",
+            "irrigation pipe"
+          ],
+          "caption": "A young cacao sapling grows near a black irrigation pipe.",
+          "t_s": 7.32
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "irrigation pipe"
+          ],
+          "caption": "A black irrigation pipe runs across the dry, sloped terrain.",
+          "t_s": 10.248
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao saplings",
+            "irrigation pipe"
+          ],
+          "caption": "Several small cacao saplings are scattered across the hillside.",
+          "t_s": 13.176
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao sapling",
+            "irrigation pipe"
+          ],
+          "caption": "A close-up of an irrigation pipe near the base of a small cacao plant.",
+          "t_s": 16.104
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "irrigation pipe"
+          ],
+          "caption": "An irrigation pipe lies on the ground amidst sparse vegetation.",
+          "t_s": 19.032
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao sapling",
+            "irrigation pipe"
+          ],
+          "caption": "A young cacao plant with light green leaves stands near an irrigation line.",
+          "t_s": 21.96
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao sapling"
+          ],
+          "caption": "A top-down view of a small cacao sapling in the soil.",
+          "t_s": 24.888
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "hillside"
+          ],
+          "caption": "A view looking up the slope of the plantation toward the sky.",
+          "t_s": 27.816
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man wearing glasses and a black t-shirt looks toward the camera.",
+          "t_s": 30.744
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A close-up of the man showing the branding on his t-shirt.",
+          "t_s": 33.672
+        }
+      ],
+      "visual_model": "gemini-3-flash-preview"
     },
     {
       "file": "IMG_9583.MOV",
@@ -172,14 +1263,176 @@
       "longitude": -51.1039,
       "gps_raw": "3 deg 33' 28.44\" S, 51 deg 6' 14.04\" W, 100.804 m Above Sea Level",
       "objects": null,
-      "description": "Walking the final boundary of the new plot — roughly 1 hectare, about 1,000 trees, mixed varieties.\n\n📍 Anapu, Pará\n\nalong the final boundaries of the new plot. It really marked it out like this. It's quite a long walk. I think it's probably like around one hectare, which is usually around 1000 trees. There's a different variety of trees at all the plots. So, that's how far I've walked.",
+      "description": "Walking the final boundary of the new plot — roughly 1 hectare, about 1,000 trees, mixed varieties.\n\n📍 Anapu, Pará\n\nalong the final boundaries of the new plot. It really marked it out like this. It's quite a long walk. I think it's probably like around one hectare, which is usually around 1000 trees. There's a different variety of trees at all the plots. So, that's how far I've walked.\n\nA man in an 'Agroverse' t-shirt walks through a cleared field with young saplings and palm trees in the background.",
       "place_name": "Anapu",
       "place_address": "CVVW+5G Anapu, Pará, Brazil",
       "place_id": "Egs2ODhDQ1ZWVys1RyImOiQKCg2wPuH9FbgxiuEQChoUChIJT23W_UeGlJIRo4Xq3rF7WLI",
       "yt_id": "N9wc6E78GHI",
       "uploaded_at": null,
       "error": null,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9583.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9583.MOV",
+      "transcribed_at_utc": "2026-11-29T19:32:24Z",
+      "visual_setting": "outdoor",
+      "product_in_frame": false,
+      "visual_subjects": [
+        "person",
+        "saplings",
+        "field",
+        "palm trees"
+      ],
+      "transcription_model": "base",
+      "visual_framing": "mixed",
+      "transcription_en": "along the final boundaries of the new quad, it's really marked it out like this, right? Oh good one. It's quite a long walk. I think it's probably like around one hectare, which you see around 1000 trees. There's a different variety of trees at all the... so that's how far I've walked.",
+      "visual_recorded_at": "2026-11-30T02:53:28Z",
+      "transcription_language": "pt",
+      "frame_times": [
+        1.61,
+        4.83,
+        8.05,
+        11.27,
+        14.49,
+        17.71,
+        20.929,
+        24.149,
+        27.369,
+        30.589,
+        33.809,
+        37.029
+      ],
+      "visual_attempts": 1,
+      "visual_camera": "handheld",
+      "transcription": "Ainda é muito bem. Eu acho que é uma de uma peça. A gente tem 1.000 tris. Tem uma variedade de tris. E todo o que... Então... É como eu perdi. Eu acho que é muito bem. Eu acho que é muito bem. Eu acho que é muito bem. É muito bem. Eu acho que é muito bem. É muito bem.",
+      "cacao_stage": "none",
+      "visual_description": "A man in an 'Agroverse' t-shirt walks through a cleared field with young saplings and palm trees in the background.",
+      "transcription_status": "done",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "saplings",
+            "palm trees"
+          ],
+          "caption": "A wide shot of a cleared field with small saplings and a line of palm trees in the distance.",
+          "t_s": 1.61
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "saplings",
+            "palm trees"
+          ],
+          "caption": "The camera pans across the dry, cleared ground showing sparse vegetation.",
+          "t_s": 4.83
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "saplings",
+            "palm trees"
+          ],
+          "caption": "Small green plants are visible among the dry brush on the hillside.",
+          "t_s": 8.05
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "palm trees"
+          ],
+          "caption": "The view shifts across the open field toward a dense forest of palm trees.",
+          "t_s": 11.27
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man wearing glasses and a black t-shirt appears in a medium close-up shot.",
+          "t_s": 14.49
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "palm trees"
+          ],
+          "caption": "The camera looks down at the ground showing dry organic matter and a small palm sapling.",
+          "t_s": 17.71
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks off-camera while walking through the field.",
+          "t_s": 20.929
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A close-up of the man speaking as he moves through the outdoor setting.",
+          "t_s": 24.149
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "grass"
+          ],
+          "caption": "A close-up shot of a small patch of green grass growing through dry mulch.",
+          "t_s": 27.369
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "palm sapling",
+            "palm trees"
+          ],
+          "caption": "A young palm frond stands out against the dry ground near a fence line.",
+          "t_s": 30.589
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "saplings"
+          ],
+          "caption": "A wide view of the sloping field with several young plants scattered across it.",
+          "t_s": 33.809
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "building",
+            "trees"
+          ],
+          "caption": "A distant view of a small building and trees at the edge of the cleared land.",
+          "t_s": 37.029
+        }
+      ],
+      "visual_model": "gemini-3-flash-preview"
     },
     {
       "file": "IMG_9587.MOV",
@@ -192,14 +1445,178 @@
       "longitude": -51.1043,
       "gps_raw": "3 deg 33' 27.00\" S, 51 deg 6' 15.48\" W, 107.731 m Above Sea Level",
       "objects": null,
-      "description": "Walking to the boundary marker (marco) on the far side; the plot becoming an agroforestry system.\n\n📍 Anapu, Pará\n\nThis is the other edge. I think we are going to be walking through the marker on that side. Some more insects. This used to be a pasture plot. They are turning this pasture plot into agroforestry system. Finally, we are at the final edge.",
+      "description": "Walking to the boundary marker (marco) on the far side; the plot becoming an agroforestry system.\n\n📍 Anapu, Pará\n\nThis is the other edge. I think we are going to be walking through the marker on that side. Some more insects. This used to be a pasture plot. They are turning this pasture plot into agroforestry system. Finally, we are at the final edge.\n\nA person walks through a field of young palm and cacao saplings under a cloudy sky.",
       "place_name": "Anapu",
       "place_address": "CVVW+5G Anapu, Pará, Brazil",
       "place_id": "Egs2ODhDQ1ZWVys1RyImOiQKCg2wPuH9FbgxiuEQChoUChIJT23W_UeGlJIRo4Xq3rF7WLI",
       "yt_id": "vvgOgDWVR04",
       "uploaded_at": null,
       "error": null,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9587.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9587.MOV",
+      "transcribed_at_utc": "2026-11-29T19:32:59Z",
+      "visual_setting": "outdoor",
+      "product_in_frame": false,
+      "visual_subjects": [
+        "person",
+        "cacao sapling",
+        "palm sapling",
+        "field",
+        "hills"
+      ],
+      "transcription_model": "base",
+      "visual_framing": "mixed",
+      "transcription_en": "This is the other edge. I think we are going to be walking through the marker on that side. Look at how cheap. Some more insects. It used to be a pasture plot. They are Alternating this pasture plot into agroforestry system. Finally, we are at the final edge.",
+      "visual_recorded_at": "2026-11-30T03:54:18Z",
+      "transcription_language": "pt",
+      "frame_times": [
+        1.867,
+        5.603,
+        9.338,
+        13.072,
+        16.808,
+        20.543,
+        24.277,
+        28.012,
+        31.747,
+        35.483,
+        39.218,
+        42.953
+      ],
+      "visual_attempts": 1,
+      "visual_camera": "handheld",
+      "transcription": "Esse é o outro lado. Eu acho que nós vamos sermos na máscara da saída. Vamos ver o que é o cheio. Eles são mais insaisos. Eles são mais insaisosos. Eles são mais insaisosos. Eles são mais insaisos. Eles são mais insaisos. Eles são mais insaisos. A façada de agraforação é saída. A façada de agraforação é saída. Ok, finalmente nós estamos na final da saída. É isso.",
+      "cacao_stage": "none",
+      "visual_description": "A person walks through a field of young palm and cacao saplings under a cloudy sky.",
+      "transcription_status": "done",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "palm sapling",
+            "field"
+          ],
+          "caption": "A wide shot of a field with young palm saplings and dry grass.",
+          "t_s": 1.867
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "palm sapling",
+            "field"
+          ],
+          "caption": "The camera pans across the field showing more young plants.",
+          "t_s": 5.603
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "field"
+          ],
+          "caption": "A person's hand points toward the saplings in the field.",
+          "t_s": 9.338
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "palm sapling",
+            "field"
+          ],
+          "caption": "A view of several young palm saplings scattered across the dry ground.",
+          "t_s": 13.072
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A close-up of a person wearing glasses and a black t-shirt.",
+          "t_s": 16.808
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "cacao sapling"
+          ],
+          "caption": "A small cacao sapling with a few brown leaves grows in the dry soil.",
+          "t_s": 20.543
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "palm sapling",
+            "field"
+          ],
+          "caption": "The camera moves past more palm saplings and dry vegetation.",
+          "t_s": 24.277
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The person looks toward the side while walking through the field.",
+          "t_s": 28.012
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A medium shot of the person in the black t-shirt with hills in the background.",
+          "t_s": 31.747
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The person continues to walk and talk while looking off-camera.",
+          "t_s": 35.483
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A side profile of the person as they move through the outdoor setting.",
+          "t_s": 39.218
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "fence",
+            "trees"
+          ],
+          "caption": "A blurry shot of a wire fence and trees under a cloudy sky.",
+          "t_s": 42.953
+        }
+      ],
+      "visual_model": "gemini-3-flash-preview"
     },
     {
       "file": "IMG_9590.MOV",
@@ -212,14 +1629,99 @@
       "longitude": -51.104,
       "gps_raw": "3 deg 33' 25.92\" S, 51 deg 6' 14.40\" W, 108.967 m Above Sea Level",
       "objects": null,
-      "description": "On the plot boundary during the restoration walk.\n\n📍 Anapu, Pará\n\nThe plant got too dry because of the dehydration.",
+      "description": "On the plot boundary during the restoration walk.\n\n📍 Anapu, Pará\n\nThe plant got too dry because of the dehydration.\n\nA handheld camera pans across a field of dry grass and soil, focusing on a small withered plant with brown leaves.",
       "place_name": "Anapu",
       "place_address": "CVVW+5G Anapu, Pará, Brazil",
       "place_id": "Egs2ODhDQ1ZWVys1RyImOiQKCg2wPuH9FbgxiuEQChoUChIJT23W_UeGlJIRo4Xq3rF7WLI",
       "yt_id": "wh6iby67hNw",
       "uploaded_at": null,
       "error": null,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9590.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9590.MOV",
+      "transcribed_at_utc": "2026-11-29T19:33:12Z",
+      "visual_setting": "outdoor",
+      "product_in_frame": false,
+      "visual_subjects": [
+        "withered plant",
+        "dry grass",
+        "soil",
+        "field"
+      ],
+      "transcription_model": "base",
+      "visual_framing": "medium",
+      "transcription_en": "The plan got to dry because of the heat and the size of dehydration.",
+      "visual_recorded_at": "2026-11-30T03:54:29Z",
+      "transcription_language": "pt",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_attempts": 1,
+      "visual_camera": "handheld",
+      "transcription": "O plano tem que ir por causa da hidrisa de hidrisa.",
+      "cacao_stage": "none",
+      "visual_description": "A handheld camera pans across a field of dry grass and soil, focusing on a small withered plant with brown leaves.",
+      "transcription_status": "done",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "withered plant",
+            "dry grass"
+          ],
+          "caption": "A close-up view of a small withered plant with brown leaves in a dry field.",
+          "t_s": 0.5
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "withered plant",
+            "dry grass"
+          ],
+          "caption": "The camera shifts slightly, showing the withered plant against a background of green and dry grass.",
+          "t_s": 1.5
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "withered plant",
+            "dry grass"
+          ],
+          "caption": "The withered plant remains the central focus as the camera moves.",
+          "t_s": 2.5
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "withered plant",
+            "dry grass"
+          ],
+          "caption": "A slightly different angle of the same withered plant in the field.",
+          "t_s": 3.5
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "withered plant",
+            "dry grass"
+          ],
+          "caption": "The camera pans further down, showing more of the dry soil and surrounding vegetation.",
+          "t_s": 4.5
+        }
+      ],
+      "visual_model": "gemini-3-flash-preview"
     },
     {
       "file": "IMG_9591.MOV",
@@ -232,14 +1734,63 @@
       "longitude": -51.104,
       "gps_raw": "3 deg 33' 25.92\" S, 51 deg 6' 14.40\" W, 108.472 m Above Sea Level",
       "objects": null,
-      "description": "On the restoration plot walk.\n\n📍 Anapu, Pará\n\nOK",
+      "description": "On the restoration plot walk.\n\n📍 Anapu, Pará\n\nOK\n\nA handheld camera pans across an outdoor field with tall grass and a small sapling in the foreground. In the background, a dark fence or structure sits before a line of trees under an overcast sky.",
       "place_name": "Anapu",
       "place_address": "CVVW+5G Anapu, Pará, Brazil",
       "place_id": "Egs2ODhDQ1ZWVys1RyImOiQKCg2wPuH9FbgxiuEQChoUChIJT23W_UeGlJIRo4Xq3rF7WLI",
       "yt_id": "vobt8mGBhUc",
       "uploaded_at": null,
       "error": null,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9591.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9591.MOV",
+      "transcribed_at_utc": "2026-11-29T20:37:36Z",
+      "visual_setting": "outdoor",
+      "product_in_frame": false,
+      "visual_subjects": [
+        "grass",
+        "sapling",
+        "field",
+        "trees",
+        "fence"
+      ],
+      "transcription_model": "base",
+      "visual_framing": "wide",
+      "transcription_en": "ok",
+      "visual_recorded_at": "2026-11-30T04:55:08Z",
+      "transcription_language": "pt",
+      "frame_times": [
+        0.5,
+        1.5
+      ],
+      "visual_attempts": 1,
+      "visual_camera": "handheld",
+      "transcription": "Ok.",
+      "cacao_stage": "none",
+      "visual_description": "A handheld camera pans across an outdoor field with tall grass and a small sapling in the foreground. In the background, a dark fence or structure sits before a line of trees under an overcast sky.",
+      "transcription_status": "done",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "sapling",
+            "grass"
+          ],
+          "caption": "A small green sapling grows in a field of dry and green grass.",
+          "t_s": 0.5
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "grass"
+          ],
+          "caption": "The camera tilts up slightly to show more of the grassy field and a distant fence line.",
+          "t_s": 1.5
+        }
+      ],
+      "visual_model": "gemini-3-flash-preview"
     },
     {
       "file": "IMG_9592.MOV",
@@ -252,14 +1803,176 @@
       "longitude": -51.104,
       "gps_raw": "3 deg 33' 25.92\" S, 51 deg 6' 14.40\" W, 106.82 m Above Sea Level",
       "objects": null,
-      "description": "Completing the full perimeter walk of the plot being restored.\n\n📍 Anapu, Pará\n\nAll right, I'm done with all the edges. Ah, came across another small tree. So yeah, I think I'm done. Walking back to the nursery now. Basically, I've managed to trace the entire perimeter of the plot of land that's being restored.",
+      "description": "Completing the full perimeter walk of the plot being restored.\n\n📍 Anapu, Pará\n\nAll right, I'm done with all the edges. Ah, came across another small tree. So yeah, I think I'm done. Walking back to the nursery now. Basically, I've managed to trace the entire perimeter of the plot of land that's being restored.\n\nA man wearing a black t-shirt with yellow text stands in a grassy field with a forested hill in the background. The camera pans across the landscape before returning to the man's face.",
       "place_name": "Anapu",
       "place_address": "CVVW+5G Anapu, Pará, Brazil",
       "place_id": "Egs2ODhDQ1ZWVys1RyImOiQKCg2wPuH9FbgxiuEQChoUChIJT23W_UeGlJIRo4Xq3rF7WLI",
       "yt_id": "iwBS0V67r2s",
       "uploaded_at": null,
       "error": null,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9592.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9592.MOV",
+      "transcribed_at_utc": "2026-11-29T20:38:05Z",
+      "visual_setting": "outdoor",
+      "product_in_frame": false,
+      "visual_subjects": [
+        "man",
+        "field",
+        "forest",
+        "hill",
+        "sky"
+      ],
+      "transcription_model": "base",
+      "visual_framing": "medium",
+      "transcription_en": "Alright, I'm done with all the edges. Ah, came across another small tree. So, yeah, I think I'm done. Walking back to the nursery now. Basically, I've managed to trace the entire perimeter of the plot of land that's being restored.",
+      "visual_recorded_at": "2026-11-30T04:55:24Z",
+      "transcription_language": "pt",
+      "frame_times": [
+        0.785,
+        2.354,
+        3.924,
+        5.494,
+        7.063,
+        8.633,
+        10.203,
+        11.772,
+        13.342,
+        14.912,
+        16.481,
+        18.051
+      ],
+      "visual_attempts": 1,
+      "visual_camera": "handheld",
+      "transcription": "Tudo bem, eu estou indo com todas as bordas. Ah, eu estou com uma espécie de espécie. Então, sim, acho que é isso. Vamos indo para o Nussari, agora. Basically, eu tenho feito o traído, o entire permetre do plato de landas, sendo retorado.",
+      "cacao_stage": "none",
+      "visual_description": "A man wearing a black t-shirt with yellow text stands in a grassy field with a forested hill in the background. The camera pans across the landscape before returning to the man's face.",
+      "transcription_status": "done",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A man with glasses and a black t-shirt looks down in a field.",
+          "t_s": 0.785
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "field",
+            "hill"
+          ],
+          "caption": "The camera pans to the left showing a grassy field and a forested hill.",
+          "t_s": 2.354
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "grass"
+          ],
+          "caption": "A blurry close-up shot of grass on the ground.",
+          "t_s": 3.924
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks toward the camera while speaking.",
+          "t_s": 5.494
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man turns his head slightly to his left.",
+          "t_s": 7.063
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man continues speaking while looking forward.",
+          "t_s": 8.633
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "hill"
+          ],
+          "caption": "A blurry shot of the man's face as the camera moves.",
+          "t_s": 10.203
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "field",
+            "hill"
+          ],
+          "caption": "A wide view of the grassy field and the forested hill under a cloudy sky.",
+          "t_s": 11.772
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "A close-up profile view of the man's head and neck.",
+          "t_s": 13.342
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man looks directly into the camera lens.",
+          "t_s": 14.912
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man speaks while looking slightly off-camera.",
+          "t_s": 16.481
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man faces the camera directly while standing outdoors.",
+          "t_s": 18.051
+        }
+      ],
+      "visual_model": "gemini-3-flash-preview"
     },
     {
       "file": "IMG_9609.MOV",
@@ -272,14 +1985,183 @@
       "longitude": null,
       "gps_raw": null,
       "objects": null,
-      "description": "Ednaldo, partner at Copical (affiliated with CEPOTX) — the family-owned Cristo Rei property.\n\nyou? Yes, Edinaldo here is the partner of Copical, who is the daughter of Cepox. So, in the future, we will also make the registration of his property. This property is from the family, but it is not managed by the cooperative, so it can be involved in the forest water project. Yes? Good.",
+      "description": "Ednaldo, partner at Copical (affiliated with CEPOTX) — the family-owned Cristo Rei property.\n\nyou? Yes, Edinaldo here is the partner of Copical, who is the daughter of Cepox. So, in the future, we will also make the registration of his property. This property is from the family, but it is not managed by the cooperative, so it can be involved in the forest water project. Yes? Good.\n\nA handheld video captures two men standing in an outdoor field with tall grass and wooden posts. One man wears a wide-brimmed sun hat and a polo shirt with a logo, while the other wears a grey t-shirt.",
       "place_name": null,
       "place_address": null,
       "place_id": null,
       "yt_id": "u_92mWA-dUE",
       "uploaded_at": null,
       "error": null,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9609.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/cristo-rei-pacaje-para/IMG_9609.MOV",
+      "transcribed_at_utc": "2026-11-29T20:38:21Z",
+      "visual_setting": "outdoor",
+      "product_in_frame": false,
+      "visual_subjects": [
+        "man",
+        "field",
+        "sun hat",
+        "wooden post"
+      ],
+      "transcription_model": "base",
+      "visual_framing": "medium",
+      "transcription_en": "Yes, the original of it here, it is the source of the Copicau, which is affiliated with the CEPOTS, so in the future we will do the cadastro of his property too, in this property it is the most regenerative family, it is not regenerated by the cooperative, so it can be involved in the project of Agu Florestao, yes?",
+      "visual_recorded_at": "2026-11-30T05:55:55Z",
+      "transcription_language": "pt",
+      "frame_times": [
+        1.186,
+        3.558,
+        5.93,
+        8.301,
+        10.673,
+        13.045,
+        15.417,
+        17.789,
+        20.161,
+        22.532,
+        24.904,
+        27.276
+      ],
+      "visual_attempts": 1,
+      "visual_camera": "handheld",
+      "transcription": "a gente vai fazer o cadastro da propiedade dele também, nessa propiedade é da família mais regerenciada pela cooperativa, mas pode se envolvendo o projeto da agro florestal, sim?",
+      "cacao_stage": "none",
+      "visual_description": "A handheld video captures two men standing in an outdoor field with tall grass and wooden posts. One man wears a wide-brimmed sun hat and a polo shirt with a logo, while the other wears a grey t-shirt.",
+      "transcription_status": "done",
+      "frame_index": [
+        {
+          "index": 0,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "sun hat"
+          ],
+          "caption": "A man in a wide-brimmed sun hat stands in a field of tall grass.",
+          "t_s": 1.186
+        },
+        {
+          "index": 1,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "sun hat",
+            "wooden post"
+          ],
+          "caption": "The man in the sun hat gestures toward another person off-camera.",
+          "t_s": 3.558
+        },
+        {
+          "index": 2,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "wooden post"
+          ],
+          "caption": "A second man in a grey t-shirt stands with his hands on his hips.",
+          "t_s": 5.93
+        },
+        {
+          "index": 3,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "sun hat"
+          ],
+          "caption": "The man in the sun hat looks toward the side while speaking.",
+          "t_s": 8.301
+        },
+        {
+          "index": 4,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "sun hat"
+          ],
+          "caption": "The man in the sun hat continues to speak while facing the camera.",
+          "t_s": 10.673
+        },
+        {
+          "index": 5,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "sun hat"
+          ],
+          "caption": "The man in the sun hat gestures with his hands while looking away.",
+          "t_s": 13.045
+        },
+        {
+          "index": 6,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "sun hat"
+          ],
+          "caption": "The man in the sun hat looks directly at the camera while speaking.",
+          "t_s": 15.417
+        },
+        {
+          "index": 7,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "sun hat"
+          ],
+          "caption": "The man in the sun hat looks down while holding a small object.",
+          "t_s": 17.789
+        },
+        {
+          "index": 8,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "sun hat"
+          ],
+          "caption": "The man in the sun hat continues to speak with a serious expression.",
+          "t_s": 20.161
+        },
+        {
+          "index": 9,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "sun hat"
+          ],
+          "caption": "The man in the sun hat stands still while looking at the camera.",
+          "t_s": 22.532
+        },
+        {
+          "index": 10,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person",
+            "wooden post"
+          ],
+          "caption": "The man in the grey t-shirt stands in front of a wooden post.",
+          "t_s": 24.904
+        },
+        {
+          "index": 11,
+          "cacao_visible": false,
+          "cacao_stage": "none",
+          "objects": [
+            "person"
+          ],
+          "caption": "The man in the grey t-shirt smiles and shakes hands with someone off-camera.",
+          "t_s": 27.276
+        }
+      ],
+      "visual_model": "gemini-3-flash-preview"
     },
     {
       "file": "IMG_9563.HEIC",

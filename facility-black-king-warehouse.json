@@ -81,7 +81,10 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no frames extracted",
+      "transcription_error": "IndexError: tuple index out of range",
+      "visual_attempts": 3
     },
     {
       "file": "IMG_7672.MOV",
@@ -102,7 +105,10 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no frames extracted",
+      "transcription_error": "IndexError: tuple index out of range",
+      "visual_attempts": 3
     },
     {
       "file": "IMG_7673.MOV",
@@ -123,7 +129,10 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no frames extracted",
+      "transcription_error": "IndexError: tuple index out of range",
+      "visual_attempts": 3
     },
     {
       "file": "IMG_7674.MOV",
@@ -144,7 +153,10 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no frames extracted",
+      "transcription_error": "IndexError: tuple index out of range",
+      "visual_attempts": 3
     },
     {
       "file": "IMG_1086.MOV",
@@ -165,7 +177,10 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no frames extracted",
+      "transcription_error": "IndexError: tuple index out of range",
+      "visual_attempts": 3
     },
     {
       "file": "IMG_1088.MOV",
@@ -186,7 +201,10 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no frames extracted",
+      "transcription_error": "IndexError: tuple index out of range",
+      "visual_attempts": 2
     },
     {
       "file": "IMG_1090.MOV",
@@ -207,7 +225,8 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "transcription_error": "IndexError: tuple index out of range"
     },
     {
       "file": "IMG_1091.MOV",
@@ -228,7 +247,8 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "transcription_error": "IndexError: tuple index out of range"
     },
     {
       "file": "IMG_1093.MOV",
@@ -249,7 +269,8 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "transcription_error": "IndexError: tuple index out of range"
     },
     {
       "file": "IMG_2767.MOV",
@@ -270,7 +291,8 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "transcription_error": "IndexError: tuple index out of range"
     },
     {
       "file": "IMG_2768.MOV",
@@ -291,7 +313,8 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "transcription_error": "IndexError: tuple index out of range"
     },
     {
       "file": "IMG_2769.MOV",
@@ -312,7 +335,8 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "transcription_error": "IndexError: tuple index out of range"
     },
     {
       "file": "IMG_2772.MOV",
@@ -333,7 +357,8 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "transcription_error": "IndexError: tuple index out of range"
     },
     {
       "file": "IMG_2773.MOV",
@@ -354,7 +379,8 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "transcription_error": "IndexError: tuple index out of range"
     },
     {
       "file": "IMG_2774.MOV",
@@ -375,7 +401,8 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "transcription_error": "IndexError: tuple index out of range"
     },
     {
       "file": "IMG_2775.MOV",
@@ -396,7 +423,8 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "transcription_error": "IndexError: tuple index out of range"
     },
     {
       "file": "IMG_2777.MOV",
