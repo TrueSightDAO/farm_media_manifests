@@ -275,7 +275,7 @@
       "uploaded_at": null,
       "error": null,
       "transcription_error": "IndexError: tuple index out of range",
-      "visual_attempts": 1,
+      "visual_attempts": 2,
       "visual_error": "no frames extracted"
     },
     {
@@ -298,7 +298,9 @@
       "yt_id": null,
       "uploaded_at": null,
       "error": null,
-      "transcription_error": "IndexError: tuple index out of range"
+      "transcription_error": "IndexError: tuple index out of range",
+      "visual_attempts": 1,
+      "visual_error": "no frames extracted"
     },
     {
       "file": "IMG_2768.MOV",
