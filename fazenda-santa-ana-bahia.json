@@ -1005,7 +1005,33 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 8.7,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8023.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8023.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of four men walk along a stone path through a lush tropical farm environment. The camera follows them from behind as they pass various plants and palm trees.",
+      "description": "A group of four men walk along a stone path through a lush tropical farm environment. The camera follows them from behind as they pass various plants and palm trees.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "palm tree",
+        "stone path",
+        "tropical plants"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T17:28:57Z"
     },
     {
       "file": "IMG_8024.MOV",
@@ -1022,7 +1048,38 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 14.9,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8024.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8024.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video pans across a tropical garden featuring coconut palms with heavy clusters of green coconuts, eventually showing a group of people walking along a stone path near a river.",
+      "description": "A handheld video pans across a tropical garden featuring coconut palms with heavy clusters of green coconuts, eventually showing a group of people walking along a stone path near a river.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "coconut palm",
+        "coconuts",
+        "garden",
+        "people",
+        "river",
+        "tropical plants"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.621,
+        1.863,
+        3.104,
+        4.346,
+        5.588,
+        6.829,
+        8.071,
+        9.312,
+        10.554,
+        11.796,
+        13.037,
+        14.279
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T17:29:30Z"
     },
     {
       "file": "IMG_8025.MOV",
@@ -1039,7 +1096,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 30.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8025.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8025.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of men walk along a stone path through a lush garden toward a building labeled Fazenda Santa Ana. The camera follows them from behind as they navigate the tropical vegetation.",
+      "description": "A group of men walk along a stone path through a lush garden toward a building labeled Fazenda Santa Ana. The camera follows them from behind as they navigate the tropical vegetation.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "men",
+        "garden",
+        "path",
+        "building",
+        "palm trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.283,
+        3.85,
+        6.417,
+        8.983,
+        11.55,
+        14.117,
+        16.683,
+        19.25,
+        21.817,
+        24.383,
+        26.95,
+        29.517
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T17:29:57Z"
     },
     {
       "file": "IMG_8026.MOV",
@@ -1056,7 +1143,32 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 8.2,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8026.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8026.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk along a stone path toward a red building labeled 'FERMENTACAO' in a tropical setting. The camera follows them from behind as they approach the structure.",
+      "description": "Two men walk along a stone path toward a red building labeled 'FERMENTACAO' in a tropical setting. The camera follows them from behind as they approach the structure.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "building",
+        "path",
+        "plants"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T17:30:16Z"
     },
     {
       "file": "IMG_8027.HEIC",
@@ -1105,7 +1217,36 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 24.7,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8029.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8029.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows signs on a red building for an organic cacao and acai farm, including a fermentation house. A man stands near the doorway of the fermentation house.",
+      "description": "A handheld video shows signs on a red building for an organic cacao and acai farm, including a fermentation house. A man stands near the doorway of the fermentation house.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "sign",
+        "building",
+        "person",
+        "doorway"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.029,
+        3.087,
+        5.146,
+        7.204,
+        9.262,
+        11.321,
+        13.379,
+        15.437,
+        17.496,
+        19.554,
+        21.612,
+        23.671
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T17:30:47Z"
     },
     {
       "file": "IMG_8030.MOV",
@@ -1122,7 +1263,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 33.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8030.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8030.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of men walk along a stone path and stand outside a red building labeled as a fermentation house. One man holds a yellow snack bag and a mobile phone while talking.",
+      "description": "A group of men walk along a stone path and stand outside a red building labeled as a fermentation house. One man holds a yellow snack bag and a mobile phone while talking.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "men",
+        "stone path",
+        "red building",
+        "sign",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.408,
+        4.225,
+        7.042,
+        9.858,
+        12.675,
+        15.492,
+        18.308,
+        21.125,
+        23.942,
+        26.758,
+        29.575,
+        32.392
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T17:31:07Z"
     },
     {
       "file": "IMG_8031.MOV",
@@ -1139,7 +1310,39 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 7.3,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8031.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8031.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a group of geese resting on a grassy lawn in front of a cacao grove, framed by a weathered concrete archway.",
+      "description": "A handheld video captures a group of geese resting on a grassy lawn in front of a cacao grove, framed by a weathered concrete archway.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "geese",
+        "cacao trees",
+        "concrete arch",
+        "grass"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T17:31:28Z"
     },
     {
       "file": "IMG_8032.MOV",
@@ -1156,7 +1359,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 13.4,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8032.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8032.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera follows a group of people walking along a garden path toward a white building where a woman is seen holding a tray.",
+      "description": "A handheld camera follows a group of people walking along a garden path toward a white building where a woman is seen holding a tray.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "garden",
+        "building",
+        "path",
+        "flowers"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.558,
+        1.675,
+        2.792,
+        3.908,
+        5.025,
+        6.142,
+        7.258,
+        8.375,
+        9.492,
+        10.608,
+        11.725,
+        12.842
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T17:31:44Z"
     },
     {
       "file": "IMG_8033.HEIC",
@@ -1205,7 +1438,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 12.5,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8036.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8036.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a table setting with several pitchers of beverages and a small bottle of honey on a silver tray. A person's hand points to the different pitchers as the camera moves around the table.",
+      "description": "A handheld video captures a table setting with several pitchers of beverages and a small bottle of honey on a silver tray. A person's hand points to the different pitchers as the camera moves around the table.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "pitcher",
+        "tray",
+        "honey",
+        "table",
+        "person"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.521,
+        1.562,
+        2.604,
+        3.646,
+        4.688,
+        5.729,
+        6.771,
+        7.813,
+        8.854,
+        9.896,
+        10.938,
+        11.979
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T17:32:09Z"
     },
     {
       "file": "IMG_8038.HEIC",
@@ -1254,7 +1517,50 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 15.2,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8040.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8040.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a group of people at a table where honey is being poured over pieces of cheese and gold-wrapped chocolates.",
+      "description": "A handheld video captures a group of people at a table where honey is being poured over pieces of cheese and gold-wrapped chocolates.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "honey",
+        "cheese",
+        "chocolate",
+        "table",
+        "plate",
+        "glass"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "bar",
+      "cacao_visible_frames": [
+        0.633,
+        1.9,
+        5.7,
+        6.967,
+        8.233,
+        9.5,
+        10.767,
+        12.033,
+        13.3
+      ],
+      "frame_times": [
+        0.633,
+        1.9,
+        3.167,
+        4.433,
+        5.7,
+        6.967,
+        8.233,
+        9.5,
+        10.767,
+        12.033,
+        13.3,
+        14.567
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T17:32:28Z"
     },
     {
       "file": "IMG_8041.MOV",
@@ -1271,7 +1577,40 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 5.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8041.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8041.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows honey being drizzled from a plastic bottle onto two pieces of grilled cheese on a plate, which also contains several gold-foil wrapped chocolate coins.",
+      "description": "A handheld video shows honey being drizzled from a plastic bottle onto two pieces of grilled cheese on a plate, which also contains several gold-foil wrapped chocolate coins.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "honey",
+        "grilled cheese",
+        "chocolate coins",
+        "plate",
+        "hand",
+        "bottle"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "bar",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T17:32:37Z"
     },
     {
       "file": "IMG_8042.MOV",
@@ -1288,7 +1627,31 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 5.9,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8042.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8042.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a table setting with a sliced cake on a glass plate and people sitting around the table eating.",
+      "description": "A handheld video captures a table setting with a sliced cake on a glass plate and people sitting around the table eating.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "cake",
+        "table",
+        "person",
+        "glass",
+        "plate"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T17:32:46Z"
     },
     {
       "file": "IMG_8043.HEIC",
@@ -1321,7 +1684,35 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 8.9,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8045.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8045.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person pours a pale yellow juice from a pitcher into a decorated glass on a breakfast table. The table is set with cake, jars, and a brochure about cacao.",
+      "description": "A person pours a pale yellow juice from a pitcher into a decorated glass on a breakfast table. The table is set with cake, jars, and a brochure about cacao.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "juice",
+        "pitcher",
+        "glass",
+        "cake",
+        "person",
+        "table"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T17:33:00Z"
     },
     {
       "file": "IMG_8046.MOV",
@@ -1338,7 +1729,35 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 15.1,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8046.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8046.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a purple shirt and glasses is shown in a medium shot, holding up a glass of light-colored liquid and drinking it.",
+      "description": "A man in a purple shirt and glasses is shown in a medium shot, holding up a glass of light-colored liquid and drinking it.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "glass",
+        "liquid"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.629,
+        1.887,
+        3.146,
+        4.404,
+        5.662,
+        6.921,
+        8.179,
+        9.438,
+        10.696,
+        11.954,
+        13.213,
+        14.471
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T17:33:20Z"
     },
     {
       "file": "IMG_8047.MOV",
@@ -1355,7 +1774,32 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 6.9,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8047.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8047.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld close-up video shows a slice of cake with dark specks and a piece of cheese on a plate. The camera moves slightly around the plate which sits on a white tablecloth.",
+      "description": "A handheld close-up video shows a slice of cake with dark specks and a piece of cheese on a plate. The camera moves slightly around the plate which sits on a white tablecloth.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "cake",
+        "cheese",
+        "plate",
+        "knife",
+        "glass"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T17:33:31Z"
     },
     {
       "file": "IMG_8048.MOV",
@@ -1372,7 +1816,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 14.3,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8048.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8048.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a blue shirt tastes a piece of food on a fork before the camera pans to another man in a dark shirt standing in a room with a tiled roof.",
+      "description": "A man in a blue shirt tastes a piece of food on a fork before the camera pans to another man in a dark shirt standing in a room with a tiled roof.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "food",
+        "fork",
+        "refrigerator",
+        "tiled roof"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.596,
+        1.788,
+        2.979,
+        4.171,
+        5.362,
+        6.554,
+        7.746,
+        8.938,
+        10.129,
+        11.321,
+        12.512,
+        13.704
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T17:33:51Z"
     },
     {
       "file": "IMG_8049.MOV",
