@@ -180,7 +180,49 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 29.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8001.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8001.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk through a tropical plantation with cacao trees and banana plants before reaching a riverbank where a white vehicle is parked.",
+      "description": "Two men walk through a tropical plantation with cacao trees and banana plants before reaching a riverbank where a white vehicle is parked.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "banana plant",
+        "cacao pod",
+        "vehicle",
+        "river"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        1.242,
+        3.725,
+        6.208,
+        8.692,
+        11.175,
+        13.658,
+        16.142,
+        18.625,
+        23.592
+      ],
+      "frame_times": [
+        1.242,
+        3.725,
+        6.208,
+        8.692,
+        11.175,
+        13.658,
+        16.142,
+        18.625,
+        21.108,
+        23.592,
+        26.075,
+        28.558
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T16:24:00Z"
     },
     {
       "file": "IMG_8002.MOV",
@@ -197,7 +239,31 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 6.0,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8002.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8002.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a sun hat and glasses speaks directly to a handheld camera while standing on a dirt path outdoors. Another man is visible in the background looking at a phone in several frames.",
+      "description": "A man in a sun hat and glasses speaks directly to a handheld camera while standing on a dirt path outdoors. Another man is visible in the background looking at a phone in several frames.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "hat",
+        "glasses",
+        "path",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T16:24:14Z"
     },
     {
       "file": "IMG_8003.MOV",
@@ -214,7 +280,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 14.1,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8003.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8003.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a wide view of a riverbank with dense tropical vegetation and palm trees, where two people are seen near a small boat. The camera zooms in and out, showing the river and the lush green landscape under an overcast sky.",
+      "description": "A handheld video captures a wide view of a riverbank with dense tropical vegetation and palm trees, where two people are seen near a small boat. The camera zooms in and out, showing the river and the lush green landscape under an overcast sky.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "river",
+        "palm trees",
+        "boat",
+        "person",
+        "forest"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.588,
+        1.763,
+        2.938,
+        4.112,
+        5.288,
+        6.463,
+        7.638,
+        8.812,
+        9.988,
+        11.162,
+        12.338,
+        13.513
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T16:24:40Z"
     },
     {
       "file": "IMG_8004.MOV",
@@ -231,7 +327,34 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 9.4,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8004.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8004.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A wide handheld shot of a river with a lush tropical shoreline and a small boat.",
+      "description": "A wide handheld shot of a river with a lush tropical shoreline and a small boat.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "river",
+        "trees",
+        "boat",
+        "shoreline",
+        "sky"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T16:24:52Z"
     },
     {
       "file": "IMG_8005.MOV",
@@ -248,7 +371,30 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 5.4,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8005.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8005.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing a hat and glasses speaks directly into a handheld camera while standing outdoors on a dirt path. The background features lush green tropical vegetation under an overcast sky.",
+      "description": "A man wearing a hat and glasses speaks directly into a handheld camera while standing outdoors on a dirt path. The background features lush green tropical vegetation under an overcast sky.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "hat",
+        "glasses",
+        "trees",
+        "dirt path"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T16:25:00Z"
     },
     {
       "file": "IMG_8006.MOV",
@@ -268,7 +414,37 @@
       "uploaded_at": "2026-09-07T11:11:00Z",
       "transcribed_at_utc": "2026-09-07T15:53:12.721134+00:00",
       "transcription_model": "faster-whisper-base",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8006.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8006.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A small motorboat with two people travels across a wide river toward a wooden dock on a grassy bank. The river is surrounded by dense tropical vegetation and palm trees under an overcast sky.",
+      "description": "A small motorboat with two people travels across a wide river toward a wooden dock on a grassy bank. The river is surrounded by dense tropical vegetation and palm trees under an overcast sky.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "river",
+        "boat",
+        "person",
+        "palm trees",
+        "dock"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        2.029,
+        6.088,
+        10.146,
+        14.204,
+        18.263,
+        22.321,
+        26.379,
+        30.438,
+        34.496,
+        38.554,
+        42.613,
+        46.671
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T16:25:22Z"
     },
     {
       "file": "IMG_8007.HEIC",
@@ -317,7 +493,36 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 20.3,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8009.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8009.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of men are boarding a small metal boat at a riverbank with a wooden staircase.",
+      "description": "A group of men are boarding a small metal boat at a riverbank with a wooden staircase.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "men",
+        "boat",
+        "river",
+        "staircase"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.846,
+        2.538,
+        4.229,
+        5.921,
+        7.612,
+        9.304,
+        10.996,
+        12.688,
+        14.379,
+        16.071,
+        17.762,
+        19.454
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T16:25:39Z"
     },
     {
       "file": "IMG_8010.MOV",
@@ -334,7 +539,34 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 9.0,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8010.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8010.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a bucket hat and glasses records a selfie video while transitioning from a grassy field to a boat on a river with several other men.",
+      "description": "A man in a bucket hat and glasses records a selfie video while transitioning from a grassy field to a boat on a river with several other men.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "boat",
+        "river",
+        "bucket hat",
+        "glasses"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T16:25:54Z"
     },
     {
       "file": "IMG_8011.MOV",
@@ -351,7 +583,33 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 9.5,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8011.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8011.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of men are riding in a small boat on a river, smiling and gesturing towards the camera. The background shows a lush green shoreline under an overcast sky.",
+      "description": "A group of men are riding in a small boat on a river, smiling and gesturing towards the camera. The background shows a lush green shoreline under an overcast sky.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "boat",
+        "river",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T16:26:09Z"
     },
     {
       "file": "IMG_8012.MOV",
@@ -368,7 +626,25 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 0.7,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8012.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8012.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a red shirt and baseball cap sits in a small boat on a river, looking out at the water and distant shoreline.",
+      "description": "A man in a red shirt and baseball cap sits in a small boat on a river, looking out at the water and distant shoreline.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "boat",
+        "river",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T16:26:17Z"
     },
     {
       "file": "IMG_8013.MOV",
@@ -385,7 +661,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 28.9,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8013.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8013.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a red shirt and cap sits in a small boat as it travels along a wide river lined with tropical vegetation.",
+      "description": "A man in a red shirt and cap sits in a small boat as it travels along a wide river lined with tropical vegetation.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "boat",
+        "river",
+        "trees",
+        "sky"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.204,
+        3.612,
+        6.021,
+        8.429,
+        10.837,
+        13.246,
+        15.654,
+        18.062,
+        20.471,
+        22.879,
+        25.287,
+        27.696
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T16:26:40Z"
     },
     {
       "file": "IMG_8014.HEIC",
@@ -450,7 +756,36 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 25.5,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8017.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8017.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video taken from a boat moving along a wide river toward a forested bank with a small concrete staircase. A man in a red shirt and blue pants is seen from behind in the final frame looking toward the shore.",
+      "description": "A handheld video taken from a boat moving along a wide river toward a forested bank with a small concrete staircase. A man in a red shirt and blue pants is seen from behind in the final frame looking toward the shore.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "river",
+        "forest",
+        "boat",
+        "person"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.062,
+        3.188,
+        5.312,
+        7.438,
+        9.562,
+        11.688,
+        13.812,
+        15.938,
+        18.062,
+        20.188,
+        22.312,
+        24.438
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T16:26:55Z"
     },
     {
       "file": "IMG_8018.MOV",
@@ -467,7 +802,36 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 28.0,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8018.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8018.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of men are traveling on a small boat along a river under a cloudy sky. The camera is held by one of the passengers in a selfie-style perspective as they talk to each other.",
+      "description": "A group of men are traveling on a small boat along a river under a cloudy sky. The camera is held by one of the passengers in a selfie-style perspective as they talk to each other.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "boat",
+        "river",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.167,
+        3.5,
+        5.833,
+        8.167,
+        10.5,
+        12.833,
+        15.167,
+        17.5,
+        19.833,
+        22.167,
+        24.5,
+        26.833
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T16:27:12Z"
     },
     {
       "file": "IMG_8019.MOV",
@@ -484,7 +848,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 11.2,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8019.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8019.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of men are traveling on a boat across a wide river under an overcast sky. One man in a sun hat records a selfie-style video while interacting with another man sitting beside him.",
+      "description": "A group of men are traveling on a boat across a wide river under an overcast sky. One man in a sun hat records a selfie-style video while interacting with another man sitting beside him.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "boat",
+        "river",
+        "hat",
+        "glasses",
+        "smartphone"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T16:27:27Z"
     },
     {
       "file": "IMG_8020.MOV",
@@ -501,7 +895,35 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 10.1,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8020.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8020.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a red shirt and blue pants disembarks from a small metal boat onto a concrete landing by a river. Another man stands at the top of a set of stone stairs in the background.",
+      "description": "A man in a red shirt and blue pants disembarks from a small metal boat onto a concrete landing by a river. Another man stands at the top of a set of stone stairs in the background.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "boat",
+        "river",
+        "stairs",
+        "palm trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T16:27:39Z"
     },
     {
       "file": "IMG_8021.HEIC",
@@ -534,7 +956,39 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 13.2,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8022.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8022.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of men are standing on and around concrete stairs in an outdoor tropical environment, interacting with the person filming.",
+      "description": "A group of men are standing on and around concrete stairs in an outdoor tropical environment, interacting with the person filming.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "men",
+        "stairs",
+        "smartphone",
+        "tropical vegetation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        11.55
+      ],
+      "frame_times": [
+        0.55,
+        1.65,
+        2.75,
+        3.85,
+        4.95,
+        6.05,
+        7.15,
+        8.25,
+        9.35,
+        10.45,
+        11.55,
+        12.65
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T16:28:02Z"
     },
     {
       "file": "IMG_8023.MOV",
