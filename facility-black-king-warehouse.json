@@ -467,7 +467,9 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "file": "IMG_2789.MOV",
@@ -488,7 +490,9 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "file": "IMG_9932.MOV",
@@ -509,7 +513,9 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "file": "IMG_9935.MOV",
@@ -530,7 +536,9 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "file": "IMG_9936.MOV",
@@ -551,7 +559,9 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "file": "IMG_1118.MOV",
@@ -572,7 +582,9 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "file": "IMG_1119.MOV",
@@ -593,7 +605,9 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "file": "IMG_1122.MOV",
@@ -614,7 +628,9 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "file": "IMG_1123.MOV",
@@ -635,7 +651,9 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "file": "IMG_1126.MOV",
@@ -656,7 +674,9 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "file": "IMG_1127.MOV",
@@ -677,7 +697,9 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "file": "IMG_1128.MOV",
@@ -698,7 +720,9 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "file": "IMG_1130.MOV",
@@ -719,7 +743,9 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "file": "IMG_1131.MOV",
@@ -740,7 +766,9 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "file": "IMG_1133.MOV",
@@ -761,7 +789,9 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "file": "IMG_1134.MOV",
@@ -782,7 +812,9 @@
       "source_zip": "ilheus_warehouse.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "file": "IMG_1135.MOV",
