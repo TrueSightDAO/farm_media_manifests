@@ -189,7 +189,43 @@
       "title": "Fazenda Clara — IMG_0369 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0369.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0369.jpg",
-      "uploaded_at": "2026-09-05T14:15:44.058499+00:00"
+      "uploaded_at": "2026-09-05T14:15:44.058499+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A man stands in a kitchen with a bag of cacao product and papers, followed by a shot of another man sitting, and then a pan across the kitchen to an outdoor porch where a cat is sitting.",
+      "description": "A man stands in a kitchen with a bag of cacao product and papers, followed by a shot of another man sitting, and then a pan across the kitchen to an outdoor porch where a cat is sitting.",
+      "visual_framing": "mixed",
+      "visual_setting": "mixed",
+      "visual_subjects": [
+        "man",
+        "kitchen",
+        "cacao product",
+        "papers",
+        "cat",
+        "porch"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "cacao_visible_frames": [
+        0.512,
+        1.535,
+        6.652
+      ],
+      "frame_times": [
+        0.512,
+        1.535,
+        2.558,
+        3.582,
+        4.605,
+        5.628,
+        6.652,
+        7.675,
+        8.698,
+        9.722,
+        10.745,
+        11.768
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T12:10:15Z"
     },
     {
       "file": "IMG_0371.MOV",
@@ -208,7 +244,35 @@
       "title": "Fazenda Clara — IMG_0371 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0371.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0371.jpg",
-      "uploaded_at": "2026-09-05T14:15:45.760756+00:00"
+      "uploaded_at": "2026-09-05T14:15:45.760756+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A man with glasses and a beard is speaking directly to the camera in an indoor setting with a green wall. He uses hand gestures while talking, and the camera remains focused on his upper body.",
+      "description": "A man with glasses and a beard is speaking directly to the camera in an indoor setting with a green wall. He uses hand gestures while talking, and the camera remains focused on his upper body.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "glasses",
+        "beard"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.678,
+        5.034,
+        8.39,
+        11.745,
+        15.101,
+        18.457,
+        21.813,
+        25.169,
+        28.525,
+        31.88,
+        35.236,
+        38.592
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T12:10:32Z"
     },
     {
       "file": "IMG_0372.MOV",
@@ -227,7 +291,32 @@
       "title": "Fazenda Clara — IMG_0372 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0372.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0372.jpg",
-      "uploaded_at": "2026-09-05T14:15:47.396850+00:00"
+      "uploaded_at": "2026-09-05T14:15:47.396850+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video starts from inside a kitchen looking out a window and then moves outdoors into a lush tropical garden or farm area.",
+      "description": "A handheld video starts from inside a kitchen looking out a window and then moves outdoors into a lush tropical garden or farm area.",
+      "visual_framing": "wide",
+      "visual_setting": "mixed",
+      "visual_subjects": [
+        "kitchen sink",
+        "garden",
+        "trees",
+        "plants",
+        "hose"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T12:10:42Z"
     },
     {
       "file": "IMG_0373.MOV",
@@ -246,7 +335,36 @@
       "title": "Fazenda Clara — IMG_0373 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0373.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0373.jpg",
-      "uploaded_at": "2026-09-05T14:15:48.818835+00:00"
+      "uploaded_at": "2026-09-05T14:15:48.818835+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans through the interior of a rustic house, moving from a hallway past a bathroom and into an open-plan living and kitchen area. People are seen near large glass doors leading to an outdoor deck.",
+      "description": "A handheld camera pans through the interior of a rustic house, moving from a hallway past a bathroom and into an open-plan living and kitchen area. People are seen near large glass doors leading to an outdoor deck.",
+      "visual_framing": "wide",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "furniture",
+        "kitchen",
+        "backpack",
+        "table"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T12:10:56Z"
     },
     {
       "file": "IMG_0378.HEIC",
@@ -297,7 +415,38 @@
       "title": "Fazenda Clara — IMG_0382 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0382.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0382.jpg",
-      "uploaded_at": "2026-09-05T14:15:50.213911+00:00"
+      "uploaded_at": "2026-09-05T14:15:50.213911+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A woman in a striped shirt walks through a lush cacao farm with other people. They navigate through dense tropical vegetation including cacao trees with visible pods.",
+      "description": "A woman in a striped shirt walks through a lush cacao farm with other people. They navigate through dense tropical vegetation including cacao trees with visible pods.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "woman",
+        "man",
+        "cacao tree",
+        "cacao pod",
+        "tropical plants"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T12:11:06Z"
     },
     {
       "file": "IMG_0383.MOV",
@@ -316,7 +465,41 @@
       "title": "Fazenda Clara — IMG_0383 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0383.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0383.jpg",
-      "uploaded_at": "2026-09-05T14:15:51.805944+00:00"
+      "uploaded_at": "2026-09-05T14:15:51.805944+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A group of people walks through a lush cacao plantation, eventually stopping at a tree laden with ripe red pods.",
+      "description": "A group of people walks through a lush cacao plantation, eventually stopping at a tree laden with ripe red pods.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        12.279,
+        13.571,
+        14.864
+      ],
+      "frame_times": [
+        0.646,
+        1.939,
+        3.231,
+        4.524,
+        5.816,
+        7.109,
+        8.401,
+        9.694,
+        10.986,
+        12.279,
+        13.571,
+        14.864
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T12:11:23Z"
     },
     {
       "file": "IMG_0384.HEIC",
@@ -367,7 +550,50 @@
       "title": "Fazenda Clara — IMG_0386 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0386.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0386.jpg",
-      "uploaded_at": "2026-09-05T14:15:53.649882+00:00"
+      "uploaded_at": "2026-09-05T14:15:53.649882+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A group of people walks through a cacao plantation where a guide shows them ripening cacao pods hanging from the trees.",
+      "description": "A group of people walks through a cacao plantation where a guide shows them ripening cacao pods hanging from the trees.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "banana tree"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.869,
+        2.606,
+        4.344,
+        6.081,
+        7.819,
+        9.556,
+        11.294,
+        13.031,
+        14.769,
+        16.506,
+        18.244,
+        19.981
+      ],
+      "frame_times": [
+        0.869,
+        2.606,
+        4.344,
+        6.081,
+        7.819,
+        9.556,
+        11.294,
+        13.031,
+        14.769,
+        16.506,
+        18.244,
+        19.981
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T12:11:40Z"
     },
     {
       "file": "IMG_0387.MOV",
@@ -386,7 +612,49 @@
       "title": "Fazenda Clara — IMG_0387 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0387.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0387.jpg",
-      "uploaded_at": "2026-09-05T14:15:55.876534+00:00"
+      "uploaded_at": "2026-09-05T14:15:55.876534+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A group of people in a cacao grove open a ripe red cacao pod and taste the fresh wet beans inside.",
+      "description": "A group of people in a cacao grove open a ripe red cacao pod and taste the fresh wet beans inside.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "cacao pod",
+        "cacao beans",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        1.903,
+        5.709,
+        9.515,
+        13.32,
+        17.126,
+        20.932,
+        24.738,
+        28.544,
+        36.155,
+        39.961
+      ],
+      "frame_times": [
+        1.903,
+        5.709,
+        9.515,
+        13.32,
+        17.126,
+        20.932,
+        24.738,
+        28.544,
+        32.35,
+        36.155,
+        39.961,
+        43.767
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T12:11:57Z"
     },
     {
       "file": "IMG_0388.MOV",
