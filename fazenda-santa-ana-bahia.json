@@ -3374,8 +3374,51 @@
       "transcribed_at_utc": "2026-09-07T15:53:12.726348+00:00",
       "transcription_model": "faster-whisper-base",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8109.MOV",
-      "visual_attempts": 1,
-      "visual_error": "non-JSON response: {\n  \"description\": \"A person uses a digital thermometer to measure the internal temperature of fermenting cacao beans in"
+      "visual_attempts": 2,
+      "visual_error": "non-JSON response: {\n  \"description\": \"A person uses a digital thermometer to measure the internal temperature of fermenting cacao beans in",
+      "visual_description": "A person's hand holds a digital thermometer showing rising temperatures while measuring fermenting cacao beans inside a wooden box lined with banana leaves.",
+      "description": "A person's hand holds a digital thermometer showing rising temperatures while measuring fermenting cacao beans inside a wooden box lined with banana leaves.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "cacao_bean",
+        "thermometer",
+        "fermentation_box",
+        "banana_leaf"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "cacao_visible_frames": [
+        2.133,
+        6.4,
+        10.667,
+        14.933,
+        19.2,
+        23.467,
+        27.733,
+        32.0,
+        36.267,
+        40.533,
+        44.8,
+        49.067
+      ],
+      "frame_times": [
+        2.133,
+        6.4,
+        10.667,
+        14.933,
+        19.2,
+        23.467,
+        27.733,
+        32.0,
+        36.267,
+        40.533,
+        44.8,
+        49.067
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T20:44:54Z"
     },
     {
       "file": "IMG_8110.MOV",
@@ -3914,7 +3957,27 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 3.2,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8130.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8130.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A hand holds a small, ribbed yellow fruit in front of a leafy green bush. The camera moves slightly closer to the fruit across the three frames.",
+      "description": "A hand holds a small, ribbed yellow fruit in front of a leafy green bush. The camera moves slightly closer to the fruit across the three frames.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "hand",
+        "fruit",
+        "leaves",
+        "bush"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T20:44:59Z"
     },
     {
       "file": "IMG_8131.MOV",
@@ -3931,7 +3994,46 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 10.3,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8131.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8131.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a bucket hat and glasses stands in front of a cacao tree and eats a fresh cacao bean.",
+      "description": "A man in a bucket hat and glasses stands in front of a cacao tree and eats a fresh cacao bean.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao tree",
+        "cacao pods",
+        "cacao bean"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T20:45:16Z"
     },
     {
       "file": "IMG_8132.MOV",
@@ -3948,7 +4050,52 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 41.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8132.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8132.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Workers in a cacao plantation harvest pods and begin the process of opening them to extract wet beans into a white tray.",
+      "description": "Workers in a cacao plantation harvest pods and begin the process of opening them to extract wet beans into a white tray.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao pod",
+        "cacao bean",
+        "machete",
+        "tray",
+        "plantation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        1.742,
+        5.225,
+        8.708,
+        12.192,
+        15.675,
+        19.158,
+        22.642,
+        26.125,
+        29.608,
+        33.092,
+        36.575,
+        40.058
+      ],
+      "frame_times": [
+        1.742,
+        5.225,
+        8.708,
+        12.192,
+        15.675,
+        19.158,
+        22.642,
+        26.125,
+        29.608,
+        33.092,
+        36.575,
+        40.058
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T20:45:34Z"
     },
     {
       "file": "IMG_8133.MOV",
@@ -3965,7 +4112,51 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 25.2,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8133.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8133.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two people are harvesting and processing cacao pods in an outdoor plantation setting. One person cuts open the pods with a knife while another person wearing yellow gloves extracts the wet beans into a white tray.",
+      "description": "Two people are harvesting and processing cacao pods in an outdoor plantation setting. One person cuts open the pods with a knife while another person wearing yellow gloves extracts the wet beans into a white tray.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao pod",
+        "cacao bean",
+        "knife",
+        "tray"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        1.05,
+        3.15,
+        5.25,
+        7.35,
+        9.45,
+        11.55,
+        13.65,
+        15.75,
+        17.85,
+        19.95,
+        22.05,
+        24.15
+      ],
+      "frame_times": [
+        1.05,
+        3.15,
+        5.25,
+        7.35,
+        9.45,
+        11.55,
+        13.65,
+        15.75,
+        17.85,
+        19.95,
+        22.05,
+        24.15
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T20:45:53Z"
     },
     {
       "file": "IMG_8134.MOV",
@@ -3982,7 +4173,40 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 6.1,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8134.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8134.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two people are harvesting and processing cacao pods outdoors, with one person cutting pods and another extracting wet beans into a white tray.",
+      "description": "Two people are harvesting and processing cacao pods outdoors, with one person cutting pods and another extracting wet beans into a white tray.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao pod",
+        "cacao bean",
+        "knife",
+        "tray",
+        "gloves"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T20:46:02Z"
     },
     {
       "file": "IMG_8135.HEIC",
@@ -4063,7 +4287,53 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 16.6,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8139.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8139.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man sits in a cacao grove using a knife to open ripe cacao pods and extract the wet beans into a white tray. Another person wearing yellow gloves assists in sorting the beans from the husks.",
+      "description": "A man sits in a cacao grove using a knife to open ripe cacao pods and extract the wet beans into a white tray. Another person wearing yellow gloves assists in sorting the beans from the husks.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao pod",
+        "cacao bean",
+        "knife",
+        "machete",
+        "tray",
+        "cacao tree"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.692,
+        2.075,
+        3.458,
+        4.842,
+        6.225,
+        7.608,
+        8.992,
+        10.375,
+        11.758,
+        13.142,
+        14.525,
+        15.908
+      ],
+      "frame_times": [
+        0.692,
+        2.075,
+        3.458,
+        4.842,
+        6.225,
+        7.608,
+        8.992,
+        10.375,
+        11.758,
+        13.142,
+        14.525,
+        15.908
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T20:46:20Z"
     },
     {
       "file": "IMG_8140.MOV",
@@ -4080,7 +4350,51 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 13.4,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8140.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8140.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men are processing cacao pods in a plantation, with one man opening pods and the other collecting wet beans in a tray.",
+      "description": "Two men are processing cacao pods in a plantation, with one man opening pods and the other collecting wet beans in a tray.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao pod",
+        "cacao bean",
+        "machete",
+        "tray"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.558,
+        1.675,
+        2.792,
+        3.908,
+        5.025,
+        6.142,
+        7.258,
+        8.375,
+        9.492,
+        10.608,
+        11.725,
+        12.842
+      ],
+      "frame_times": [
+        0.558,
+        1.675,
+        2.792,
+        3.908,
+        5.025,
+        6.142,
+        7.258,
+        8.375,
+        9.492,
+        10.608,
+        11.725,
+        12.842
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T20:46:40Z"
     },
     {
       "file": "IMG_8141.MOV",
@@ -4097,7 +4411,51 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 17.4,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8141.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8141.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people gather around a large pile of harvested cacao pods in an orchard before transitioning to workers opening the pods to extract wet beans.",
+      "description": "A group of people gather around a large pile of harvested cacao pods in an orchard before transitioning to workers opening the pods to extract wet beans.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao pod",
+        "cacao bean",
+        "machete",
+        "plastic tray"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.725,
+        2.175,
+        3.625,
+        5.075,
+        6.525,
+        7.975,
+        9.425,
+        10.875,
+        12.325,
+        13.775,
+        15.225,
+        16.675
+      ],
+      "frame_times": [
+        0.725,
+        2.175,
+        3.625,
+        5.075,
+        6.525,
+        7.975,
+        9.425,
+        10.875,
+        12.325,
+        13.775,
+        15.225,
+        16.675
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T20:46:58Z"
     },
     {
       "file": "IMG_8142.MOV",
@@ -4114,7 +4472,39 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 7.0,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8142.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8142.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a sun hat and glasses speaks to the camera while standing in a cacao grove with visible pods hanging from trees.",
+      "description": "A man in a sun hat and glasses speaks to the camera while standing in a cacao grove with visible pods hanging from trees.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao trees",
+        "cacao pods"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T20:47:11Z"
     },
     {
       "file": "IMG_8143.MOV",
@@ -4131,7 +4521,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 5.9,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8143.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8143.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a sun hat and glasses stands in front of a cacao tree with visible pods. He is speaking directly to the camera in a handheld selfie-style shot.",
+      "description": "A man in a sun hat and glasses stands in front of a cacao tree with visible pods. He is speaking directly to the camera in a handheld selfie-style shot.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao tree",
+        "cacao pods"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T20:47:20Z"
     },
     {
       "file": "IMG_8144.MOV",
@@ -4148,7 +4568,41 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 7.4,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8144.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8144.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows a large pile of harvested cacao pods on the ground before zooming out to reveal two men processing them in a plantation.",
+      "description": "A handheld video shows a large pile of harvested cacao pods on the ground before zooming out to reveal two men processing them in a plantation.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_pod",
+        "machete",
+        "cacao_bean",
+        "plantation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T20:47:30Z"
     },
     {
       "file": "IMG_8145.MOV",
@@ -4165,7 +4619,52 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 11.9,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8145.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8145.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men sit in a cacao grove processing a large pile of harvested cacao pods. One man uses a tool to open the pods while the other extracts the wet beans into a white tray.",
+      "description": "Two men sit in a cacao grove processing a large pile of harvested cacao pods. One man uses a tool to open the pods while the other extracts the wet beans into a white tray.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao pod",
+        "cacao bean",
+        "machete",
+        "tray",
+        "grove"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5,
+        11.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5,
+        11.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T20:47:48Z"
     },
     {
       "file": "IMG_8146.HEIC",
@@ -4262,7 +4761,51 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 25.1,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8154.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8154.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures workers harvesting and opening cacao pods in a plantation, followed by a close-up of men talking and laughing.",
+      "description": "A handheld video captures workers harvesting and opening cacao pods in a plantation, followed by a close-up of men talking and laughing.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao pod",
+        "cacao bean",
+        "machete",
+        "plastic tray"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        1.046,
+        3.138,
+        5.229,
+        7.321,
+        9.413,
+        11.504,
+        13.596,
+        15.688,
+        17.779,
+        19.871,
+        21.963,
+        24.054
+      ],
+      "frame_times": [
+        1.046,
+        3.138,
+        5.229,
+        7.321,
+        9.413,
+        11.504,
+        13.596,
+        15.688,
+        17.779,
+        19.871,
+        21.963,
+        24.054
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T20:48:13Z"
     },
     {
       "file": "IMG_8155.MOV",
@@ -4279,7 +4822,40 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 6.5,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8155.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8155.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Three men are gathered in a cacao grove, where two are seated and breaking open pods to extract wet beans into a white tray while the third man observes and records with a phone. A large pile of colorful harvested cacao pods sits in the foreground.",
+      "description": "Three men are gathered in a cacao grove, where two are seated and breaking open pods to extract wet beans into a white tray while the third man observes and records with a phone. A large pile of colorful harvested cacao pods sits in the foreground.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "men",
+        "cacao pods",
+        "cacao beans",
+        "machete",
+        "tray",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T20:48:26Z"
     },
     {
       "file": "IMG_8156.MOV",
@@ -4296,7 +4872,51 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 24.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8156.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8156.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person wearing yellow gloves extracts wet cacao beans from a pod and places them into a white plastic bin. A large pile of colorful whole cacao pods sits in the background outdoors.",
+      "description": "A person wearing yellow gloves extracts wet cacao beans from a pod and places them into a white plastic bin. A large pile of colorful whole cacao pods sits in the background outdoors.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao beans",
+        "cacao pods",
+        "gloves",
+        "bin"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        1.033,
+        3.1,
+        5.167,
+        7.233,
+        9.3,
+        11.367,
+        13.433,
+        15.5,
+        17.567,
+        19.633,
+        21.7,
+        23.767
+      ],
+      "frame_times": [
+        1.033,
+        3.1,
+        5.167,
+        7.233,
+        9.3,
+        11.367,
+        13.433,
+        15.5,
+        17.567,
+        19.633,
+        21.7,
+        23.767
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T20:48:45Z"
     },
     {
       "file": "IMG_8157.HEIC",
