@@ -1639,7 +1639,35 @@
       "title": "Fazenda Clara — IMG_0414 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0414.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0414.jpg",
-      "uploaded_at": "2026-09-05T14:16:20.137969+00:00"
+      "uploaded_at": "2026-09-05T14:16:20.137969+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A woman wearing a striped shirt and silver jewelry stands under a wooden structure and speaks while looking around.",
+      "description": "A woman wearing a striped shirt and silver jewelry stands under a wooden structure and speaks while looking around.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "woman",
+        "wooden structure",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.444,
+        4.332,
+        7.221,
+        10.109,
+        12.997,
+        15.886,
+        18.774,
+        21.662,
+        24.551,
+        27.439,
+        30.327,
+        33.216
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T14:18:19Z"
     },
     {
       "file": "IMG_0415.MOV",
@@ -1658,7 +1686,40 @@
       "title": "Fazenda Clara — IMG_0415 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0415.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0415.jpg",
-      "uploaded_at": "2026-09-05T14:16:22.816891+00:00"
+      "uploaded_at": "2026-09-05T14:16:22.816891+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A group of people are indoors where a man is reviewing a cacao processing and transport log sheet while another man moves a large white sack.",
+      "description": "A group of people are indoors where a man is reviewing a cacao processing and transport log sheet while another man moves a large white sack.",
+      "visual_framing": "mixed",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "log_sheet",
+        "sack",
+        "wooden_stairs"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        19.24,
+        26.935
+      ],
+      "frame_times": [
+        3.848,
+        11.544,
+        19.24,
+        26.935,
+        34.631,
+        42.327,
+        50.023,
+        57.719,
+        65.415,
+        73.11,
+        80.806,
+        88.502
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T14:18:42Z"
     },
     {
       "file": "IMG_0416.HEIC",
@@ -1693,7 +1754,43 @@
       "title": "Fazenda Clara — IMG_0417 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0417.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0417.jpg",
-      "uploaded_at": "2026-09-05T14:16:23.992947+00:00"
+      "uploaded_at": "2026-09-05T14:16:23.992947+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A man reviews a quality control document before the camera pans to show bags of dried cacao beans being handled in an indoor facility.",
+      "description": "A man reviews a quality control document before the camera pans to show bags of dried cacao beans being handled in an indoor facility.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "document",
+        "sack",
+        "cacao beans",
+        "whiteboard"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        21.264,
+        23.766,
+        26.267
+      ],
+      "frame_times": [
+        1.251,
+        3.752,
+        6.254,
+        8.756,
+        11.257,
+        13.759,
+        16.261,
+        18.762,
+        21.264,
+        23.766,
+        26.267,
+        28.769
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T14:19:02Z"
     },
     {
       "file": "IMG_0418.MOV",
@@ -1712,7 +1809,42 @@
       "title": "Fazenda Clara — IMG_0418 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0418.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0418.jpg",
-      "uploaded_at": "2026-09-05T14:16:25.602070+00:00"
+      "uploaded_at": "2026-09-05T14:16:25.602070+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video transitions from a close-up of a white sack filled with dried cacao beans to a medium shot of a man standing in an indoor workshop.",
+      "description": "A handheld video transitions from a close-up of a white sack filled with dried cacao beans to a medium shot of a man standing in an indoor workshop.",
+      "visual_framing": "mixed",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "cacao beans",
+        "sack",
+        "workshop"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        0.849,
+        2.547,
+        4.246
+      ],
+      "frame_times": [
+        0.849,
+        2.547,
+        4.246,
+        5.944,
+        7.643,
+        9.341,
+        11.039,
+        12.737,
+        14.436,
+        16.134,
+        17.832,
+        19.531
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T14:19:29Z"
     },
     {
       "file": "IMG_0419.MOV",
@@ -1731,7 +1863,41 @@
       "title": "Fazenda Clara — IMG_0419 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0419.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0419.jpg",
-      "uploaded_at": "2026-09-05T14:16:27.561486+00:00"
+      "uploaded_at": "2026-09-05T14:16:27.561486+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A person holds crushed cacao nibs in their palm before the video cuts to a woman in a workshop setting tasting and discussing them.",
+      "description": "A person holds crushed cacao nibs in their palm before the video cuts to a woman in a workshop setting tasting and discussing them.",
+      "visual_framing": "mixed",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "cacao_nibs",
+        "woman",
+        "shelves",
+        "glassware"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "nibs",
+      "cacao_visible_frames": [
+        2.42,
+        7.26
+      ],
+      "frame_times": [
+        2.42,
+        7.26,
+        12.1,
+        16.94,
+        21.78,
+        26.62,
+        31.46,
+        36.3,
+        41.14,
+        45.98,
+        50.82,
+        55.66
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T14:19:46Z"
     },
     {
       "file": "IMG_0420.MOV",
@@ -1750,7 +1916,43 @@
       "title": "Fazenda Clara — IMG_0420 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0420.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0420.jpg",
-      "uploaded_at": "2026-09-05T14:16:29.105073+00:00"
+      "uploaded_at": "2026-09-05T14:16:29.105073+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A man holds a handful of cacao nibs toward the camera before eating them in an indoor setting with a wooden staircase.",
+      "description": "A man holds a handful of cacao nibs toward the camera before eating them in an indoor setting with a wooden staircase.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "cacao nibs",
+        "staircase"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "nibs",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T14:20:06Z"
     },
     {
       "file": "IMG_0421.MOV",
@@ -1769,7 +1971,37 @@
       "title": "Fazenda Clara — IMG_0421 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0421.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0421.jpg",
-      "uploaded_at": "2026-09-05T14:16:30.777397+00:00"
+      "uploaded_at": "2026-09-05T14:16:30.777397+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a wooden shelf filled with handmade soaps and laboratory glassware before moving to a table with various decorative and natural objects near a window.",
+      "description": "A handheld camera pans across a wooden shelf filled with handmade soaps and laboratory glassware before moving to a table with various decorative and natural objects near a window.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "soap",
+        "glassware",
+        "bottles",
+        "decorative objects"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.19,
+        3.57,
+        5.95,
+        8.33,
+        10.71,
+        13.09,
+        15.47,
+        17.85,
+        20.23,
+        22.61,
+        24.99,
+        27.37
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T14:20:44Z"
     },
     {
       "file": "IMG_0422.HEIC",
@@ -1852,7 +2084,49 @@
       "title": "Fazenda Clara — IMG_0428 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0428.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0428.jpg",
-      "uploaded_at": "2026-09-05T14:16:32.332662+00:00"
+      "uploaded_at": "2026-09-05T14:16:32.332662+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A woman enters a room carrying an open cacao pod and tastes the pulp from the beans. The room contains sacks of product and shelves filled with various containers.",
+      "description": "A woman enters a room carrying an open cacao pod and tastes the pulp from the beans. The room contains sacks of product and shelves filled with various containers.",
+      "visual_framing": "mixed",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "woman",
+        "cacao pod",
+        "jute sack",
+        "shelves",
+        "beans"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.674,
+        2.022,
+        3.371,
+        4.719,
+        6.067,
+        10.113,
+        11.461,
+        12.809,
+        14.158,
+        15.506
+      ],
+      "frame_times": [
+        0.674,
+        2.022,
+        3.371,
+        4.719,
+        6.067,
+        7.416,
+        8.764,
+        10.113,
+        11.461,
+        12.809,
+        14.158,
+        15.506
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T14:21:07Z"
     },
     {
       "file": "IMG_0430.MOV",
@@ -1871,7 +2145,36 @@
       "title": "Fazenda Clara — IMG_0430 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0430.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0430.jpg",
-      "uploaded_at": "2026-09-05T14:16:34.367854+00:00"
+      "uploaded_at": "2026-09-05T14:16:34.367854+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A man carries large white sacks of dried cacao beans and loads them into the trunk of a white car.",
+      "description": "A man carries large white sacks of dried cacao beans and loads them into the trunk of a white car.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "white sack",
+        "car",
+        "cacao beans"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "frame_times": [
+        1.567,
+        4.7,
+        7.833,
+        10.967,
+        14.1,
+        17.233,
+        20.367,
+        23.5,
+        26.633,
+        29.767,
+        32.9,
+        36.033
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T14:21:20Z"
     },
     {
       "file": "IMG_0431.MOV",
@@ -1890,7 +2193,41 @@
       "title": "Fazenda Clara — IMG_0431 (cacao)",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fernando-carla/IMG_0431.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/fernando-carla/IMG_0431.jpg",
-      "uploaded_at": "2026-09-05T14:16:35.765563+00:00"
+      "uploaded_at": "2026-09-05T14:16:35.765563+00:00",
+      "visual_attempts": 1,
+      "visual_description": "A man carries a large white sack from a porch to the trunk of a white SUV parked in a grassy yard. He places the sack inside with others and then closes the vehicle's trunk.",
+      "description": "A man carries a large white sack from a porch to the trunk of a white SUV parked in a grassy yard. He places the sack inside with others and then closes the vehicle's trunk.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "child",
+        "white sack",
+        "car",
+        "yard"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        19.681,
+        23.259
+      ],
+      "frame_times": [
+        1.789,
+        5.367,
+        8.946,
+        12.524,
+        16.102,
+        19.681,
+        23.259,
+        26.837,
+        30.416,
+        33.994,
+        37.572,
+        41.151
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T14:21:42Z"
     },
     {
       "file": "IMG_0432.HEIC",
