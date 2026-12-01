@@ -420,7 +420,7 @@
       "error": null,
       "transcription_error": "IndexError: tuple index out of range",
       "visual_attempts": 2,
-      "visual_error": "no frames extracted"
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)"
     },
     {
       "file": "IMG_2775.MOV",
@@ -444,7 +444,7 @@
       "error": null,
       "transcription_error": "IndexError: tuple index out of range",
       "visual_attempts": 1,
-      "visual_error": "no frames extracted"
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)"
     },
     {
       "file": "IMG_2777.MOV",
