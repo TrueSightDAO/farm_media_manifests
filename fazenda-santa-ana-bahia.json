@@ -2793,7 +2793,36 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 11.0,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8084.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8084.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans from a tiled walkway with a white fence to a grey goose resting on the ground near some bushes.",
+      "description": "A handheld camera pans from a tiled walkway with a white fence to a grey goose resting on the ground near some bushes.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "goose",
+        "person",
+        "fence",
+        "tiled floor",
+        "bushes"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T19:40:33Z"
     },
     {
       "file": "IMG_8085.HEIC",
@@ -2842,7 +2871,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 18.5,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8087.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8087.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man stands outdoors near a sign detailing harvest instructions for cacao, holding a power adapter and cable.",
+      "description": "A man stands outdoors near a sign detailing harvest instructions for cacao, holding a power adapter and cable.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "sign",
+        "power adapter",
+        "cable",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.771,
+        2.312,
+        3.854,
+        5.396,
+        6.938,
+        8.479,
+        10.021,
+        11.562,
+        13.104,
+        14.646,
+        16.188,
+        17.729
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T19:40:51Z"
     },
     {
       "file": "IMG_8089.HEIC",
@@ -2939,7 +2998,25 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 1.7,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8096.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8096.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person in a striped shirt walks through a tiled room and then looks through a doorway.",
+      "description": "A person in a striped shirt walks through a tiled room and then looks through a doorway.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "doorway",
+        "tiled wall"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T19:40:55Z"
     },
     {
       "file": "IMG_8097.HEIC",
@@ -2988,7 +3065,35 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 30.1,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8099.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8099.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person points to an instructional sign about the cacao fermentation process posted on a red wall.",
+      "description": "A person points to an instructional sign about the cacao fermentation process posted on a red wall.",
+      "visual_framing": "close",
+      "visual_setting": "mixed",
+      "visual_subjects": [
+        "person",
+        "instructional sign",
+        "wall"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.254,
+        3.763,
+        6.271,
+        8.779,
+        11.287,
+        13.796,
+        16.304,
+        18.812,
+        21.321,
+        23.829,
+        26.337,
+        28.846
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T19:41:17Z"
     },
     {
       "file": "IMG_8100.MOV",
@@ -3005,7 +3110,45 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 15.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8100.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8100.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man walks through an indoor facility towards wooden fermentation boxes, one of which is filled with banana leaves covering cacao beans.",
+      "description": "A man walks through an indoor facility towards wooden fermentation boxes, one of which is filled with banana leaves covering cacao beans.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "fermentation_box",
+        "banana_leaves"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "cacao_visible_frames": [
+        4.608,
+        5.925,
+        7.242,
+        8.558,
+        9.875,
+        11.192,
+        12.508,
+        15.142
+      ],
+      "frame_times": [
+        0.658,
+        1.975,
+        3.292,
+        4.608,
+        5.925,
+        7.242,
+        8.558,
+        9.875,
+        11.192,
+        12.508,
+        13.825,
+        15.142
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T19:41:34Z"
     },
     {
       "file": "IMG_8101.HEIC",
@@ -3070,7 +3213,38 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 5.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8104.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8104.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person lifts a large green banana leaf to reveal a wooden fermentation box filled with wet cacao beans. The camera pans up to show the person standing by the box in an indoor facility.",
+      "description": "A person lifts a large green banana leaf to reveal a wooden fermentation box filled with wet cacao beans. The camera pans up to show the person standing by the box in an indoor facility.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "cacao beans",
+        "fermentation box",
+        "banana leaf"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T19:41:43Z"
     },
     {
       "file": "IMG_8105.HEIC",
@@ -3103,7 +3277,51 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 30.6,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8106.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8106.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person uses a digital thermometer to measure the temperature of fermenting cacao beans inside a wooden fermentation box lined with banana leaves.",
+      "description": "A person uses a digital thermometer to measure the temperature of fermenting cacao beans inside a wooden fermentation box lined with banana leaves.",
+      "visual_framing": "mixed",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "cacao_bean",
+        "fermentation_box",
+        "thermometer",
+        "banana_leaf"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "cacao_visible_frames": [
+        1.275,
+        3.825,
+        6.375,
+        8.925,
+        11.475,
+        14.025,
+        16.575,
+        19.125,
+        21.675,
+        24.225,
+        26.775,
+        29.325
+      ],
+      "frame_times": [
+        1.275,
+        3.825,
+        6.375,
+        8.925,
+        11.475,
+        14.025,
+        16.575,
+        19.125,
+        21.675,
+        24.225,
+        26.775,
+        29.325
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T19:42:03Z"
     },
     {
       "file": "IMG_8107.HEIC",
@@ -3155,7 +3373,9 @@
       "uploaded_at": "2026-09-07T11:11:00Z",
       "transcribed_at_utc": "2026-09-07T15:53:12.726348+00:00",
       "transcription_model": "faster-whisper-base",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8109.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8109.MOV",
+      "visual_attempts": 1,
+      "visual_error": "non-JSON response: {\n  \"description\": \"A person uses a digital thermometer to measure the internal temperature of fermenting cacao beans in"
     },
     {
       "file": "IMG_8110.MOV",
@@ -3175,7 +3395,51 @@
       "uploaded_at": "2026-09-07T11:11:00Z",
       "transcribed_at_utc": "2026-09-07T15:53:12.726964+00:00",
       "transcription_model": "faster-whisper-base",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8110.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8110.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person uses a digital thermometer to measure the temperature of cacao beans fermenting inside a wooden box lined with banana leaves.",
+      "description": "A person uses a digital thermometer to measure the temperature of cacao beans fermenting inside a wooden box lined with banana leaves.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "cacao beans",
+        "digital thermometer",
+        "fermentation box",
+        "banana leaves"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "cacao_visible_frames": [
+        2.442,
+        7.325,
+        12.208,
+        17.092,
+        21.975,
+        26.858,
+        31.742,
+        36.625,
+        41.508,
+        46.392,
+        51.275,
+        56.158
+      ],
+      "frame_times": [
+        2.442,
+        7.325,
+        12.208,
+        17.092,
+        21.975,
+        26.858,
+        31.742,
+        36.625,
+        41.508,
+        46.392,
+        51.275,
+        56.158
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T19:42:38Z"
     },
     {
       "file": "IMG_8111.HEIC",
@@ -3288,7 +3552,41 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 43.3,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8119.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8119.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows an indoor facility with wooden fermentation boxes and blue plastic barrels. Workers lift banana leaves to reveal fermenting cacao beans inside one of the boxes.",
+      "description": "A handheld video shows an indoor facility with wooden fermentation boxes and blue plastic barrels. Workers lift banana leaves to reveal fermenting cacao beans inside one of the boxes.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "fermentation_box",
+        "cacao_bean",
+        "banana_leaf",
+        "barrel"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "cacao_visible_frames": [
+        27.062,
+        30.671
+      ],
+      "frame_times": [
+        1.804,
+        5.412,
+        9.021,
+        12.629,
+        16.237,
+        19.846,
+        23.454,
+        27.062,
+        30.671,
+        34.279,
+        37.887,
+        41.496
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T19:42:56Z"
     },
     {
       "file": "IMG_8120.MOV",
@@ -3305,7 +3603,34 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 11.2,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8120.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8120.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person is shown opening and closing large blue plastic barrels inside a wooden enclosure. The barrels appear to be used for storage or processing in an indoor facility.",
+      "description": "A person is shown opening and closing large blue plastic barrels inside a wooden enclosure. The barrels appear to be used for storage or processing in an indoor facility.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "barrel",
+        "wooden_box"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T19:43:12Z"
     },
     {
       "file": "IMG_8121.MOV",
@@ -3322,7 +3647,51 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 11.9,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8121.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8121.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person holds a digital thermometer displaying temperature readings while monitoring cacao beans fermenting inside a wooden box lined with banana leaves.",
+      "description": "A person holds a digital thermometer displaying temperature readings while monitoring cacao beans fermenting inside a wooden box lined with banana leaves.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "cacao_bean",
+        "thermometer",
+        "fermentation_box",
+        "banana_leaf"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5,
+        11.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5,
+        11.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T19:43:32Z"
     },
     {
       "file": "IMG_8122.HEIC",
@@ -3355,7 +3724,32 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 8.1,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8123.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8123.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera moves from a safety sign on a red wall into an indoor processing area with wooden fermentation boxes and tiled walls.",
+      "description": "A handheld camera moves from a safety sign on a red wall into an indoor processing area with wooden fermentation boxes and tiled walls.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "sign",
+        "fermentation_box",
+        "tiled_wall",
+        "wooden_post"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T19:43:44Z"
     },
     {
       "file": "IMG_8124.MOV",
@@ -3372,7 +3766,26 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 2.9,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8124.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8124.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across informational signs posted on a red wall, including a warning about hunting and fishing and a set of instructions for drying cacao.",
+      "description": "A handheld camera pans across informational signs posted on a red wall, including a warning about hunting and fishing and a set of instructions for drying cacao.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "sign",
+        "wall",
+        "hand"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T19:43:50Z"
     },
     {
       "file": "IMG_8125.HEIC",
@@ -3421,7 +3834,35 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 46.5,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8127.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8127.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a grey t-shirt stands near a building and gestures toward a sign detailing cacao drying instructions.",
+      "description": "A man in a grey t-shirt stands near a building and gestures toward a sign detailing cacao drying instructions.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "sign",
+        "building"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "frame_times": [
+        1.938,
+        5.812,
+        9.688,
+        13.562,
+        17.438,
+        21.312,
+        25.188,
+        29.062,
+        32.938,
+        36.812,
+        40.688,
+        44.562
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T19:44:09Z"
     },
     {
       "file": "IMG_8129.MOV",
@@ -3438,7 +3879,25 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 1.9,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8129.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8129.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows a close-up view of a leafy green bush outdoors, starting out of focus and then coming into focus.",
+      "description": "A handheld video shows a close-up view of a leafy green bush outdoors, starting out of focus and then coming into focus.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "leaves",
+        "branches",
+        "bush"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T19:44:13Z"
     },
     {
       "file": "IMG_8130.MOV",
