@@ -1863,7 +1863,38 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 14.5,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8049.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8049.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person pours a creamy yellow liquid from a bottle labeled 'Iogurte' into a glass at a table with other people and food.",
+      "description": "A person pours a creamy yellow liquid from a bottle labeled 'Iogurte' into a glass at a table with other people and food.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "bottle",
+        "glass",
+        "table",
+        "cake",
+        "yogurt"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.604,
+        1.812,
+        3.021,
+        4.229,
+        5.438,
+        6.646,
+        7.854,
+        9.062,
+        10.271,
+        11.479,
+        12.688,
+        13.896
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T18:34:48Z"
     },
     {
       "file": "IMG_8050.MOV",
@@ -1880,7 +1911,34 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 10.7,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8050.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8050.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a blue shirt and glasses is drinking a white liquid from a patterned glass indoors.",
+      "description": "A man in a blue shirt and glasses is drinking a white liquid from a patterned glass indoors.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "glass",
+        "beverage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T18:35:04Z"
     },
     {
       "file": "IMG_8052.MOV",
@@ -1897,7 +1955,35 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 12.7,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8052.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8052.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a blue shirt and glasses is shown drinking a dark purple liquid from a clear glass.",
+      "description": "A man in a blue shirt and glasses is shown drinking a dark purple liquid from a clear glass.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "glass",
+        "liquid"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.529,
+        1.587,
+        2.646,
+        3.704,
+        4.763,
+        5.821,
+        6.879,
+        7.938,
+        8.996,
+        10.054,
+        11.113,
+        12.171
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T18:35:22Z"
     },
     {
       "file": "IMG_8053.HEIC",
@@ -1949,7 +2035,37 @@
       "uploaded_at": "2026-09-07T11:11:00Z",
       "transcribed_at_utc": "2026-09-07T15:53:12.721863+00:00",
       "transcription_model": "faster-whisper-base",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8055.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8055.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a green polo shirt and cap sits at a table indoors, gesturing with his hands while holding a blue pen. Behind him is a wall with a circular shelf holding various bottles.",
+      "description": "A man in a green polo shirt and cap sits at a table indoors, gesturing with his hands while holding a blue pen. Behind him is a wall with a circular shelf holding various bottles.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "pen",
+        "table",
+        "bottles",
+        "plate"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        2.854,
+        8.562,
+        14.271,
+        19.979,
+        25.688,
+        31.396,
+        37.104,
+        42.812,
+        48.521,
+        54.229,
+        59.938,
+        65.646
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T18:35:38Z"
     },
     {
       "file": "IMG_8056.MOV",
@@ -1966,7 +2082,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 38.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8056.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8056.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a green polo shirt and cap sits at a table holding a blue pen, followed by a transition to a man in a grey t-shirt sitting at a table in a bright indoor setting.",
+      "description": "A man in a green polo shirt and cap sits at a table holding a blue pen, followed by a transition to a man in a grey t-shirt sitting at a table in a bright indoor setting.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "pen",
+        "table",
+        "bottles",
+        "plate"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.617,
+        4.85,
+        8.083,
+        11.317,
+        14.55,
+        17.783,
+        21.017,
+        24.25,
+        27.483,
+        30.717,
+        33.95,
+        37.183
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T18:36:00Z"
     },
     {
       "file": "IMG_8059.MOV",
@@ -1983,7 +2129,36 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 15.2,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8059.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8059.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing a Cocoa Plan hat sits at a table and presents a cacao classification document to the camera.",
+      "description": "A man wearing a Cocoa Plan hat sits at a table and presents a cacao classification document to the camera.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "document",
+        "table",
+        "hat"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.633,
+        1.9,
+        3.167,
+        4.433,
+        5.7,
+        6.967,
+        8.233,
+        9.5,
+        10.767,
+        12.033,
+        13.3,
+        14.567
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T18:36:21Z"
     },
     {
       "file": "IMG_8060.HEIC",
@@ -2051,7 +2226,37 @@
       "uploaded_at": "2026-09-07T11:11:00Z",
       "transcribed_at_utc": "2026-09-07T15:53:12.722543+00:00",
       "transcription_model": "faster-whisper-base",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8064.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8064.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person at a table discusses a cacao classification document while a cake and various bottles are visible in the background.",
+      "description": "A person at a table discusses a cacao classification document while a cake and various bottles are visible in the background.",
+      "visual_framing": "mixed",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "document",
+        "table",
+        "cake",
+        "bottles"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        2.242,
+        6.725,
+        11.208,
+        15.692,
+        20.175,
+        24.658,
+        29.142,
+        33.625,
+        38.108,
+        42.592,
+        47.075,
+        51.558
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T18:36:51Z"
     },
     {
       "file": "IMG_8065.MOV",
@@ -2068,7 +2273,36 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 19.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8065.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8065.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a green polo shirt and cap sits at a table talking, followed by a close-up of a cacao classification document on the table.",
+      "description": "A man in a green polo shirt and cap sits at a table talking, followed by a close-up of a cacao classification document on the table.",
+      "visual_framing": "mixed",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "document",
+        "table",
+        "bottles"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.825,
+        2.475,
+        4.125,
+        5.775,
+        7.425,
+        9.075,
+        10.725,
+        12.375,
+        14.025,
+        15.675,
+        17.325,
+        18.975
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T18:37:10Z"
     },
     {
       "file": "IMG_8066.MOV",
@@ -2085,7 +2319,36 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 37.9,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8066.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8066.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a table showing a cacao processing log sheet, a business card, and a cake on a plate. A person's finger points at various sections of the 'Controle de Beneficiamento de Cacau' form.",
+      "description": "A handheld camera pans across a table showing a cacao processing log sheet, a business card, and a cake on a plate. A person's finger points at various sections of the 'Controle de Beneficiamento de Cacau' form.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "log sheet",
+        "business card",
+        "cake",
+        "finger"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.579,
+        4.737,
+        7.896,
+        11.054,
+        14.212,
+        17.371,
+        20.529,
+        23.688,
+        26.846,
+        30.004,
+        33.163,
+        36.321
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T18:37:26Z"
     },
     {
       "file": "IMG_8067.MOV",
@@ -2105,7 +2368,36 @@
       "uploaded_at": "2026-09-07T11:11:00Z",
       "transcribed_at_utc": "2026-09-07T15:53:12.723147+00:00",
       "transcription_model": "faster-whisper-base",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8067.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8067.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person's hand points to various sections of a printed quality control form for cacao processing on a white tablecloth. The form includes sections for fermentation temperatures, drying methods, and storage observations.",
+      "description": "A person's hand points to various sections of a printed quality control form for cacao processing on a white tablecloth. The form includes sections for fermentation temperatures, drying methods, and storage observations.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "document",
+        "tablecloth",
+        "business card"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        2.45,
+        7.35,
+        12.25,
+        17.15,
+        22.05,
+        26.95,
+        31.85,
+        36.75,
+        41.65,
+        46.55,
+        51.45,
+        56.35
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T18:37:51Z"
     },
     {
       "file": "IMG_8068.MOV",
@@ -2122,7 +2414,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 25.5,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8068.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8068.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing a green polo shirt and a white cap sits at a table with a white tablecloth, gesturing with a blue pen while talking. Behind him is a wall with a circular shelf holding various bottles.",
+      "description": "A man wearing a green polo shirt and a white cap sits at a table with a white tablecloth, gesturing with a blue pen while talking. Behind him is a wall with a circular shelf holding various bottles.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "table",
+        "bottles",
+        "smartphone",
+        "plate"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.062,
+        3.188,
+        5.312,
+        7.438,
+        9.562,
+        11.688,
+        13.812,
+        15.938,
+        18.062,
+        20.188,
+        22.312,
+        24.438
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T18:38:12Z"
     },
     {
       "file": "IMG_8069.MOV",
@@ -2139,7 +2461,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 14.9,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8069.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8069.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man sits at a table with documents related to cacao classification and processing. The camera pans from the man to close-ups of the paperwork and a cake on the table.",
+      "description": "A man sits at a table with documents related to cacao classification and processing. The camera pans from the man to close-ups of the paperwork and a cake on the table.",
+      "visual_framing": "mixed",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "documents",
+        "table",
+        "cake",
+        "bottles"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.621,
+        1.863,
+        3.104,
+        4.346,
+        5.588,
+        6.829,
+        8.071,
+        9.312,
+        10.554,
+        11.796,
+        13.037,
+        14.279
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T18:38:35Z"
     },
     {
       "file": "IMG_8070.MOV",
@@ -2159,7 +2511,43 @@
       "uploaded_at": "2026-09-07T11:11:00Z",
       "transcribed_at_utc": "2026-09-07T15:53:12.724408+00:00",
       "transcription_model": "faster-whisper-base",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8070.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8070.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a meeting at a table where men are reviewing cacao classification documents and a bowl of fresh cacao pods is displayed as a centerpiece.",
+      "description": "A handheld video captures a meeting at a table where men are reviewing cacao classification documents and a bowl of fresh cacao pods is displayed as a centerpiece.",
+      "visual_framing": "mixed",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "cacao_pod",
+        "document",
+        "table",
+        "bowl"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        25.65,
+        31.35,
+        37.05,
+        42.75
+      ],
+      "frame_times": [
+        2.85,
+        8.55,
+        14.25,
+        19.95,
+        25.65,
+        31.35,
+        37.05,
+        42.75,
+        48.45,
+        54.15,
+        59.85,
+        65.55
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T18:38:58Z"
     },
     {
       "file": "IMG_8071.MOV",
@@ -2179,7 +2567,38 @@
       "uploaded_at": "2026-09-07T11:11:00Z",
       "transcribed_at_utc": "2026-09-07T15:53:12.725021+00:00",
       "transcription_model": "faster-whisper-base",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8071.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8071.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a conversation between two men seated at a table indoors, with one man wearing a cap and the other wearing glasses. The camera pans between the subjects as they gesture while speaking.",
+      "description": "A handheld video captures a conversation between two men seated at a table indoors, with one man wearing a cap and the other wearing glasses. The camera pans between the subjects as they gesture while speaking.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "table",
+        "pen",
+        "phone",
+        "bottles",
+        "paperwork"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        2.633,
+        7.9,
+        13.167,
+        18.433,
+        23.7,
+        28.967,
+        34.233,
+        39.5,
+        44.767,
+        50.033,
+        55.3,
+        60.567
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T18:39:16Z"
     },
     {
       "file": "IMG_8072.MOV",
@@ -2199,7 +2618,38 @@
       "uploaded_at": "2026-09-07T11:11:00Z",
       "transcribed_at_utc": "2026-09-07T15:53:12.725672+00:00",
       "transcription_model": "faster-whisper-base",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8072.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8072.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a conversation around a table indoors, featuring several men and documents related to cacao classification. The camera pans between a man in a green shirt speaking and a man in a grey shirt listening.",
+      "description": "A handheld video captures a conversation around a table indoors, featuring several men and documents related to cacao classification. The camera pans between a man in a green shirt speaking and a man in a grey shirt listening.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "table",
+        "documents",
+        "pen",
+        "phone",
+        "cake"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        3.221,
+        9.662,
+        16.104,
+        22.546,
+        28.987,
+        35.429,
+        41.871,
+        48.312,
+        54.754,
+        61.196,
+        67.638,
+        74.079
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T18:39:34Z"
     },
     {
       "file": "IMG_8078.MOV",
@@ -2216,7 +2666,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 12.0,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8078.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8078.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people are gathered around a dining table indoors, with some talking and others looking at a smartphone.",
+      "description": "A group of people are gathered around a dining table indoors, with some talking and others looking at a smartphone.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "table",
+        "cake",
+        "bottles",
+        "smartphone"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5,
+        11.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T18:39:51Z"
     },
     {
       "file": "IMG_8079.HEIC",
