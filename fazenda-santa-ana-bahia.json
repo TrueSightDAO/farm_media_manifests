@@ -5936,7 +5936,50 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 20.9,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8187.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8187.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man walks through a cacao plantation, stopping to inspect and hold a large reddish-purple cacao pod growing on a tree.",
+      "description": "A man walks through a cacao plantation, stopping to inspect and hold a large reddish-purple cacao pod growing on a tree.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao tree",
+        "cacao pod",
+        "plantation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.871,
+        2.612,
+        4.354,
+        6.096,
+        7.837,
+        9.579,
+        11.321,
+        13.062,
+        14.804,
+        16.546,
+        18.287,
+        20.029
+      ],
+      "frame_times": [
+        0.871,
+        2.612,
+        4.354,
+        6.096,
+        7.837,
+        9.579,
+        11.321,
+        13.062,
+        14.804,
+        16.546,
+        18.287,
+        20.029
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T22:53:26Z"
     },
     {
       "file": "IMG_8189.MOV",
@@ -5953,7 +5996,42 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 41.6,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8189.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8189.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing glasses and a grey t-shirt stands in a cacao grove and speaks to the camera while gesturing with his hands. He moves through the plantation, which is filled with green cacao trees and some visible pods.",
+      "description": "A man wearing glasses and a grey t-shirt stands in a cacao grove and speaks to the camera while gesturing with his hands. He moves through the plantation, which is filled with green cacao trees and some visible pods.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao trees",
+        "cacao pods"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        1.733,
+        26.0,
+        29.467,
+        32.933,
+        36.4
+      ],
+      "frame_times": [
+        1.733,
+        5.2,
+        8.667,
+        12.133,
+        15.6,
+        19.067,
+        22.533,
+        26.0,
+        29.467,
+        32.933,
+        36.4,
+        39.867
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T22:53:44Z"
     },
     {
       "file": "IMG_8190.MOV",
@@ -5970,7 +6048,36 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 10.0,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8190.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8190.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a wide view of a grassy pasture where several cows are grazing under a cloudy sky. The camera pans across the field, showing rolling hills and distant trees in the background.",
+      "description": "A handheld video captures a wide view of a grassy pasture where several cows are grazing under a cloudy sky. The camera pans across the field, showing rolling hills and distant trees in the background.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cows",
+        "pasture",
+        "grass",
+        "hills",
+        "trees",
+        "fence"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T22:53:57Z"
     },
     {
       "file": "IMG_8191.MOV",
@@ -5987,7 +6094,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 28.9,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8191.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8191.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man examines markings on a tree trunk before walking down a path toward a field where cattle are grazing.",
+      "description": "A man examines markings on a tree trunk before walking down a path toward a field where cattle are grazing.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "tree",
+        "cattle",
+        "pasture",
+        "path"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.204,
+        3.612,
+        6.021,
+        8.429,
+        10.837,
+        13.246,
+        15.654,
+        18.062,
+        20.471,
+        22.879,
+        25.287,
+        27.696
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T22:54:16Z"
     },
     {
       "file": "IMG_8192.MOV",
@@ -6004,7 +6141,36 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 16.3,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8192.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8192.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a grey t-shirt walks through a rural outdoor setting with green hills and palm trees. He talks to the camera while another man in a blue shirt is seen walking in the background.",
+      "description": "A man in a grey t-shirt walks through a rural outdoor setting with green hills and palm trees. He talks to the camera while another man in a blue shirt is seen walking in the background.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "trees",
+        "field",
+        "path"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.679,
+        2.038,
+        3.396,
+        4.754,
+        6.113,
+        7.471,
+        8.829,
+        10.188,
+        11.546,
+        12.904,
+        14.263,
+        15.621
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T22:54:33Z"
     },
     {
       "file": "IMG_8193.HEIC",
@@ -6037,7 +6203,33 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 9.0,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8194.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8194.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a green shirt and jeans stands by a tree in an outdoor setting, eventually handing a small red fruit to the camera person. The video focuses on the tree's foliage and the red fruit being held and inspected.",
+      "description": "A man in a green shirt and jeans stands by a tree in an outdoor setting, eventually handing a small red fruit to the camera person. The video focuses on the tree's foliage and the red fruit being held and inspected.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "tree",
+        "fruit",
+        "hand"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T22:54:45Z"
     },
     {
       "file": "IMG_8195.MOV",
@@ -6054,7 +6246,35 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 25.1,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8195.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8195.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing a hat and glasses stands outdoors in front of lush green foliage, holding and eating a small red fruit.",
+      "description": "A man wearing a hat and glasses stands outdoors in front of lush green foliage, holding and eating a small red fruit.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "fruit",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.046,
+        3.138,
+        5.229,
+        7.321,
+        9.413,
+        11.504,
+        13.596,
+        15.688,
+        17.779,
+        19.871,
+        21.963,
+        24.054
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T22:55:04Z"
     },
     {
       "file": "IMG_8196.MOV",
@@ -6074,7 +6294,37 @@
       "uploaded_at": "2026-09-07T11:11:00Z",
       "transcribed_at_utc": "2026-09-07T15:53:12.728424+00:00",
       "transcription_model": "faster-whisper-base",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8196.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8196.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows the exterior and interior of a rural facility, transitioning from a screened door to a covered milking parlor where workers are present.",
+      "description": "A handheld video shows the exterior and interior of a rural facility, transitioning from a screened door to a covered milking parlor where workers are present.",
+      "visual_framing": "medium",
+      "visual_setting": "mixed",
+      "visual_subjects": [
+        "person",
+        "milking_equipment",
+        "building",
+        "fence",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.45,
+        4.35,
+        7.25,
+        10.15,
+        13.05,
+        15.95,
+        18.85,
+        21.75,
+        24.65,
+        27.55,
+        30.45,
+        33.35
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T22:55:22Z"
     },
     {
       "file": "IMG_8197.MOV",
@@ -6091,7 +6341,32 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 8.0,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8197.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8197.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video pans across a stable area where several young calves are resting on a stone floor near farm equipment.",
+      "description": "A handheld video pans across a stable area where several young calves are resting on a stone floor near farm equipment.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "calves",
+        "stable",
+        "farm equipment",
+        "saddle"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T22:55:35Z"
     },
     {
       "file": "IMG_8198.MOV",
@@ -6108,7 +6383,36 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 16.3,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8198.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8198.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk through a farm gate into a pasture where a herd of cattle is grazing and resting, and one man pets a calf.",
+      "description": "Two men walk through a farm gate into a pasture where a herd of cattle is grazing and resting, and one man pets a calf.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cattle",
+        "pasture",
+        "fence"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.679,
+        2.038,
+        3.396,
+        4.754,
+        6.113,
+        7.471,
+        8.829,
+        10.188,
+        11.546,
+        12.904,
+        14.263,
+        15.621
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T22:55:57Z"
     },
     {
       "file": "IMG_8199.HEIC",
@@ -6220,7 +6524,36 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 13.5,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8210.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8210.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of men are gathered under a corrugated metal roof structure with a cobblestone floor. The camera moves between different individuals as they talk and gesture.",
+      "description": "A group of men are gathered under a corrugated metal roof structure with a cobblestone floor. The camera moves between different individuals as they talk and gesture.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cobblestone",
+        "wooden fence",
+        "roof"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.562,
+        1.688,
+        2.812,
+        3.938,
+        5.062,
+        6.188,
+        7.312,
+        8.438,
+        9.562,
+        10.688,
+        11.812,
+        12.938
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T22:56:18Z"
     },
     {
       "file": "IMG_8211.MOV",
@@ -6237,7 +6570,33 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 8.3,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8211.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8211.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a rural farm setting, showing cattle in a fenced pasture before moving into a rustic wooden barn where a man is walking.",
+      "description": "A handheld camera pans across a rural farm setting, showing cattle in a fenced pasture before moving into a rustic wooden barn where a man is walking.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cattle",
+        "fence",
+        "man",
+        "barn",
+        "pasture"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T22:56:29Z"
     },
     {
       "file": "IMG_8212.MOV",
@@ -6254,7 +6613,26 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 1.7,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8212.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8212.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing a sun hat and glasses speaks directly to a handheld camera in an outdoor farm setting.",
+      "description": "A man wearing a sun hat and glasses speaks directly to a handheld camera in an outdoor farm setting.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "hat",
+        "glasses",
+        "farm structure"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T22:56:33Z"
     },
     {
       "file": "IMG_8213.MOV",
@@ -6271,7 +6649,36 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 12.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8213.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8213.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing a bucket hat and glasses speaks directly to the camera in an outdoor setting with a wooden structure behind him.",
+      "description": "A man wearing a bucket hat and glasses speaks directly to the camera in an outdoor setting with a wooden structure behind him.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "bucket hat",
+        "glasses",
+        "wooden structure"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.533,
+        1.6,
+        2.667,
+        3.733,
+        4.8,
+        5.867,
+        6.933,
+        8.0,
+        9.067,
+        10.133,
+        11.2,
+        12.267
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T22:56:49Z"
     },
     {
       "file": "IMG_8214.MOV",
@@ -6291,7 +6698,36 @@
       "uploaded_at": "2026-09-07T11:11:00Z",
       "transcribed_at_utc": "2026-09-07T15:53:12.729064+00:00",
       "transcription_model": "faster-whisper-base",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8214.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8214.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a green shirt and white cap uses a long wooden pole to inspect or shake branches of a tree in an outdoor field. He then walks away across a grassy slope.",
+      "description": "A man in a green shirt and white cap uses a long wooden pole to inspect or shake branches of a tree in an outdoor field. He then walks away across a grassy slope.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "tree",
+        "pole",
+        "field"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        2.133,
+        6.4,
+        10.667,
+        14.933,
+        19.2,
+        23.467,
+        27.733,
+        32.0,
+        36.267,
+        40.533,
+        44.8,
+        49.067
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T22:57:02Z"
     },
     {
       "file": "IMG_8215.MOV",
@@ -6308,7 +6744,30 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 5.7,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8215.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8215.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a field hands a red fruit to the camera person, who then holds it up for a close-up view.",
+      "description": "A man in a field hands a red fruit to the camera person, who then holds it up for a close-up view.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "hand",
+        "fruit",
+        "field"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T22:57:11Z"
     },
     {
       "file": "IMG_8216.MOV",
