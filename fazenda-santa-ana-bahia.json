@@ -46,7 +46,36 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 13.6,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_7996.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_7996.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a purple shirt and glasses speaks to the camera while standing next to a white vehicle in a tropical outdoor setting near a body of water.",
+      "description": "A man in a purple shirt and glasses speaks to the camera while standing next to a white vehicle in a tropical outdoor setting near a body of water.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "vehicle",
+        "trees",
+        "lake"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.567,
+        1.7,
+        2.833,
+        3.967,
+        5.1,
+        6.233,
+        7.367,
+        8.5,
+        9.633,
+        10.767,
+        11.9,
+        13.033
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T15:22:30Z"
     },
     {
       "file": "IMG_7997.MOV",
@@ -63,7 +92,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 14.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_7997.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_7997.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A series of shots showing three different men outdoors in a rural, tropical environment near a white vehicle.",
+      "description": "A series of shots showing three different men outdoors in a rural, tropical environment near a white vehicle.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "car",
+        "trees",
+        "river",
+        "palm trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.617,
+        1.85,
+        3.083,
+        4.317,
+        5.55,
+        6.783,
+        8.017,
+        9.25,
+        10.483,
+        11.717,
+        12.95,
+        14.183
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T15:22:51Z"
     },
     {
       "file": "IMG_7999.MOV",
@@ -80,7 +139,31 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 5.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_7999.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_7999.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld panning shot across a wide river with lush tropical vegetation and palm trees on the opposite bank under an overcast sky.",
+      "description": "A handheld panning shot across a wide river with lush tropical vegetation and palm trees on the opposite bank under an overcast sky.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "river",
+        "palm trees",
+        "vegetation",
+        "boat",
+        "water"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T15:23:13Z"
     },
     {
       "file": "IMG_8001.MOV",
