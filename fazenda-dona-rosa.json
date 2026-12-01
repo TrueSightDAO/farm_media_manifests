@@ -26,7 +26,9 @@
       "size_bytes": 20628755,
       "yt_id": "HhLdfeqpbbg",
       "title": "Fazenda Dona Rosa — IMG_8501 (Medicilândia, Pará)",
-      "source_zip": "fazenda_dona_rosa.zip"
+      "source_zip": "fazenda_dona_rosa.zip",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8502.MOV",
@@ -40,7 +42,9 @@
       "size_bytes": 11597832,
       "yt_id": "7V9JD3TFcdU",
       "title": "Fazenda Dona Rosa — IMG_8502 (Medicilândia, Pará)",
-      "source_zip": "fazenda_dona_rosa.zip"
+      "source_zip": "fazenda_dona_rosa.zip",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8503.MOV",
@@ -54,7 +58,9 @@
       "size_bytes": 53954487,
       "yt_id": "B_vnnvXLERk",
       "title": "Fazenda Dona Rosa — IMG_8503 (Medicilândia, Pará)",
-      "source_zip": "fazenda_dona_rosa.zip"
+      "source_zip": "fazenda_dona_rosa.zip",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8504.MOV",
@@ -68,7 +74,9 @@
       "size_bytes": 4042720,
       "yt_id": "nA1-Sqkr0bM",
       "title": "Fazenda Dona Rosa — IMG_8504 (Medicilândia, Pará)",
-      "source_zip": "fazenda_dona_rosa.zip"
+      "source_zip": "fazenda_dona_rosa.zip",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8509.MOV",
@@ -82,7 +90,9 @@
       "size_bytes": 12456495,
       "yt_id": "kvHNl0uCy-0",
       "title": "Fazenda Dona Rosa — IMG_8509 (Medicilândia, Pará)",
-      "source_zip": "fazenda_dona_rosa.zip"
+      "source_zip": "fazenda_dona_rosa.zip",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8510.MOV",
@@ -96,7 +106,9 @@
       "size_bytes": 26037183,
       "yt_id": "d39lM4iThHQ",
       "title": "Fazenda Dona Rosa — IMG_8510 (Medicilândia, Pará)",
-      "source_zip": "fazenda_dona_rosa.zip"
+      "source_zip": "fazenda_dona_rosa.zip",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8516.MOV",
