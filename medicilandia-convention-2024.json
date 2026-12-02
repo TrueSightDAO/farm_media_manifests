@@ -991,9 +991,40 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "But was it like documentation? It was likeไ The White ring? Culture's aspect. He said he was milking it done with his stuff. I was saying that everyone… Yes. So he was thinking that we... was a big feature of 180° camera movie, maybe Paul em Rick, he said it was good, and he wanted to support us. Good bye! Hi.",
+      "description": "But was it like documentation? It was likeไ The White ring? Culture's aspect. He said he was milking it done with his stuff. I was saying that everyone… Yes. So he was thinking that we... was a big feature of 180° camera movie, maybe Paul em Rick, he said it was good, and he wanted to support us. Good bye! Hi.\n\nA handheld video captures a group of people gathered outdoors under a white tent and large trees, with two men in the foreground engaged in conversation. The camera pans across the scene, showing various individuals standing and sitting in a rural or farm-like setting.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a group of people gathered outdoors under a white tent and large trees, with two men in the foreground engaged in conversation. The camera pans across the scene, showing various individuals standing and sitting in a rural or farm-like setting.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "men",
+        "women",
+        "tent",
+        "trees",
+        "truck",
+        "chairs",
+        "tables"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.187,
+        3.56,
+        5.933,
+        8.307,
+        10.68,
+        13.053,
+        15.427,
+        17.8,
+        20.173,
+        22.547,
+        24.92,
+        27.293
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T11:52:11Z"
     },
     {
       "file": "IMG_4343.MOV",
@@ -1015,9 +1046,47 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "And it's a chocolate? Chocolate? It's chocolate. Thank you.",
+      "description": "And it's a chocolate? Chocolate? It's chocolate. Thank you.\n\nA person pours a brown liquid, likely a cacao-based drink, from a large red thermal dispenser into a small plastic cup at an outdoor gathering.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A person pours a brown liquid, likely a cacao-based drink, from a large red thermal dispenser into a small plastic cup at an outdoor gathering.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "thermal dispenser",
+        "cup",
+        "table",
+        "food"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "liquor",
+      "cacao_visible_frames": [
+        1.298,
+        14.282,
+        16.878,
+        19.475,
+        24.668,
+        27.265,
+        29.862
+      ],
+      "frame_times": [
+        1.298,
+        3.895,
+        6.492,
+        9.088,
+        11.685,
+        14.282,
+        16.878,
+        19.475,
+        22.072,
+        24.668,
+        27.265,
+        29.862
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T11:52:29Z"
     },
     {
       "file": "IMG_4344.MOV",
@@ -1039,9 +1108,26 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A man wearing glasses and a black t-shirt with text stands outdoors in front of lush green trees.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A man wearing glasses and a black t-shirt with text stands outdoors in front of lush green trees.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "trees",
+        "glasses",
+        "t-shirt"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T11:52:33Z"
     },
     {
       "file": "IMG_4345.MOV",
@@ -1063,9 +1149,41 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "There's the chocolate over here. It tastes really good.",
+      "description": "There's the chocolate over here. It tastes really good.\n\nA man in an outdoor setting holds up a plastic cup containing a brown liquid and takes a drink.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A man in an outdoor setting holds up a plastic cup containing a brown liquid and takes a drink.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "plastic cup",
+        "liquid",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "liquor",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T11:52:43Z"
     },
     {
       "file": "IMG_4346.MOV",
@@ -1087,9 +1205,39 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A handheld video captures a gathering under a large tent where people are seated in white plastic chairs and a man in a white shirt interacts with attendees.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a gathering under a large tent where people are seated in white plastic chairs and a man in a white shirt interacts with attendees.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "people",
+        "white plastic chairs",
+        "tent",
+        "dog",
+        "child",
+        "television"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.575,
+        1.726,
+        2.877,
+        4.028,
+        5.179,
+        6.33,
+        7.48,
+        8.631,
+        9.782,
+        10.933,
+        12.084,
+        13.235
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T11:53:01Z"
     },
     {
       "file": "IMG_4347.MOV",
@@ -1111,9 +1259,37 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A handheld video captures a gathering under a tent where people are being served snacks and drinks from a buffet table.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a gathering under a tent where people are being served snacks and drinks from a buffet table.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "table",
+        "food",
+        "chairs",
+        "tent"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T11:53:18Z"
     },
     {
       "file": "IMG_4348.HEIC",
@@ -1165,9 +1341,38 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "Where are all of them? I just want to wish that the day is very productive, that everyone can take the knowledge, because there are always a lot of values, very interesting. And you are all welcome to the...",
+      "description": "Where are all of them? I just want to wish that the day is very productive, that everyone can take the knowledge, because there are always a lot of values, very interesting. And you are all welcome to the...\n\nA group of people are gathered outdoors under a large white tent for a presentation or community meeting. Several speakers stand at the front while an audience sits in white plastic chairs.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A group of people are gathered outdoors under a large white tent for a presentation or community meeting. Several speakers stand at the front while an audience sits in white plastic chairs.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "people",
+        "tent",
+        "chairs",
+        "microphone",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.75,
+        2.251,
+        3.752,
+        5.253,
+        6.754,
+        8.255,
+        9.755,
+        11.256,
+        12.757,
+        14.258,
+        15.759,
+        17.26
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T11:53:37Z"
     },
     {
       "file": "IMG_4351.MOV",
@@ -1189,9 +1394,39 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "In the final, we have to be on the regional level of M.A.T. Good morning everyone and everyone. First of all, thank God the opportunity for us to be here. It's still going on to say that this seminar, on Thursday, on Thursday, our M.A.T. regional, I just couldn't participate first. But since the second, we have accompanied. We have to put ourselves in the position. Thank God the lion map, for us to be here. To sign the agriculture of the...",
+      "description": "In the final, we have to be on the regional level of M.A.T. Good morning everyone and everyone. First of all, thank God the opportunity for us to be here. It's still going on to say that this seminar, on Thursday, on Thursday, our M.A.T. regional, I just couldn't participate first. But since the second, we have accompanied. We have to put ourselves in the position. Thank God the lion map, for us to be here. To sign the agriculture of the...\n\nA group of people are gathered outdoors under a white tent for a presentation or meeting. A man in a green shirt is speaking into a microphone while others stand beside him and an audience sits in white plastic chairs.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A group of people are gathered outdoors under a white tent for a presentation or meeting. A man in a green shirt is speaking into a microphone while others stand beside him and an audience sits in white plastic chairs.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "tent",
+        "chair",
+        "microphone",
+        "table",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.27,
+        3.81,
+        6.35,
+        8.89,
+        11.43,
+        13.97,
+        16.51,
+        19.05,
+        21.59,
+        24.13,
+        26.67,
+        29.21
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T11:53:58Z"
     },
     {
       "file": "IMG_4352.HEIC",
@@ -1312,9 +1547,39 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "We have been to the Petrine of the Medici-Laga Municipality, and this is the point we have today, the Meydara de Ouro, Miria, Boróbysil, the Meydara de Prata, our Cacal, the Meydici-Laga Municipality, is recognized nationally. This is a goal for all of us, for all the technical sectors, for all the people, for all the...",
+      "description": "We have been to the Petrine of the Medici-Laga Municipality, and this is the point we have today, the Meydara de Ouro, Miria, Boróbysil, the Meydara de Prata, our Cacal, the Meydici-Laga Municipality, is recognized nationally. This is a goal for all of us, for all the technical sectors, for all the people, for all the...\n\nA man in a white shirt speaks into a microphone during an outdoor gathering under a tent. Several other people stand behind him while an audience sits in white plastic chairs in the foreground.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A man in a white shirt speaks into a microphone during an outdoor gathering under a tent. Several other people stand behind him while an audience sits in white plastic chairs in the foreground.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "microphone",
+        "audience",
+        "tent",
+        "trees",
+        "chairs"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.756,
+        2.268,
+        3.779,
+        5.291,
+        6.803,
+        8.314,
+        9.826,
+        11.338,
+        12.849,
+        14.361,
+        15.873,
+        17.384
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T11:54:16Z"
     },
     {
       "file": "IMG_4357.HEIC",
@@ -1370,9 +1635,40 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "Good morning everyone! I'm one of the guys working at Kakao. I'm curious about this mission to talk about a important topic and complex. Because I'm talking about the champions on the earth. So, if we don't know everything, it's a matter that goes from my life to 15 years old. So, I'm going to tell the story here in Marcello. But it's a challenge, right? I don't know how long I've been here. Because here is a palace, I'm not going to do an office. I'm going to do an office, but let's take advantage of it as much as possible. It's a palace, right? So, today she's alive, when she said she died in high school, I met some ladies here. We work with Kakao for 15 years. I work with Kakao. And one of my functions in this process, is that I work with Kakao and I work with clients. But when we talk about Kakao, there are several concepts.",
+      "description": "Good morning everyone! I'm one of the guys working at Kakao. I'm curious about this mission to talk about a important topic and complex. Because I'm talking about the champions on the earth. So, if we don't know everything, it's a matter that goes from my life to 15 years old. So, I'm going to tell the story here in Marcello. But it's a challenge, right? I don't know how long I've been here. Because here is a palace, I'm not going to do an office. I'm going to do an office, but let's take advantage of it as much as possible. It's a palace, right? So, today she's alive, when she said she died in high school, I met some ladies here. We work with Kakao for 15 years. I work with Kakao. And one of my functions in this process, is that I work with Kakao and I work with clients. But when we talk about Kakao, there are several concepts.\n\nA man in a white shirt speaks into a microphone during an outdoor presentation or event. Several people are seated or standing in the background near tables and equipment under the shade of large trees.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A man in a white shirt speaks into a microphone during an outdoor presentation or event. Several people are seated or standing in the background near tables and equipment under the shade of large trees.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "microphone",
+        "audience",
+        "table",
+        "monitor",
+        "speaker",
+        "motorcycle"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        2.782,
+        8.345,
+        13.908,
+        19.472,
+        25.035,
+        30.598,
+        36.162,
+        41.725,
+        47.288,
+        52.852,
+        58.415,
+        63.978
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T11:54:49Z"
     },
     {
       "file": "IMG_4359.MOV",
@@ -1394,9 +1690,42 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "This part is here, so you can see the distance of the market, at least for the carcass. Here you have to see how it works here, the sillage.",
+      "description": "This part is here, so you can see the distance of the market, at least for the carcass. Here you have to see how it works here, the sillage.\n\nA man gives a presentation about cacao quality at an outdoor event featuring a television screen and samples of dried beans.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A man gives a presentation about cacao quality at an outdoor event featuring a television screen and samples of dried beans.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "television",
+        "cacao_bean",
+        "table",
+        "motorcycle"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T11:55:02Z"
     },
     {
       "file": "IMG_4360.MOV",
@@ -1418,9 +1747,46 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "to understand what sometimes you live with them, but never stop to identify what is there, this is a very clear example, when it comes to the material, I'm living in the house of Kakao 15 years, it's one of...",
+      "description": "to understand what sometimes you live with them, but never stop to identify what is there, this is a very clear example, when it comes to the material, I'm living in the house of Kakao 15 years, it's one of...\n\nA presentation and demonstration about cacao are held outdoors, featuring speakers and dried cacao beans on display.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A presentation and demonstration about cacao are held outdoors, featuring speakers and dried cacao beans on display.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "television",
+        "table",
+        "cacao_bean",
+        "microphone",
+        "laptop"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        0.657,
+        1.971,
+        3.285,
+        4.6,
+        5.914
+      ],
+      "frame_times": [
+        0.657,
+        1.971,
+        3.285,
+        4.6,
+        5.914,
+        7.228,
+        8.542,
+        9.856,
+        11.17,
+        12.485,
+        13.799,
+        15.113
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T11:55:20Z"
     },
     {
       "file": "IMG_4361.HEIC",
@@ -1474,9 +1840,39 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "Yes, it's like consuming the cocoa, but for example, if you get to the cocoa powder, you know that you see a coffee, a little bit, right? And it's cool, everything is fine, there's no water to drink chocolate, then I was observing that this kind of cocoa, it represents between 5-7% of a fruit. And then, after looking at the box to make the ration, to make the fish, the fire, to make the fish, the aquelicle to make the fish, then you get that liquid that is in the house, and then you can add, you can drink that milk-y milk, make a mix, and when we think there's still a few other people who can do the same, of course, in time I'm talking about changes, for example, and whoever made the chocolate here some years ago was giving it to the king after I was giving it to Christianity, And after that, I think there are 6, 150 chocolate.",
+      "description": "Yes, it's like consuming the cocoa, but for example, if you get to the cocoa powder, you know that you see a coffee, a little bit, right? And it's cool, everything is fine, there's no water to drink chocolate, then I was observing that this kind of cocoa, it represents between 5-7% of a fruit. And then, after looking at the box to make the ration, to make the fish, the fire, to make the fish, the aquelicle to make the fish, then you get that liquid that is in the house, and then you can add, you can drink that milk-y milk, make a mix, and when we think there's still a few other people who can do the same, of course, in time I'm talking about changes, for example, and whoever made the chocolate here some years ago was giving it to the king after I was giving it to Christianity, And after that, I think there are 6, 150 chocolate.\n\nA man in a white shirt and jeans speaks into a microphone during an outdoor presentation or meeting. He gestures with his hands while standing in front of a seated audience and audio equipment.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A man in a white shirt and jeans speaks into a microphone during an outdoor presentation or meeting. He gestures with his hands while standing in front of a seated audience and audio equipment.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "audience",
+        "microphone",
+        "speaker",
+        "trees",
+        "motorcycles"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        2.55,
+        7.649,
+        12.748,
+        17.847,
+        22.946,
+        28.045,
+        33.145,
+        38.244,
+        43.343,
+        48.442,
+        53.541,
+        58.64
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T11:55:38Z"
     },
     {
       "file": "IMG_4364.HEIC",
@@ -1946,9 +2342,43 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "I'm going to share it in my internal control I call it a day and night What happened? Did he give me the game over there? I don't know I'm going to accept it I'm going to share it with my friends I'm going to play with my friends I'm going to share it with my friends I'm going to share it with my friends I want to share it with my friends",
+      "description": "I'm going to share it in my internal control I call it a day and night What happened? Did he give me the game over there? I don't know I'm going to accept it I'm going to share it with my friends I'm going to play with my friends I'm going to share it with my friends I'm going to share it with my friends I want to share it with my friends\n\nA handheld video captures a community meeting or training session held outdoors under a tent, featuring a speaker and a presentation about cacao beans.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a community meeting or training session held outdoors under a tent, featuring a speaker and a presentation about cacao beans.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "tent",
+        "chair",
+        "television",
+        "cacao_bean",
+        "motorcycle",
+        "truck"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        17.243
+      ],
+      "frame_times": [
+        0.908,
+        2.723,
+        4.538,
+        6.353,
+        8.168,
+        9.983,
+        11.798,
+        13.613,
+        15.428,
+        17.243,
+        19.058,
+        20.873
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T11:55:54Z"
     },
     {
       "file": "IMG_4383.HEIC",
@@ -3617,9 +4047,36 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "So, all the effects are recorded in the gallery. How many days?",
+      "description": "So, all the effects are recorded in the gallery. How many days?\n\nA woman gives a presentation outdoors to a seated audience about cacao quality, featuring a digital screen and samples of dried beans.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A woman gives a presentation outdoors to a seated audience about cacao quality, featuring a digital screen and samples of dried beans.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "woman",
+        "audience",
+        "presentation screen",
+        "dried cacao beans",
+        "jars",
+        "table"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        3.5,
+        4.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T11:56:03Z"
     },
     {
       "file": "IMG_4452.HEIC",
@@ -3867,9 +4324,52 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "There are different temperatures, high humidity, so if you can do it in a protective environment, it's ideal. In the cooperative, after we started doing the certain fermentation,",
+      "description": "There are different temperatures, high humidity, so if you can do it in a protective environment, it's ideal. In the cooperative, after we started doing the certain fermentation,\n\nA woman gives a presentation about cacao fermentation to an audience seated under a tent outdoors. The presentation includes a digital screen showing fermentation boxes and physical samples of cacao beans on a table.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A woman gives a presentation about cacao fermentation to an audience seated under a tent outdoors. The presentation includes a digital screen showing fermentation boxes and physical samples of cacao beans on a table.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "microphone",
+        "laptop",
+        "monitor",
+        "table",
+        "chair",
+        "cacao_bean",
+        "tent"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        3.853,
+        4.954,
+        6.055,
+        7.155,
+        8.256,
+        9.357,
+        10.458,
+        11.559,
+        12.66
+      ],
+      "frame_times": [
+        0.55,
+        1.651,
+        2.752,
+        3.853,
+        4.954,
+        6.055,
+        7.155,
+        8.256,
+        9.357,
+        10.458,
+        11.559,
+        12.66
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T11:56:24Z"
     },
     {
       "file": "IMG_4460.HEIC",
