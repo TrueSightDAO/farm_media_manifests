@@ -3,276 +3,198 @@
  "hero": {
   "type": "image",
   "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8301.jpg",
-  "alt": "IMG_8301",
-  "latitude": -3.63390833333333,
-  "longitude": -53.6694861111111
+  "alt": "IMG_8301"
  },
  "gallery": [
   {
    "type": "image",
    "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8301.jpg",
-   "alt": "IMG_8301",
-   "latitude": -3.63390833333333,
-   "longitude": -53.6694861111111
+   "alt": "IMG_8301"
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8318.jpg",
-   "alt": "IMG_8318",
-   "latitude": -3.63384722222222,
-   "longitude": -53.6677361111111
+   "alt": "IMG_8318"
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8319.jpg",
-   "alt": "IMG_8319",
-   "latitude": -3.63385555555556,
-   "longitude": -53.667725
+   "alt": "IMG_8319"
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8325.jpg",
-   "alt": "IMG_8325",
-   "latitude": -3.63418888888889,
-   "longitude": -53.6703
+   "alt": "IMG_8325"
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8328.jpg",
-   "alt": "IMG_8328",
-   "latitude": -3.63414166666667,
-   "longitude": -53.6703194444444
+   "alt": "IMG_8328"
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8329.jpg",
-   "alt": "IMG_8329",
-   "latitude": -3.63414166666667,
-   "longitude": -53.6703305555556
+   "alt": "IMG_8329"
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8332.jpg",
-   "alt": "IMG_8332",
-   "latitude": -3.63420833333333,
-   "longitude": -53.6703111111111
+   "alt": "IMG_8332"
   },
   {
    "type": "youtube",
    "videoId": "E7rJXE5So5U",
-   "title": "IMG_8281 (12 s)",
-   "latitude": -3.6346,
-   "longitude": -53.6706
+   "title": "IMG_8281 (12 s)"
   },
   {
    "type": "youtube",
    "videoId": "8EbwHEtQE_E",
-   "title": "IMG_8282 (21 s)",
-   "latitude": -3.6344,
-   "longitude": -53.6703
+   "title": "IMG_8282 (21 s)"
   },
   {
    "type": "youtube",
    "videoId": "Y2WtNoVzr2c",
-   "title": "IMG_8286 (54 s)",
-   "latitude": -3.6344,
-   "longitude": -53.6704
+   "title": "IMG_8286 (54 s)"
   },
   {
    "type": "youtube",
    "videoId": "BPk4q7UgVkg",
-   "title": "IMG_8293 (14 s)",
-   "latitude": -3.6341,
-   "longitude": -53.6701
+   "title": "IMG_8293 (14 s)"
   },
   {
    "type": "youtube",
    "videoId": "a7lTPt9SQLY",
-   "title": "IMG_8294 (22 s)",
-   "latitude": -3.634,
-   "longitude": -53.6699
+   "title": "IMG_8294 (22 s)"
   },
   {
    "type": "youtube",
    "videoId": "Tclcnjce7no",
-   "title": "IMG_8295 (18 s)",
-   "latitude": -3.634,
-   "longitude": -53.6698
+   "title": "IMG_8295 (18 s)"
   },
   {
    "type": "youtube",
    "videoId": "LjTDSy3DZkc",
-   "title": "IMG_8296 (24 s)",
-   "latitude": -3.6339,
-   "longitude": -53.6697
+   "title": "IMG_8296 (24 s)"
   },
   {
    "type": "youtube",
    "videoId": "gIeQ09MeKl4",
-   "title": "IMG_8297 (5 s)",
-   "latitude": -3.6339,
-   "longitude": -53.6697
+   "title": "IMG_8297 (5 s)"
   },
   {
    "type": "youtube",
    "videoId": "sK16SxTlDz0",
-   "title": "IMG_8298 (37 s)",
-   "latitude": -3.634,
-   "longitude": -53.6695
+   "title": "IMG_8298 (37 s)"
   },
   {
    "type": "youtube",
    "videoId": "IB5RCk-2QNk",
-   "title": "IMG_8303 (7 s)",
-   "latitude": -3.6339,
-   "longitude": -53.6695
+   "title": "IMG_8303 (7 s)"
   },
   {
    "type": "youtube",
    "videoId": "CZsMFXQPPWA",
-   "title": "IMG_8304 (12 s)",
-   "latitude": -3.634,
-   "longitude": -53.6695
+   "title": "IMG_8304 (12 s)"
   },
   {
    "type": "youtube",
    "videoId": "kQVUiWl_EhY",
-   "title": "IMG_8305 (38 s)",
-   "latitude": -3.6344,
-   "longitude": -53.6704
+   "title": "IMG_8305 (38 s)"
   },
   {
    "type": "youtube",
    "videoId": "2IKKNciMjBw",
-   "title": "IMG_8306 (9 s)",
-   "latitude": -3.6342,
-   "longitude": -53.6696
+   "title": "IMG_8306 (9 s)"
   },
   {
    "type": "youtube",
    "videoId": "SRm92oqQVEg",
-   "title": "IMG_8307 (25 s)",
-   "latitude": -3.634,
-   "longitude": -53.6695
+   "title": "IMG_8307 (25 s)"
   },
   {
    "type": "youtube",
    "videoId": "dj_if-3-Jg4",
-   "title": "IMG_8308 (11 s)",
-   "latitude": -3.634,
-   "longitude": -53.6695
+   "title": "IMG_8308 (11 s)"
   },
   {
    "type": "youtube",
    "videoId": "ELxCs0vczAY",
-   "title": "IMG_8311 (10 s)",
-   "latitude": -3.6339,
-   "longitude": -53.6688
+   "title": "IMG_8311 (10 s)"
   },
   {
    "type": "youtube",
    "videoId": "HMKXSgNOtVs",
-   "title": "IMG_8312 (10 s)",
-   "latitude": -3.6363,
-   "longitude": -53.6694
+   "title": "IMG_8312 (10 s)"
   },
   {
    "type": "youtube",
    "videoId": "DIBN4OTEzVI",
-   "title": "IMG_8313 (11 s)",
-   "latitude": -3.6338,
-   "longitude": -53.6688
+   "title": "IMG_8313 (11 s)"
   },
   {
    "type": "youtube",
    "videoId": "d9Ht07zUCms",
-   "title": "IMG_8314 (31 s)",
-   "latitude": -3.6338,
-   "longitude": -53.6688
+   "title": "IMG_8314 (31 s)"
   },
   {
    "type": "youtube",
    "videoId": "GURyK-f94xA",
-   "title": "IMG_8316",
-   "latitude": -3.6338,
-   "longitude": -53.6684
+   "title": "IMG_8316"
   },
   {
    "type": "youtube",
    "videoId": "AI_FqGDWFPs",
-   "title": "IMG_8317 (25 s)",
-   "latitude": -3.6339,
-   "longitude": -53.6683
+   "title": "IMG_8317 (25 s)"
   },
   {
    "type": "youtube",
    "videoId": "_f0PWDWj60Y",
-   "title": "IMG_8320 (29 s)",
-   "latitude": -3.6339,
-   "longitude": -53.6677
+   "title": "IMG_8320 (29 s)"
   },
   {
    "type": "youtube",
    "videoId": "1axHmhOTJX4",
-   "title": "IMG_8322 (13 s)",
-   "latitude": -3.6344,
-   "longitude": -53.6704
+   "title": "IMG_8322 (13 s)"
   },
   {
    "type": "youtube",
    "videoId": "Dmd_SvbTlZg",
-   "title": "IMG_8323 (38 s)",
-   "latitude": -3.6341,
-   "longitude": -53.6701
+   "title": "IMG_8323 (38 s)"
   },
   {
    "type": "youtube",
    "videoId": "hsJzLUry_3A",
-   "title": "IMG_8324 (4 s)",
-   "latitude": -3.6342,
-   "longitude": -53.6703
+   "title": "IMG_8324 (4 s)"
   },
   {
    "type": "youtube",
    "videoId": "ODN4U3zFVMU",
-   "title": "IMG_8326 (14 s)",
-   "latitude": -3.6342,
-   "longitude": -53.6703
+   "title": "IMG_8326 (14 s)"
   },
   {
    "type": "youtube",
    "videoId": "qppiDoC-WDM",
-   "title": "IMG_8333 (4 s)",
-   "latitude": -3.6342,
-   "longitude": -53.6703
+   "title": "IMG_8333 (4 s)"
   },
   {
    "type": "youtube",
    "videoId": "IziwpJi2YMk",
-   "title": "IMG_8335 (9 s)",
-   "latitude": -3.6342,
-   "longitude": -53.6703
+   "title": "IMG_8335 (9 s)"
   },
   {
    "type": "youtube",
    "videoId": "qHo0K8GSpuM",
-   "title": "IMG_8336 (8 s)",
-   "latitude": -3.6341,
-   "longitude": -53.6703
+   "title": "IMG_8336 (8 s)"
   },
   {
    "type": "youtube",
    "videoId": "J4Vl2tQ5nLk",
-   "title": "IMG_8337 (43 s)",
-   "latitude": -3.6343,
-   "longitude": -53.6703
+   "title": "IMG_8337 (43 s)"
   },
   {
    "type": "youtube",
    "videoId": "-P9ki8iBpGs",
-   "title": "IMG_8340 (18 s)",
-   "latitude": -3.6344,
-   "longitude": -53.6704
+   "title": "IMG_8340 (18 s)"
   }
  ]
 }
