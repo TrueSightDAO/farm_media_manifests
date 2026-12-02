@@ -7196,9 +7196,35 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "What's up? What's up? What's up?",
+      "description": "What's up? What's up? What's up?\n\nA handheld video captures a group of people gathered outdoors around several white sacks, with a pickup truck and a television setup nearby.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a group of people gathered outdoors around several white sacks, with a pickup truck and a television setup nearby.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "white sacks",
+        "pickup truck",
+        "television",
+        "outdoor setting"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        3.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T15:07:22Z"
     },
     {
       "file": "IMG_4546.MOV",
@@ -7220,9 +7246,37 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A man in a black t-shirt carries a large white sack from the back of a pickup truck to a pile of similar sacks under a tent.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A man in a black t-shirt carries a large white sack from the back of a pickup truck to a pile of similar sacks under a tent.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "pickup truck",
+        "white sacks",
+        "dog",
+        "tent"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T15:07:36Z"
     },
     {
       "file": "IMG_4547.MOV",
@@ -7244,9 +7298,35 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "I want to know who are the people here and who want to go to the beach.",
+      "description": "I want to know who are the people here and who want to go to the beach.\n\nTwo men unfold a large black and white plastic tarp under a tent while several white sacks sit on the ground nearby.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "Two men unfold a large black and white plastic tarp under a tent while several white sacks sit on the ground nearby.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "tarp",
+        "tent",
+        "white sacks",
+        "truck",
+        "monitor"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        4.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T15:07:49Z"
     },
     {
       "file": "IMG_4548.MOV",
@@ -7268,9 +7348,44 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "I don't want to get hurt. It's not that bad, it's not that bad. It's not that bad. It's not that bad. It's not that bad. It's not that bad.",
+      "description": "I don't want to get hurt. It's not that bad, it's not that bad. It's not that bad. It's not that bad. It's not that bad. It's not that bad.\n\nA group of people are gathered under a large tent outdoors, where men are laying out a white plastic tarp and several large white sacks are piled on the ground.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A group of people are gathered under a large tent outdoors, where men are laying out a white plastic tarp and several large white sacks are piled on the ground.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "tarp",
+        "sack",
+        "truck",
+        "tent",
+        "monitor"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T15:08:03Z"
     },
     {
       "file": "IMG_4549.MOV",
@@ -7292,9 +7407,51 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A handheld video captures a community gathering outdoors under a tent where people are sorting and inspecting harvested cacao pods on white plastic sheets. The camera pans across the group, showing participants sitting in chairs and others actively handling the pods.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a community gathering outdoors under a tent where people are sorting and inspecting harvested cacao pods on white plastic sheets. The camera pans across the group, showing participants sitting in chairs and others actively handling the pods.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "people",
+        "cacao pods",
+        "tent",
+        "plastic sheets",
+        "truck",
+        "chairs"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.863,
+        2.59,
+        4.317,
+        6.043,
+        7.77,
+        9.497,
+        11.223,
+        12.95,
+        14.677,
+        16.403
+      ],
+      "frame_times": [
+        0.863,
+        2.59,
+        4.317,
+        6.043,
+        7.77,
+        9.497,
+        11.223,
+        12.95,
+        14.677,
+        16.403,
+        18.13,
+        19.857
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T15:08:26Z"
     },
     {
       "file": "IMG_4550.HEIC",
