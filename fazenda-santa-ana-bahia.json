@@ -6784,7 +6784,31 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 6.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8216.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8216.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person holds a red fruit, possibly a rose apple, in their hand while standing in a grassy field. The camera focuses on the fruit before blurring out to show the surrounding landscape.",
+      "description": "A person holds a red fruit, possibly a rose apple, in their hand while standing in a grassy field. The camera focuses on the fruit before blurring out to show the surrounding landscape.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "hand",
+        "fruit",
+        "field",
+        "person"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T23:57:49Z"
     },
     {
       "file": "IMG_8217.MOV",
@@ -6801,7 +6825,43 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 12.3,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8217.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8217.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a green shirt and cap opens a large blue tank to reveal a dark liquid fermenting inside. He then closes the lid and stands beside the tank in a grassy field.",
+      "description": "A man in a green shirt and cap opens a large blue tank to reveal a dark liquid fermenting inside. He then closes the lid and stands beside the tank in a grassy field.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "water_tank",
+        "field",
+        "liquid"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "cacao_visible_frames": [
+        3.588,
+        4.613,
+        5.638,
+        6.663,
+        7.688
+      ],
+      "frame_times": [
+        0.513,
+        1.538,
+        2.563,
+        3.588,
+        4.613,
+        5.638,
+        6.663,
+        7.688,
+        8.713,
+        9.738,
+        10.763,
+        11.788
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T23:58:03Z"
     },
     {
       "file": "IMG_8218.MOV",
@@ -6818,7 +6878,28 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 3.3,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8218.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8218.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing a sun hat and glasses speaks directly to the camera while standing in an outdoor field.",
+      "description": "A man wearing a sun hat and glasses speaks directly to the camera while standing in an outdoor field.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "hat",
+        "glasses",
+        "field",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T23:58:09Z"
     },
     {
       "file": "IMG_8220.MOV",
@@ -6835,7 +6916,47 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 17.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8220.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8220.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk along a dirt path through a lush cacao plantation before one turns to face the camera and gives a thumbs up.",
+      "description": "Two men walk along a dirt path through a lush cacao plantation before one turns to face the camera and gives a thumbs up.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao trees",
+        "path",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.742,
+        2.225,
+        3.708,
+        5.192,
+        6.675,
+        8.158,
+        9.642,
+        11.125,
+        12.608
+      ],
+      "frame_times": [
+        0.742,
+        2.225,
+        3.708,
+        5.192,
+        6.675,
+        8.158,
+        9.642,
+        11.125,
+        12.608,
+        14.092,
+        15.575,
+        17.058
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T23:58:30Z"
     },
     {
       "file": "IMG_8221.MOV",
@@ -6855,7 +6976,50 @@
       "uploaded_at": "2026-09-07T11:11:00Z",
       "transcribed_at_utc": "2026-09-07T15:53:12.729107+00:00",
       "transcription_model": "faster-whisper-base",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8221.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8221.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man walks through a cacao plantation, passing a pile of harvested pods and greeting another worker.",
+      "description": "A man walks through a cacao plantation, passing a pile of harvested pods and greeting another worker.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "worker",
+        "cacao plantation",
+        "cacao pods"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        3.267,
+        9.8,
+        16.333,
+        22.867,
+        29.4,
+        35.933,
+        42.467,
+        49.0,
+        55.533,
+        62.067,
+        68.6,
+        75.133
+      ],
+      "frame_times": [
+        3.267,
+        9.8,
+        16.333,
+        22.867,
+        29.4,
+        35.933,
+        42.467,
+        49.0,
+        55.533,
+        62.067,
+        68.6,
+        75.133
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T23:58:46Z"
     },
     {
       "file": "IMG_8223.MOV",
@@ -6872,7 +7036,39 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 25.5,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8223.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8223.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man opens a gate and leads another person up a set of concrete stairs to a rooftop drying bed where cacao beans are spread out.",
+      "description": "A man opens a gate and leads another person up a set of concrete stairs to a rooftop drying bed where cacao beans are spread out.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "stairs",
+        "drying bed",
+        "cacao beans"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        24.438
+      ],
+      "frame_times": [
+        1.062,
+        3.188,
+        5.312,
+        7.438,
+        9.562,
+        11.688,
+        13.812,
+        15.938,
+        18.062,
+        20.188,
+        22.312,
+        24.438
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T23:58:59Z"
     },
     {
       "file": "IMG_8224.HEIC",
@@ -6905,7 +7101,51 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 13.9,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8225.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8225.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans up from a close-up of drying cacao beans to reveal a large drying bed and a triangular roof structure in a tropical setting.",
+      "description": "A handheld camera pans up from a close-up of drying cacao beans to reveal a large drying bed and a triangular roof structure in a tropical setting.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao beans",
+        "drying bed",
+        "rake",
+        "hand",
+        "roof"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        0.579,
+        1.738,
+        2.896,
+        4.054,
+        5.213,
+        6.371,
+        7.529,
+        8.688,
+        9.846,
+        11.004,
+        12.163,
+        13.321
+      ],
+      "frame_times": [
+        0.579,
+        1.738,
+        2.896,
+        4.054,
+        5.213,
+        6.371,
+        7.529,
+        8.688,
+        9.846,
+        11.004,
+        12.163,
+        13.321
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T23:59:17Z"
     },
     {
       "file": "IMG_8226.MOV",
@@ -6922,7 +7162,48 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 11.5,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8226.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8226.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows a large quantity of cacao beans spread out on a flat surface for drying under a triangular roof structure.",
+      "description": "A handheld video shows a large quantity of cacao beans spread out on a flat surface for drying under a triangular roof structure.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao_bean",
+        "drying_bed",
+        "rake",
+        "roof"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T23:59:34Z"
     },
     {
       "file": "IMG_8227.MOV",
@@ -6939,7 +7220,49 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 15.3,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8227.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8227.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man inspects cacao beans spread out on a large wooden drying bed outdoors. The camera pans from the expansive bed of beans to a close-up of the man's hands as he touches the drying crop.",
+      "description": "A man inspects cacao beans spread out on a large wooden drying bed outdoors. The camera pans from the expansive bed of beans to a close-up of the man's hands as he touches the drying crop.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "drying bed"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        0.638,
+        1.913,
+        3.188,
+        4.463,
+        5.738,
+        7.013,
+        8.288,
+        9.563,
+        10.838,
+        12.113,
+        13.388,
+        14.663
+      ],
+      "frame_times": [
+        0.638,
+        1.913,
+        3.188,
+        4.463,
+        5.738,
+        7.013,
+        8.288,
+        9.563,
+        10.838,
+        12.113,
+        13.388,
+        14.663
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-01T23:59:51Z"
     },
     {
       "file": "IMG_8228.MOV",
@@ -6956,7 +7279,41 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 9.3,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8228.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8228.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a grey polo shirt examines dried cacao beans on a drying bed and holds a few in his hand while another man sits nearby.",
+      "description": "A man in a grey polo shirt examines dried cacao beans on a drying bed and holds a few in his hand while another man sits nearby.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "drying bed"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        0.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T00:00:01Z"
     },
     {
       "file": "IMG_8229.MOV",
@@ -6973,7 +7330,41 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 9.5,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8229.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8229.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a large quantity of cacao beans spread out on a flat surface for drying. The beans are dark and covered in a white, dusty residue from the fermentation and drying process.",
+      "description": "A handheld camera pans across a large quantity of cacao beans spread out on a flat surface for drying. The beans are dark and covered in a white, dusty residue from the fermentation and drying process.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao_bean"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T00:00:17Z"
     },
     {
       "file": "IMG_8231.HEIC",
@@ -7099,7 +7490,45 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 21.9,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8246.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8246.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man speaks to the camera before it pans to show a large outdoor drying bed covered in cacao beans being tended by workers.",
+      "description": "A man speaks to the camera before it pans to show a large outdoor drying bed covered in cacao beans being tended by workers.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_bean",
+        "drying_bed",
+        "rake",
+        "palm_tree"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        11.862,
+        13.688,
+        15.512,
+        17.337,
+        19.162,
+        20.988
+      ],
+      "frame_times": [
+        0.912,
+        2.737,
+        4.562,
+        6.388,
+        8.213,
+        10.037,
+        11.862,
+        13.688,
+        15.512,
+        17.337,
+        19.162,
+        20.988
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T00:00:44Z"
     },
     {
       "file": "IMG_8247.HEIC",
@@ -7164,7 +7593,33 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 8.0,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8251.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8251.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people walks along a stone path through a lush tropical garden with palm trees and flowering bushes. The camera follows the subjects from behind as they navigate the outdoor landscape.",
+      "description": "A group of people walks along a stone path through a lush tropical garden with palm trees and flowering bushes. The camera follows the subjects from behind as they navigate the outdoor landscape.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "palm tree",
+        "path",
+        "garden",
+        "greenhouse"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T00:00:58Z"
     },
     {
       "file": "IMG_8252.MOV",
@@ -7181,7 +7636,39 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 15.2,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8252.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8252.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of men enter a greenhouse structure containing long drying beds for cacao processing. One man in a green shirt walks down the center aisle between the beds and eventually turns to smile at the camera.",
+      "description": "A group of men enter a greenhouse structure containing long drying beds for cacao processing. One man in a green shirt walks down the center aisle between the beds and eventually turns to smile at the camera.",
+      "visual_framing": "medium",
+      "visual_setting": "mixed",
+      "visual_subjects": [
+        "person",
+        "drying_bed",
+        "greenhouse"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        9.5,
+        10.767
+      ],
+      "frame_times": [
+        0.633,
+        1.9,
+        3.167,
+        4.433,
+        5.7,
+        6.967,
+        8.233,
+        9.5,
+        10.767,
+        12.033,
+        13.3,
+        14.567
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T00:01:20Z"
     },
     {
       "file": "IMG_8253.MOV",
@@ -7198,7 +7685,45 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 15.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8253.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8253.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a greenhouse demonstrates the use of wooden tools over large drying beds. He holds two curved wooden implements while standing between rows of mesh-covered tables.",
+      "description": "A man in a greenhouse demonstrates the use of wooden tools over large drying beds. He holds two curved wooden implements while standing between rows of mesh-covered tables.",
+      "visual_framing": "mixed",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "greenhouse",
+        "drying_bed",
+        "wooden_tool"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        4.608,
+        5.925,
+        7.242,
+        8.558,
+        9.875,
+        12.508,
+        13.825
+      ],
+      "frame_times": [
+        0.658,
+        1.975,
+        3.292,
+        4.608,
+        5.925,
+        7.242,
+        8.558,
+        9.875,
+        11.192,
+        12.508,
+        13.825,
+        15.142
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T00:01:39Z"
     },
     {
       "file": "IMG_8254.MOV",
@@ -7215,7 +7740,35 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 13.7,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8254.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8254.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing a sun hat and glasses speaks directly to the camera while standing inside a greenhouse structure with empty drying beds.",
+      "description": "A man wearing a sun hat and glasses speaks directly to the camera while standing inside a greenhouse structure with empty drying beds.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "greenhouse",
+        "drying_bed"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.571,
+        1.712,
+        2.854,
+        3.996,
+        5.137,
+        6.279,
+        7.421,
+        8.562,
+        9.704,
+        10.846,
+        11.987,
+        13.129
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T00:01:58Z"
     },
     {
       "file": "IMG_8255.MOV",
