@@ -84,13 +84,37 @@
       "s3_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/event-media/IMG_6867.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/event-media/IMG_6867.jpg",
       "objects": [],
-      "description": "",
+      "description": "A handheld camera pans across a modern indoor office and lounge space where several people are working on laptops and phones.",
       "place_name": "Florianopolis",
       "place_address": "Founder Haus, Jurerê Internacional, Florianópolis, SC, Brazil",
       "source_zip": "founder_haus_startup_summit_20260930.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a modern indoor office and lounge space where several people are working on laptops and phones.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "laptop",
+        "smartphone",
+        "office furniture",
+        "brazilian flag",
+        "television"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T09:43:00Z"
     },
     {
       "file": "IMG_7265.MOV",
@@ -105,13 +129,47 @@
       "s3_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/event-media/IMG_7265.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/event-media/IMG_7265.jpg",
       "objects": [],
-      "description": "",
+      "description": "A person handles small pouches and rolls of QR code labels on a wooden table. The pouches contain a dark brown powder, likely processed cacao.",
       "place_name": "Florianopolis",
       "place_address": "Founder Haus, Jurerê Internacional, Florianópolis, SC, Brazil",
       "source_zip": "founder_haus_startup_summit_20260930.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_attempts": 1,
+      "visual_description": "A person handles small pouches and rolls of QR code labels on a wooden table. The pouches contain a dark brown powder, likely processed cacao.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "pouch",
+        "label",
+        "table",
+        "qr code"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "powder",
+      "cacao_visible_frames": [
+        9.488,
+        12.199,
+        14.91
+      ],
+      "frame_times": [
+        1.355,
+        4.066,
+        6.777,
+        9.488,
+        12.199,
+        14.91,
+        17.62,
+        20.331,
+        23.042,
+        25.753,
+        28.464,
+        31.175
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T09:43:17Z"
     },
     {
       "file": "IMG_7280.MOV",
@@ -126,13 +184,49 @@
       "s3_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/event-media/IMG_7280.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/event-media/IMG_7280.jpg",
       "objects": [],
-      "description": "",
+      "description": "A man at a startup event booth demonstrates a cacao powder product by scooping it into a small paper pouch. The video shows the booth setup, including informational signage for Agroverse and MyDose.",
       "place_name": "Florianopolis",
       "place_address": "Founder Haus, Jurerê Internacional, Florianópolis, SC, Brazil",
       "source_zip": "founder_haus_startup_summit_20260930.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_attempts": 1,
+      "visual_description": "A man at a startup event booth demonstrates a cacao powder product by scooping it into a small paper pouch. The video shows the booth setup, including informational signage for Agroverse and MyDose.",
+      "visual_framing": "mixed",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "cacao powder",
+        "pouch",
+        "spoon",
+        "booth",
+        "signage",
+        "smartphone"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "powder",
+      "cacao_visible_frames": [
+        0.902,
+        2.706,
+        20.748
+      ],
+      "frame_times": [
+        0.902,
+        2.706,
+        4.51,
+        6.315,
+        8.119,
+        9.923,
+        11.727,
+        13.531,
+        15.335,
+        17.14,
+        18.944,
+        20.748
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T09:43:35Z"
     },
     {
       "file": "IMG_7287.MOV",
@@ -147,13 +241,32 @@
       "s3_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/event-media/IMG_7287.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/event-media/IMG_7287.jpg",
       "objects": [],
-      "description": "",
+      "description": "A handheld video sequence starting with a black screen, followed by a blurry motion shot and ending with a low-angle selfie of a man wearing glasses indoors.",
       "place_name": "Florianopolis",
       "place_address": "Founder Haus, Jurerê Internacional, Florianópolis, SC, Brazil",
       "source_zip": "founder_haus_startup_summit_20260930.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video sequence starting with a black screen, followed by a blurry motion shot and ending with a low-angle selfie of a man wearing glasses indoors.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "glasses",
+        "ceiling"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T09:43:50Z"
     },
     {
       "file": "IMG_7331.MOV",
@@ -168,13 +281,48 @@
       "s3_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/event-media/IMG_7331.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/event-media/IMG_7331.jpg",
       "objects": [],
-      "description": "",
+      "description": "A woman in a black lace top pours a dark liquid from a white teapot into small glass cups on a table during an indoor gathering. Other people are seated in the background, and various packages and a bowl of nibs are on the table.",
       "place_name": "Florianopolis",
       "place_address": "Founder Haus, Jurerê Internacional, Florianópolis, SC, Brazil",
       "source_zip": "founder_haus_startup_summit_20260930.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_attempts": 1,
+      "visual_description": "A woman in a black lace top pours a dark liquid from a white teapot into small glass cups on a table during an indoor gathering. Other people are seated in the background, and various packages and a bowl of nibs are on the table.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "teapot",
+        "glass cup",
+        "cacao nibs",
+        "pouch",
+        "table",
+        "brazilian flag"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "nibs",
+      "cacao_visible_frames": [
+        4.412,
+        13.237
+      ],
+      "frame_times": [
+        0.882,
+        2.647,
+        4.412,
+        6.177,
+        7.942,
+        9.707,
+        11.473,
+        13.237,
+        15.002,
+        16.767,
+        18.532,
+        20.297
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T09:44:06Z"
     },
     {
       "file": "IMG_7332.MOV",
@@ -189,13 +337,40 @@
       "s3_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/event-media/IMG_7332.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/event-media/IMG_7332.jpg",
       "objects": [],
-      "description": "",
+      "description": "A group of people are gathered around a large table in a modern indoor setting while a woman in a black lace top stands nearby holding a white pitcher.",
       "place_name": "Florianopolis",
       "place_address": "Founder Haus, Jurerê Internacional, Florianópolis, SC, Brazil",
       "source_zip": "founder_haus_startup_summit_20260930.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_attempts": 1,
+      "visual_description": "A group of people are gathered around a large table in a modern indoor setting while a woman in a black lace top stands nearby holding a white pitcher.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "table",
+        "chair",
+        "pitcher",
+        "room"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T09:44:20Z"
     },
     {
       "file": "IMG_7333.MOV",
@@ -210,13 +385,36 @@
       "s3_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/event-media/IMG_7333.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/event-media/IMG_7333.jpg",
       "objects": [],
-      "description": "",
+      "description": "A woman in a black lace top pours a dark liquid from a white pitcher into a small glass for a man seated at a table during a meeting.",
       "place_name": "Florianopolis",
       "place_address": "Founder Haus, Jurerê Internacional, Florianópolis, SC, Brazil",
       "source_zip": "founder_haus_startup_summit_20260930.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_attempts": 1,
+      "visual_description": "A woman in a black lace top pours a dark liquid from a white pitcher into a small glass for a man seated at a table during a meeting.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "pitcher",
+        "glass",
+        "table",
+        "chair"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T09:44:36Z"
     },
     {
       "file": "IMG_7334.MOV",
@@ -231,13 +429,50 @@
       "s3_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/event-media/IMG_7334.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/event-media/IMG_7334.jpg",
       "objects": [],
-      "description": "",
+      "description": "A woman in a black lace top pours a beverage from a white carafe into small glasses for people seated around a table in an office setting. A man stands in the background near a television screen displaying a presentation.",
       "place_name": "Florianopolis",
       "place_address": "Founder Haus, Jurerê Internacional, Florianópolis, SC, Brazil",
       "source_zip": "founder_haus_startup_summit_20260930.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_attempts": 1,
+      "visual_description": "A woman in a black lace top pours a beverage from a white carafe into small glasses for people seated around a table in an office setting. A man stands in the background near a television screen displaying a presentation.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "woman",
+        "man",
+        "office",
+        "table",
+        "carafe",
+        "glass",
+        "television",
+        "brazilian flag"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "cacao_visible_frames": [
+        8.5,
+        9.5,
+        10.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5,
+        11.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T09:44:52Z"
     },
     {
       "file": "IMG_7350.MOV",
@@ -252,13 +487,39 @@
       "s3_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/event-media/IMG_7350.MOV",
       "preview_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/previews/event-media/IMG_7350.jpg",
       "objects": [],
-      "description": "",
+      "description": "A man sits indoors holding a small brown pouch with a yellow label towards the camera. He is smiling and wearing a dark quilted jacket over a green shirt.",
       "place_name": "Florianopolis",
       "place_address": "Founder Haus, Jurerê Internacional, Florianópolis, SC, Brazil",
       "source_zip": "founder_haus_startup_summit_20260930.zip",
       "yt_id": null,
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_attempts": 1,
+      "visual_description": "A man sits indoors holding a small brown pouch with a yellow label towards the camera. He is smiling and wearing a dark quilted jacket over a green shirt.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "pouch",
+        "jacket",
+        "glass door"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "powder",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T09:45:02Z"
     }
   ]
 }
