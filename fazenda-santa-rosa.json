@@ -48,7 +48,37 @@
       "status": "PUBLISHED",
       "duration_s": 12.5,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8281.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8281.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A video taken from inside a moving vehicle showing a rural house and a small wooden structure with a plastic-covered roof near a cacao plantation.",
+      "description": "A video taken from inside a moving vehicle showing a rural house and a small wooden structure with a plastic-covered roof near a cacao plantation.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "vehicle",
+        "house",
+        "wooden structure",
+        "trees",
+        "person"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.521,
+        1.562,
+        2.604,
+        3.646,
+        4.688,
+        5.729,
+        6.771,
+        7.813,
+        8.854,
+        9.896,
+        10.938,
+        11.979
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T02:09:33Z"
     },
     {
       "file": "IMG_8282.MOV",
@@ -66,7 +96,37 @@
       "status": "PUBLISHED",
       "duration_s": 21.1,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8282.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8282.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a tan vest walks toward a small building where an older man is standing in the doorway, and they greet each other with a handshake.",
+      "description": "A man in a tan vest walks toward a small building where an older man is standing in the doorway, and they greet each other with a handshake.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "older man",
+        "truck",
+        "building",
+        "cat"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.879,
+        2.638,
+        4.396,
+        6.154,
+        7.913,
+        9.671,
+        11.429,
+        13.188,
+        14.946,
+        16.704,
+        18.463,
+        20.221
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T02:09:50Z"
     },
     {
       "file": "IMG_8286.MOV",
@@ -84,7 +144,45 @@
       "status": "PUBLISHED",
       "duration_s": 54.2,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8286.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8286.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk through a cacao plantation and stop to examine a large cacao tree. One man points out a yellow cacao pod hanging from a branch.",
+      "description": "Two men walk through a cacao plantation and stop to examine a large cacao tree. One man points out a yellow cacao pod hanging from a branch.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "dog",
+        "plantation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        15.808,
+        20.325,
+        24.842,
+        38.392,
+        42.908,
+        47.425
+      ],
+      "frame_times": [
+        2.258,
+        6.775,
+        11.292,
+        15.808,
+        20.325,
+        24.842,
+        29.358,
+        33.875,
+        38.392,
+        42.908,
+        47.425,
+        51.942
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T02:10:06Z"
     },
     {
       "file": "IMG_8293.MOV",
@@ -102,7 +200,35 @@
       "status": "PUBLISHED",
       "duration_s": 13.6,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8293.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8293.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk through a dense cacao plantation covered in fallen leaves. The camera follows them from behind as they navigate the trees.",
+      "description": "Two men walk through a dense cacao plantation covered in fallen leaves. The camera follows them from behind as they navigate the trees.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao trees",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.567,
+        1.7,
+        2.833,
+        3.967,
+        5.1,
+        6.233,
+        7.367,
+        8.5,
+        9.633,
+        10.767,
+        11.9,
+        13.033
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T02:10:23Z"
     },
     {
       "file": "IMG_8294.MOV",
@@ -120,7 +246,39 @@
       "status": "PUBLISHED",
       "duration_s": 21.8,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8294.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8294.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video follows two men walking through a cacao plantation before the camera tilts up to show the canopy and green pods on the trees.",
+      "description": "A handheld video follows two men walking through a cacao plantation before the camera tilts up to show the canopy and green pods on the trees.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        17.258
+      ],
+      "frame_times": [
+        0.908,
+        2.725,
+        4.542,
+        6.358,
+        8.175,
+        9.992,
+        11.808,
+        13.625,
+        15.442,
+        17.258,
+        19.075,
+        20.892
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T02:10:41Z"
     },
     {
       "file": "IMG_8295.MOV",
@@ -138,7 +296,43 @@
       "status": "PUBLISHED",
       "duration_s": 18.2,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8295.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8295.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a walk through a cacao plantation, showing trees with young pods and tall forest canopy. Two men are seen walking along a leaf-covered path through the dense vegetation.",
+      "description": "A handheld video captures a walk through a cacao plantation, showing trees with young pods and tall forest canopy. Two men are seen walking along a leaf-covered path through the dense vegetation.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao tree",
+        "person",
+        "forest",
+        "cacao pod"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.758,
+        2.275,
+        3.792,
+        5.308,
+        6.825
+      ],
+      "frame_times": [
+        0.758,
+        2.275,
+        3.792,
+        5.308,
+        6.825,
+        8.342,
+        9.858,
+        11.375,
+        12.892,
+        14.408,
+        15.925,
+        17.442
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T02:10:58Z"
     },
     {
       "file": "IMG_8296.MOV",
@@ -156,7 +350,36 @@
       "status": "PUBLISHED",
       "duration_s": 24.1,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8296.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8296.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk through a dense cacao plantation, observing the trees and the surrounding forest canopy. The camera pans from the ground level up towards the tall shade trees.",
+      "description": "Two men walk through a dense cacao plantation, observing the trees and the surrounding forest canopy. The camera pans from the ground level up towards the tall shade trees.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "forest canopy",
+        "leaves"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.004,
+        3.013,
+        5.021,
+        7.029,
+        9.037,
+        11.046,
+        13.054,
+        15.062,
+        17.071,
+        19.079,
+        21.087,
+        23.096
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T02:11:17Z"
     },
     {
       "file": "IMG_8297.MOV",
@@ -174,7 +397,28 @@
       "status": "PUBLISHED",
       "duration_s": 5.1,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8297.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8297.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man stands in a lush cacao plantation, looking up at the canopy before turning toward the camera. The scene is filmed with a handheld camera moving from the treetops down to the forest floor.",
+      "description": "A man stands in a lush cacao plantation, looking up at the canopy before turning toward the camera. The scene is filmed with a handheld camera moving from the treetops down to the forest floor.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao trees",
+        "forest canopy"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T02:11:28Z"
     },
     {
       "file": "IMG_8298.MOV",
@@ -192,7 +436,36 @@
       "status": "PUBLISHED",
       "duration_s": 36.9,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8298.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8298.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A camera moves through a dense tropical forest, eventually revealing a man standing beside a large tree with prominent buttress roots.",
+      "description": "A camera moves through a dense tropical forest, eventually revealing a man standing beside a large tree with prominent buttress roots.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "tree",
+        "forest",
+        "buttress roots"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.537,
+        4.612,
+        7.687,
+        10.762,
+        13.837,
+        16.912,
+        19.987,
+        23.062,
+        26.137,
+        29.212,
+        32.287,
+        35.362
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T02:11:43Z"
     },
     {
       "file": "IMG_8303.MOV",
@@ -210,7 +483,31 @@
       "status": "PUBLISHED",
       "duration_s": 7.2,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8303.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8303.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men stand in a lush forest next to a large tree with buttress roots as the camera tilts up towards the canopy.",
+      "description": "Two men stand in a lush forest next to a large tree with buttress roots as the camera tilts up towards the canopy.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "tree",
+        "forest",
+        "buttress roots"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T02:11:54Z"
     },
     {
       "file": "IMG_8304.MOV",
@@ -228,7 +525,36 @@
       "status": "PUBLISHED",
       "duration_s": 12.5,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8304.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8304.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans through a dense tropical forest, showing a small wooden shelter over a pit before revealing a man in a tan vest.",
+      "description": "A handheld camera pans through a dense tropical forest, showing a small wooden shelter over a pit before revealing a man in a tan vest.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "forest",
+        "wooden shelter",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.521,
+        1.562,
+        2.604,
+        3.646,
+        4.688,
+        5.729,
+        6.771,
+        7.813,
+        8.854,
+        9.896,
+        10.938,
+        11.979
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T02:12:16Z"
     },
     {
       "file": "IMG_8305.MOV",
