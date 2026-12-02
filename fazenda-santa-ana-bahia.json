@@ -7785,7 +7785,36 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 19.6,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8255.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8255.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a green shirt and cap stands outside a greenhouse structure, while interior shots show empty drying beds.",
+      "description": "A man in a green shirt and cap stands outside a greenhouse structure, while interior shots show empty drying beds.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "greenhouse",
+        "drying_bed",
+        "plants"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.817,
+        2.45,
+        4.083,
+        5.717,
+        7.35,
+        8.983,
+        10.617,
+        12.25,
+        13.883,
+        15.517,
+        17.15,
+        18.783
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T01:03:05Z"
     },
     {
       "file": "IMG_8256.MOV",
@@ -7802,7 +7831,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 33.6,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8256.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8256.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures several men interacting outside a red building labeled for fermentation on a tropical farm. The camera pans from one man to others walking along a stone path near lush vegetation.",
+      "description": "A handheld video captures several men interacting outside a red building labeled for fermentation on a tropical farm. The camera pans from one man to others walking along a stone path near lush vegetation.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "building",
+        "path",
+        "trees",
+        "cable"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.4,
+        4.2,
+        7.0,
+        9.8,
+        12.6,
+        15.4,
+        18.2,
+        21.0,
+        23.8,
+        26.6,
+        29.4,
+        32.2
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T01:03:34Z"
     },
     {
       "file": "IMG_8257.MOV",
@@ -7819,7 +7878,51 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 17.1,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8257.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8257.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a green shirt and jeans stands in a wooden storage room, pointing to signs labeled for organic cacao and cacao da faixa above hanging white sacks. The camera pans across the room to show sacks of cacao stored on wooden pallets.",
+      "description": "A man in a green shirt and jeans stands in a wooden storage room, pointing to signs labeled for organic cacao and cacao da faixa above hanging white sacks. The camera pans across the room to show sacks of cacao stored on wooden pallets.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "jute_sack",
+        "wooden_pallet",
+        "sign",
+        "cardboard_box"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        0.713,
+        2.138,
+        3.562,
+        4.987,
+        6.413,
+        7.838,
+        9.263,
+        10.688,
+        12.113,
+        13.537,
+        14.963,
+        16.387
+      ],
+      "frame_times": [
+        0.713,
+        2.138,
+        3.562,
+        4.987,
+        6.413,
+        7.838,
+        9.263,
+        10.688,
+        12.113,
+        13.537,
+        14.963,
+        16.387
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T01:04:01Z"
     },
     {
       "file": "IMG_8258.MOV",
@@ -7836,7 +7939,42 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 21.9,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8258.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8258.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a green shirt and cap demonstrates a wooden chute and scale system in an indoor storage area containing sacks of product.",
+      "description": "A man in a green shirt and cap demonstrates a wooden chute and scale system in an indoor storage area containing sacks of product.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "wooden chute",
+        "scale",
+        "sacks",
+        "pallet"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        17.337,
+        19.162,
+        20.988
+      ],
+      "frame_times": [
+        0.912,
+        2.737,
+        4.562,
+        6.388,
+        8.213,
+        10.037,
+        11.862,
+        13.688,
+        15.512,
+        17.337,
+        19.162,
+        20.988
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T01:04:34Z"
     },
     {
       "file": "IMG_8259.HEIC",
@@ -7933,7 +8071,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 12.7,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8265.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8265.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person pours a golden liquid from a glass bottle into a small shot glass, which is then handed to another person at a table.",
+      "description": "A person pours a golden liquid from a glass bottle into a small shot glass, which is then handed to another person at a table.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "bottle",
+        "glass",
+        "table",
+        "liquid"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.529,
+        1.587,
+        2.646,
+        3.704,
+        4.763,
+        5.821,
+        6.879,
+        7.938,
+        8.996,
+        10.054,
+        11.113,
+        12.171
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T01:05:01Z"
     },
     {
       "file": "IMG_8266.MOV",
@@ -7950,7 +8118,37 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 13.5,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8266.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8266.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people are gathered around a table in a semi-outdoor setting, where they are seen pouring and drinking a yellow-orange liquid from small glasses.",
+      "description": "A group of people are gathered around a table in a semi-outdoor setting, where they are seen pouring and drinking a yellow-orange liquid from small glasses.",
+      "visual_framing": "medium",
+      "visual_setting": "mixed",
+      "visual_subjects": [
+        "person",
+        "glass",
+        "table",
+        "bottle",
+        "phone"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.562,
+        1.688,
+        2.812,
+        3.938,
+        5.062,
+        6.188,
+        7.312,
+        8.438,
+        9.562,
+        10.688,
+        11.812,
+        12.938
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T01:05:31Z"
     },
     {
       "file": "IMG_8267.MOV",
@@ -7967,7 +8165,35 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 12.3,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8267.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8267.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a purple shirt and glasses holds a small glass of brown liquid, takes a sip, and reacts to the taste.",
+      "description": "A man in a purple shirt and glasses holds a small glass of brown liquid, takes a sip, and reacts to the taste.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "glass",
+        "liquid"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.513,
+        1.538,
+        2.563,
+        3.588,
+        4.613,
+        5.638,
+        6.663,
+        7.688,
+        8.713,
+        9.738,
+        10.763,
+        11.788
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T01:05:49Z"
     },
     {
       "file": "IMG_8268.MOV",
@@ -7984,7 +8210,51 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 13.3,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8268.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8268.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person holds a bottle of cacao liquor labeled 'Licor de Mel de Cacau' over a table while another person sits in the background.",
+      "description": "A person holds a bottle of cacao liquor labeled 'Licor de Mel de Cacau' over a table while another person sits in the background.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "bottle",
+        "table",
+        "glass",
+        "smartphone"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "liquor",
+      "cacao_visible_frames": [
+        0.554,
+        1.663,
+        2.771,
+        3.879,
+        4.988,
+        6.096,
+        7.204,
+        8.312,
+        9.421,
+        10.529,
+        11.638,
+        12.746
+      ],
+      "frame_times": [
+        0.554,
+        1.663,
+        2.771,
+        3.879,
+        4.988,
+        6.096,
+        7.204,
+        8.312,
+        9.421,
+        10.529,
+        11.638,
+        12.746
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T01:06:09Z"
     },
     {
       "file": "IMG_8270.HEIC",
@@ -8017,7 +8287,30 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 6.2,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8272.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8272.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man stands near a table where a large white plastic grocery bag from Center Supermercados is placed. The scene transitions from a close-up of the bag to a wider shot showing the man and the surrounding indoor-outdoor environment.",
+      "description": "A man stands near a table where a large white plastic grocery bag from Center Supermercados is placed. The scene transitions from a close-up of the bag to a wider shot showing the man and the surrounding indoor-outdoor environment.",
+      "visual_framing": "mixed",
+      "visual_setting": "mixed",
+      "visual_subjects": [
+        "man",
+        "plastic bag",
+        "charger",
+        "table"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T01:06:17Z"
     },
     {
       "file": "IMG_8273.MOV",
@@ -8034,7 +8327,38 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 7.1,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8273.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8273.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures two men sitting at a table indoors, eventually focusing on a bottle of Santa Ana cacao liquor.",
+      "description": "A handheld video captures two men sitting at a table indoors, eventually focusing on a bottle of Santa Ana cacao liquor.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "table",
+        "smartphone",
+        "picture_frame",
+        "bottle",
+        "liquor"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "liquor",
+      "cacao_visible_frames": [
+        4.5,
+        5.5,
+        6.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T01:06:27Z"
     },
     {
       "file": "IMG_8274.MOV",
@@ -8051,7 +8375,31 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 8.4,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8274.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8274.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing glasses and a purple shirt speaks directly to the camera in an indoor setting.",
+      "description": "A man wearing glasses and a purple shirt speaks directly to the camera in an indoor setting.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "glasses",
+        "indoor"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T01:06:36Z"
     },
     {
       "file": "IMG_8275.MOV",
@@ -8068,7 +8416,31 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 5.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8275.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8275.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of men stand by a riverbank next to a small boat, with one man holding a large white plastic bag. The camera zooms in on the man holding the bag as he looks out over the water.",
+      "description": "A group of men stand by a riverbank next to a small boat, with one man holding a large white plastic bag. The camera zooms in on the man holding the bag as he looks out over the water.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "boat",
+        "river",
+        "plastic bag",
+        "tires"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T01:06:45Z"
     },
     {
       "file": "IMG_8276.MOV",
@@ -8085,7 +8457,32 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 6.6,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8276.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8276.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a bucket hat and glasses speaks directly to a handheld camera while standing in a tropical outdoor environment. As the video progresses, another man wearing a baseball cap appears in the background behind him.",
+      "description": "A man in a bucket hat and glasses speaks directly to a handheld camera while standing in a tropical outdoor environment. As the video progresses, another man wearing a baseball cap appears in the background behind him.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "bucket hat",
+        "glasses",
+        "palm trees",
+        "tropical vegetation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T01:07:00Z"
     },
     {
       "file": "IMG_8277.MOV",
@@ -8102,7 +8499,33 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 7.7,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8277.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8277.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man stands by a riverbank holding a large white bag while another man prepares a small boat. The scene transitions to a view across the river towards a lush forest line.",
+      "description": "A man stands by a riverbank holding a large white bag while another man prepares a small boat. The scene transitions to a view across the river towards a lush forest line.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "river",
+        "boat",
+        "bag",
+        "forest"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T01:07:12Z"
     },
     {
       "file": "IMG_8278.MOV",
@@ -8119,7 +8542,29 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 3.6,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8278.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8278.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing a bucket hat and glasses speaks directly to a handheld camera while standing outdoors in a tropical environment. Another man is partially visible in the background to the left.",
+      "description": "A man wearing a bucket hat and glasses speaks directly to a handheld camera while standing outdoors in a tropical environment. Another man is partially visible in the background to the left.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "bucket hat",
+        "glasses",
+        "palm trees",
+        "vegetation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T01:07:17Z"
     },
     {
       "file": "IMG_8279.MOV",
@@ -8136,7 +8581,30 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 6.7,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8279.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8279.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing a sun hat and glasses speaks directly to a handheld camera while standing outdoors in a tropical environment. Another man is partially visible in the background to the left.",
+      "description": "A man wearing a sun hat and glasses speaks directly to a handheld camera while standing outdoors in a tropical environment. Another man is partially visible in the background to the left.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "palm trees",
+        "tropical vegetation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T01:07:28Z"
     },
     {
       "file": "IMG_8280.MOV",
