@@ -4709,9 +4709,45 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A group of people are gathered outdoors under a canopy for a presentation or meeting, where a man is seen smelling a bowl of dried cacao beans.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A group of people are gathered outdoors under a canopy for a presentation or meeting, where a man is seen smelling a bowl of dried cacao beans.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_bean",
+        "bowl",
+        "chair",
+        "canopy",
+        "tree"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        7.246,
+        8.564,
+        9.881,
+        11.199
+      ],
+      "frame_times": [
+        0.659,
+        1.976,
+        3.294,
+        4.611,
+        5.929,
+        7.246,
+        8.564,
+        9.881,
+        11.199,
+        12.516,
+        13.834,
+        15.151
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T12:57:07Z"
     },
     {
       "file": "IMG_4473.MOV",
@@ -4733,9 +4769,46 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "Remember that in the 2nd round we have a stage there in the front of the stage. This integration with our population and the local commerce. Let's eat. This is the 6th round. 6th round by the hand.",
+      "description": "Remember that in the 2nd round we have a stage there in the front of the stage. This integration with our population and the local commerce. Let's eat. This is the 6th round. 6th round by the hand.\n\nA group of people are gathered under a large tent for a presentation or meeting in a rural outdoor setting. Some participants are seated in white plastic chairs while others stand and speak or interact near a table with a television.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A group of people are gathered under a large tent for a presentation or meeting in a rural outdoor setting. Some participants are seated in white plastic chairs while others stand and speak or interact near a table with a television.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "tent",
+        "chair",
+        "table",
+        "television",
+        "car",
+        "cacao_bean"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        9.131,
+        11.566,
+        12.784,
+        14.001
+      ],
+      "frame_times": [
+        0.609,
+        1.826,
+        3.044,
+        4.261,
+        5.479,
+        6.696,
+        7.914,
+        9.131,
+        10.349,
+        11.566,
+        12.784,
+        14.001
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T12:57:26Z"
     },
     {
       "file": "IMG_4475.MOV",
@@ -4757,9 +4830,52 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "Yeah, I know. Huh? It's not like that, right? Yeah, yeah. But it's a bit different. Okay. Uh-huh. This is your city. It's called Boots. Is that the name? Yeah, it's called Boots. It's called Bauc. It's called Boots. It's called Boots. It's called Boots. This is called Boots. The name is Boots. It's called Boots. Well, it's called Boots. Ok, I got it. Ok, I got it.",
+      "description": "Yeah, I know. Huh? It's not like that, right? Yeah, yeah. But it's a bit different. Okay. Uh-huh. This is your city. It's called Boots. Is that the name? Yeah, it's called Boots. It's called Bauc. It's called Boots. It's called Boots. It's called Boots. This is called Boots. The name is Boots. It's called Boots. Well, it's called Boots. Ok, I got it. Ok, I got it.\n\nA man stands under a canopy holding two clear plastic jars filled with dried cacao beans to show the camera. Other people and white plastic chairs are visible in the background of the outdoor setting.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A man stands under a canopy holding two clear plastic jars filled with dried cacao beans to show the camera. Other people and white plastic chairs are visible in the background of the outdoor setting.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "jars",
+        "chairs",
+        "canopy"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        1.446,
+        4.339,
+        7.231,
+        10.124,
+        13.016,
+        15.909,
+        18.801,
+        21.694,
+        24.586,
+        27.479,
+        30.371,
+        33.264
+      ],
+      "frame_times": [
+        1.446,
+        4.339,
+        7.231,
+        10.124,
+        13.016,
+        15.909,
+        18.801,
+        21.694,
+        24.586,
+        27.479,
+        30.371,
+        33.264
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T12:57:47Z"
     },
     {
       "file": "IMG_4476.MOV",
@@ -4781,9 +4897,26 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A man wearing a black t-shirt with text is seen in a close-up selfie shot outdoors with other people in the background.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A man wearing a black t-shirt with text is seen in a close-up selfie shot outdoors with other people in the background.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "people",
+        "trees",
+        "t-shirt"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.25
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T12:57:53Z"
     },
     {
       "file": "IMG_4477.MOV",
@@ -4805,9 +4938,50 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "Oh, that's it. What? What are you doing? Oh, wow. So sweet, so good.",
+      "description": "Oh, that's it. What? What are you doing? Oh, wow. So sweet, so good.\n\nA man in a black t-shirt holds a clear plastic jar filled with dried cacao beans up to the camera and smells them while outdoors.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A man in a black t-shirt holds a clear plastic jar filled with dried cacao beans up to the camera and smells them while outdoors.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "jar",
+        "glasses",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        0.537,
+        1.612,
+        2.688,
+        3.762,
+        6.987,
+        8.062,
+        9.137,
+        10.213,
+        11.287,
+        12.362
+      ],
+      "frame_times": [
+        0.537,
+        1.612,
+        2.688,
+        3.762,
+        4.837,
+        5.912,
+        6.987,
+        8.062,
+        9.137,
+        10.213,
+        11.287,
+        12.362
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T12:58:23Z"
     },
     {
       "file": "IMG_4478.MOV",
@@ -4829,9 +5003,52 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "Here we have two, we can see that the cocoa is not fermented, so we can feel a very thin layer and here the cocoa is already fermented, it's a different one, in English no, but... the cocoa is already fermented, the cocoa is already fermented, so it has a very different layer. So this one is fermented? No. No, and this one is fermented. Ok, got it, yeah. There is something for the red beans. There are flour, there are flour, like this, there are flour and flour, like this. Don't spread it too much. We can't spread it. That's it, that's it. We can just spread it more. It's easy to spread it out, and this one is not fermented at all.",
+      "description": "Here we have two, we can see that the cocoa is not fermented, so we can feel a very thin layer and here the cocoa is already fermented, it's a different one, in English no, but... the cocoa is already fermented, the cocoa is already fermented, so it has a very different layer. So this one is fermented? No. No, and this one is fermented. Ok, got it, yeah. There is something for the red beans. There are flour, there are flour, like this, there are flour and flour, like this. Don't spread it too much. We can't spread it. That's it, that's it. We can just spread it more. It's easy to spread it out, and this one is not fermented at all.\n\nA woman, a young man, and an older man take turns holding and examining two clear plastic jars filled with dried cacao beans under a large outdoor tent.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A woman, a young man, and an older man take turns holding and examining two clear plastic jars filled with dried cacao beans under a large outdoor tent.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "woman",
+        "man",
+        "cacao beans",
+        "jars",
+        "tent",
+        "chairs"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        3.375,
+        10.125,
+        16.875,
+        23.625,
+        30.375,
+        37.125,
+        43.875,
+        50.625,
+        57.375,
+        64.125,
+        77.625
+      ],
+      "frame_times": [
+        3.375,
+        10.125,
+        16.875,
+        23.625,
+        30.375,
+        37.125,
+        43.875,
+        50.625,
+        57.375,
+        64.125,
+        70.875,
+        77.625
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T12:59:00Z"
     },
     {
       "file": "IMG_4480.MOV",
@@ -4853,9 +5070,40 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "You can have a hand in there Yes, you can You can have a hand in there Yes, a hand in there What's the problem?",
+      "description": "You can have a hand in there Yes, you can You can have a hand in there Yes, a hand in there What's the problem?\n\nA handheld video shows various samples of dried cacao beans arranged on plates and in bottles on a white table for inspection or weighing.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows various samples of dried cacao beans arranged on plates and in bottles on a white table for inspection or weighing.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "cacao_bean",
+        "scale",
+        "person",
+        "bottle",
+        "plate"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T12:59:11Z"
     },
     {
       "file": "IMG_4482.MOV",
@@ -4877,9 +5125,51 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "This one didn't pass to the fermentation so this color is different and the flavor also is different and it's more acidic. I see, okay, fermentation like balances out the flavor, got it.",
+      "description": "This one didn't pass to the fermentation so this color is different and the flavor also is different and it's more acidic. I see, okay, fermentation like balances out the flavor, got it.\n\nA person uses a cutting tool to open a roasted cacao bean while another person holds a bean in their palm to show the interior texture. The scene takes place over a table with sorting trays and jars filled with roasted beans.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A person uses a cutting tool to open a roasted cacao bean while another person holds a bean in their palm to show the interior texture. The scene takes place over a table with sorting trays and jars filled with roasted beans.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "cacao bean",
+        "cutting tool",
+        "sorting tray"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "roasted",
+      "cacao_visible_frames": [
+        1.018,
+        3.053,
+        5.088,
+        7.123,
+        9.158,
+        11.193,
+        13.228,
+        15.263,
+        17.297,
+        19.333,
+        21.367,
+        23.403
+      ],
+      "frame_times": [
+        1.018,
+        3.053,
+        5.088,
+        7.123,
+        9.158,
+        11.193,
+        13.228,
+        15.263,
+        17.297,
+        19.333,
+        21.367,
+        23.403
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T12:59:28Z"
     },
     {
       "file": "IMG_4483.MOV",
@@ -4901,9 +5191,49 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "In the whole process, you will live on the feet. Violet one. So it's under fermented? Yeah. Oh, see, I got it. It's me. Ah, the two violets. Yeah. So it's more acidic. All of this, yes. But this one, this one, they are the idea. I see. So just different breed, that's why the color is different. Yeah. What's your name? You can name it. Okay, okay. And this is fermented? Yeah. Okay.",
+      "description": "In the whole process, you will live on the feet. Violet one. So it's under fermented? Yeah. Oh, see, I got it. It's me. Ah, the two violets. Yeah. So it's more acidic. All of this, yes. But this one, this one, they are the idea. I see. So just different breed, that's why the color is different. Yeah. What's your name? You can name it. Okay, okay. And this is fermented? Yeah. Okay.\n\nA woman examines roasted cacao beans and nibs at an outdoor table where a worker is processing them. The video shows close-ups of the beans being held in hands and displayed on plates and trays.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A woman examines roasted cacao beans and nibs at an outdoor table where a worker is processing them. The video shows close-ups of the beans being held in hands and displayed on plates and trays.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "woman",
+        "worker",
+        "cacao beans",
+        "nibs",
+        "table"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "roasted",
+      "cacao_visible_frames": [
+        5.584,
+        9.306,
+        13.029,
+        16.751,
+        20.474,
+        31.641,
+        35.364,
+        39.086,
+        42.809
+      ],
+      "frame_times": [
+        1.861,
+        5.584,
+        9.306,
+        13.029,
+        16.751,
+        20.474,
+        24.196,
+        27.919,
+        31.641,
+        35.364,
+        39.086,
+        42.809
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T12:59:46Z"
     },
     {
       "file": "IMG_4484.MOV",
@@ -4925,9 +5255,42 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "Let's try it. It's good.",
+      "description": "Let's try it. It's good.\n\nA man wearing a black t-shirt with the word Agroverse on it shows small dark cacao nibs in his hand before tasting them.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A man wearing a black t-shirt with the word Agroverse on it shows small dark cacao nibs in his hand before tasting them.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao nibs",
+        "hand",
+        "tent"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "nibs",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T13:00:04Z"
     },
     {
       "file": "IMG_4485.MOV",
@@ -4949,9 +5312,47 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "I'm having a drink, and that's all, that's your drink? I have a question in that in the chat. We'll introduce this one in a few days. And I'll be back in a little bit, so we'll see the next one. How is it called? To taste the soup. Oh, can you show me the breath? I'll show you that out. It's a bit dry, but not too dry. Hmm. It's a bit dry. Okay.",
+      "description": "I'm having a drink, and that's all, that's your drink? I have a question in that in the chat. We'll introduce this one in a few days. And I'll be back in a little bit, so we'll see the next one. How is it called? To taste the soup. Oh, can you show me the breath? I'll show you that out. It's a bit dry, but not too dry. Hmm. It's a bit dry. Okay.\n\nA person holds two dark chocolate drops in their palm before a woman displays a branded pouch of 70% cacao chocolate drops.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A person holds two dark chocolate drops in their palm before a woman displays a branded pouch of 70% cacao chocolate drops.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "hand",
+        "chocolate drops",
+        "pouch"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "roasted",
+      "cacao_visible_frames": [
+        0.762,
+        6.855,
+        8.378,
+        9.902,
+        11.425,
+        14.472,
+        15.995,
+        17.518
+      ],
+      "frame_times": [
+        0.762,
+        2.285,
+        3.808,
+        5.332,
+        6.855,
+        8.378,
+        9.902,
+        11.425,
+        12.948,
+        14.472,
+        15.995,
+        17.518
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T13:00:35Z"
     },
     {
       "file": "IMG_4486.MOV",
@@ -4973,9 +5374,35 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "I'm going to do it, I'm going to do it again I'm going to do it again",
+      "description": "I'm going to do it, I'm going to do it again I'm going to do it again\n\nA handheld video shows a clear plastic pouch of 70% cacao chocolate drops standing on a table next to wooden trays and jars of roasted beans.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows a clear plastic pouch of 70% cacao chocolate drops standing on a table next to wooden trays and jars of roasted beans.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "cacao product",
+        "roasted beans",
+        "wooden tray",
+        "person"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "roasted",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T13:00:45Z"
     },
     {
       "file": "IMG_4487.MOV",
@@ -4997,9 +5424,38 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "We have family and producers of the car so... That's right. And we've been working on this car for just five days. That's the way. That's the way. And it's based here. Yeah. And we made a car and drove it.",
+      "description": "We have family and producers of the car so... That's right. And we've been working on this car for just five days. That's the way. That's the way. And it's based here. Yeah. And we made a car and drove it.\n\nA woman in a white shirt and light blue jeans speaks to the camera in an outdoor setting while other people eat in the background.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A woman in a white shirt and light blue jeans speaks to the camera in an outdoor setting while other people eat in the background.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "woman",
+        "man",
+        "boy",
+        "trees",
+        "chairs"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.695,
+        2.085,
+        3.475,
+        4.865,
+        6.255,
+        7.645,
+        9.035,
+        10.425,
+        11.815,
+        13.205,
+        14.595,
+        15.985
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T13:01:17Z"
     },
     {
       "file": "IMG_4488.MOV",
@@ -5021,9 +5477,44 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "You wanted to produce the... I wanted to produce the... It's a comparison. It's a comparison. I see. Provides the... The beans. Yeah. I see. And it's... Ok, any? It is. Oh, ok. You have an own card? Yes, that's it. Yeah.",
+      "description": "You wanted to produce the... I wanted to produce the... It's a comparison. It's a comparison. I see. Provides the... The beans. Yeah. I see. And it's... Ok, any? It is. Oh, ok. You have an own card? Yes, that's it. Yeah.\n\nA woman stands outdoors speaking to the camera, eventually holding up a clear pouch of chocolate drops. A television screen in the background shows a man standing in front of a drying area for cacao beans.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A woman stands outdoors speaking to the camera, eventually holding up a clear pouch of chocolate drops. A television screen in the background shows a man standing in front of a drying area for cacao beans.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "woman",
+        "man",
+        "television",
+        "chocolate pouch",
+        "car",
+        "cooler"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "nibs",
+      "cacao_visible_frames": [
+        3.545,
+        20.088,
+        22.452
+      ],
+      "frame_times": [
+        1.182,
+        3.545,
+        5.908,
+        8.272,
+        10.635,
+        12.998,
+        15.362,
+        17.725,
+        20.088,
+        22.452,
+        24.815,
+        27.178
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T13:01:40Z"
     },
     {
       "file": "IMG_4490.HEIC",
@@ -5075,9 +5566,51 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "Ok, then you will start the post. But to do a post. You can't do it without a post. You can't do anything. You can't do it without a post. You can't do it without a post.",
+      "description": "Ok, then you will start the post. But to do a post. You can't do it without a post. You can't do anything. You can't do it without a post. You can't do it without a post.\n\nA group of people gather outdoors around a table where a man in an orange shirt demonstrates cacao bean quality assessment using various tools and reference materials.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A group of people gather outdoors around a table where a man in an orange shirt demonstrates cacao bean quality assessment using various tools and reference materials.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_bean",
+        "scale",
+        "table",
+        "notebook",
+        "bottle",
+        "truck"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        1.137,
+        3.411,
+        5.685,
+        12.508,
+        14.782,
+        17.056,
+        19.33,
+        21.605,
+        23.879
+      ],
+      "frame_times": [
+        1.137,
+        3.411,
+        5.685,
+        7.96,
+        10.234,
+        12.508,
+        14.782,
+        17.056,
+        19.33,
+        21.605,
+        23.879,
+        26.153
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T13:01:57Z"
     },
     {
       "file": "IMG_4507.HEIC",
@@ -5165,9 +5698,53 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "I'm going to cut it from 600, I'm going to cut it from 300,000, then if I have 100 amends here for example, I'm going to start the cut, because when I start the cut, I'm going to get it, look, this is always cut in the middle, I cut it in the same way, then I can get the right amount of 100 amends, apparently this one here is more for where, just a little bit of the same, if it is here, I'm going to cut it, maybe there are better ones, we want the best ones here, the best ones I put on, but the intermediate ones, it's the best, the deficit is my choice, is a better one, you do more the calculations, then I'm going to continue, the best part is that here, if I look at it, we want a deficit of storage, there's a lot of trading, I have a big cost, the point is that the product is approved to the quality, a bigger one, better for the camel, the quality is better for the top, the quality is better when it ends up with the maximum price, This is the smallest one. The small one is the same as the small one. What is this? It's not a coloration. It's not open. It's a little bit similar. Let it go in a little bit. Let's see. It's the smallest. It's 4.300. It's 1.300. the official layout is different look, it's beautiful look there this is a bed here it's more for where look, it's for here right? so it's not here",
+      "description": "I'm going to cut it from 600, I'm going to cut it from 300,000, then if I have 100 amends here for example, I'm going to start the cut, because when I start the cut, I'm going to get it, look, this is always cut in the middle, I cut it in the same way, then I can get the right amount of 100 amends, apparently this one here is more for where, just a little bit of the same, if it is here, I'm going to cut it, maybe there are better ones, we want the best ones here, the best ones I put on, but the intermediate ones, it's the best, the deficit is my choice, is a better one, you do more the calculations, then I'm going to continue, the best part is that here, if I look at it, we want a deficit of storage, there's a lot of trading, I have a big cost, the point is that the product is approved to the quality, a bigger one, better for the camel, the quality is better for the top, the quality is better when it ends up with the maximum price, This is the smallest one. The small one is the same as the small one. What is this? It's not a coloration. It's not open. It's a little bit similar. Let it go in a little bit. Let's see. It's the smallest. It's 4.300. It's 1.300. the official layout is different look, it's beautiful look there this is a bed here it's more for where look, it's for here right? so it's not here\n\nA man in an orange shirt demonstrates how to sort and inspect dried cacao beans using a specialized wooden tray at an outdoor gathering.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A man in an orange shirt demonstrates how to sort and inspect dried cacao beans using a specialized wooden tray at an outdoor gathering.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "cacao beans",
+        "wooden tray",
+        "scale",
+        "bottles",
+        "outdoor event"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        4.89,
+        14.669,
+        24.448,
+        34.227,
+        44.006,
+        53.785,
+        63.565,
+        73.344,
+        83.123,
+        92.902,
+        102.681
+      ],
+      "frame_times": [
+        4.89,
+        14.669,
+        24.448,
+        34.227,
+        44.006,
+        53.785,
+        63.565,
+        73.344,
+        83.123,
+        92.902,
+        102.681,
+        112.46
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T13:02:25Z"
     },
     {
       "file": "IMG_4512.MOV",
