@@ -3042,7 +3042,32 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:24:39Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2223.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2223.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man walks away from a silver vehicle toward a white building in an outdoor setting.",
+      "description": "A man walks away from a silver vehicle toward a white building in an outdoor setting.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "vehicle",
+        "building",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T19:33:46Z"
     },
     {
       "file": "IMG_2224.MOV",
@@ -3061,7 +3086,36 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:24:40Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2224.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2224.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man picks up a large white sack from an indoor storage area and carries it outside to load it into the back of a silver SUV.",
+      "description": "A man picks up a large white sack from an indoor storage area and carries it outside to load it into the back of a silver SUV.",
+      "visual_framing": "medium",
+      "visual_setting": "mixed",
+      "visual_subjects": [
+        "man",
+        "sack",
+        "suv",
+        "warehouse"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "frame_times": [
+        0.958,
+        2.875,
+        4.792,
+        6.708,
+        8.625,
+        10.542,
+        12.458,
+        14.375,
+        16.292,
+        18.208,
+        20.125,
+        22.042
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T19:34:13Z"
     },
     {
       "file": "IMG_2225.MOV",
@@ -3080,7 +3134,36 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:24:43Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2225.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2225.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man carries large white sacks from a building and loads them into the trunk of a silver SUV.",
+      "description": "A man carries large white sacks from a building and loads them into the trunk of a silver SUV.",
+      "visual_framing": "medium",
+      "visual_setting": "mixed",
+      "visual_subjects": [
+        "man",
+        "sack",
+        "suv",
+        "scale"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "frame_times": [
+        1.033,
+        3.1,
+        5.167,
+        7.233,
+        9.3,
+        11.367,
+        13.433,
+        15.5,
+        17.567,
+        19.633,
+        21.7,
+        23.767
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T19:34:47Z"
     }
   ],
   "note_2026_09_06": "Indexed 17 previously-unmanifested MOVs (IMG_2148-2161, 2165-2168) - S3-archived 2026-09-05, GPS-bearing, same farm walk; zip ground truth = 62 MOV + 5 HEIC = 67 files",
