@@ -201,9 +201,38 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A video taken from inside a vehicle driving on a dirt road, passing a sign for an agricultural nursery and an older man walking.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A video taken from inside a vehicle driving on a dirt road, passing a sign for an agricultural nursery and an older man walking.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "vehicle",
+        "road",
+        "sign",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.625,
+        1.876,
+        3.127,
+        4.378,
+        5.629,
+        6.88,
+        8.13,
+        9.381,
+        10.632,
+        11.883,
+        13.134,
+        14.385
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T10:47:47Z"
     },
     {
       "file": "IMG_4326.MOV",
@@ -225,9 +254,29 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "I don't know where I am I don't know where I am",
+      "description": "I don't know where I am I don't know where I am\n\nAn elderly man stands on a dirt road next to a vehicle, gesturing and speaking toward the camera. The background consists of lush green vegetation and trees under a bright sky.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "An elderly man stands on a dirt road next to a vehicle, gesturing and speaking toward the camera. The background consists of lush green vegetation and trees under a bright sky.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "road",
+        "vegetation",
+        "car window"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T10:47:54Z"
     },
     {
       "file": "IMG_4327.MOV",
@@ -249,9 +298,38 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "Hehehehe It's a adventure! Hehehehe We're going to take a picture We're going to take a picture We're going to take a picture",
+      "description": "Hehehehe It's a adventure! Hehehehe We're going to take a picture We're going to take a picture We're going to take a picture\n\nA handheld video taken from a moving vehicle traveling along a winding dirt road through a rural, hilly landscape. The road is surrounded by lush green vegetation and trees under a cloudy sky.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video taken from a moving vehicle traveling along a winding dirt road through a rural, hilly landscape. The road is surrounded by lush green vegetation and trees under a cloudy sky.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "dirt road",
+        "trees",
+        "vegetation",
+        "car",
+        "utility pole"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        2.758,
+        8.274,
+        13.79,
+        19.305,
+        24.821,
+        30.337,
+        35.853,
+        41.369,
+        46.885,
+        52.4,
+        57.916,
+        63.432
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T10:48:15Z"
     },
     {
       "file": "IMG_4328.MOV",
@@ -273,9 +351,36 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A handheld video captures three men inside a moving vehicle, showing the passenger in the front seat, the driver, and a passenger in the back seat.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures three men inside a moving vehicle, showing the passenger in the front seat, the driver, and a passenger in the back seat.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "vehicle_interior",
+        "seatbelt"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.549,
+        1.646,
+        2.744,
+        3.841,
+        4.939,
+        6.036,
+        7.134,
+        8.231,
+        9.329,
+        10.426,
+        11.524,
+        12.621
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T10:48:34Z"
     },
     {
       "file": "IMG_4329.MOV",
@@ -297,9 +402,38 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "So what's easy? This is a forest, we have 3. Prices, aye? Floor, no, me. Yes, from the forest.",
+      "description": "So what's easy? This is a forest, we have 3. Prices, aye? Floor, no, me. Yes, from the forest.\n\nA handheld video pans across a rural landscape featuring a field of low-lying vegetation and a distant tree line under a cloudy sky.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video pans across a rural landscape featuring a field of low-lying vegetation and a distant tree line under a cloudy sky.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "field",
+        "trees",
+        "sky",
+        "clouds",
+        "vegetation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.54,
+        1.619,
+        2.698,
+        3.777,
+        4.856,
+        5.935,
+        7.015,
+        8.094,
+        9.173,
+        10.252,
+        11.331,
+        12.41
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T10:48:52Z"
     },
     {
       "file": "IMG_4330.MOV",
@@ -321,9 +455,29 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A series of handheld shots from a moving vehicle showing a rural landscape with dry brush and distant trees under a cloudy sky.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A series of handheld shots from a moving vehicle showing a rural landscape with dry brush and distant trees under a cloudy sky.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "landscape",
+        "trees",
+        "sky",
+        "brush"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T10:48:58Z"
     },
     {
       "file": "IMG_4331.MOV",
@@ -345,9 +499,38 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "I'm going to go to the other side",
+      "description": "I'm going to go to the other side\n\nA handheld video captures a journey along a winding, unpaved dirt road through a lush tropical landscape. The camera moves forward, showing the undulating terrain and dense green vegetation bordering the path.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a journey along a winding, unpaved dirt road through a lush tropical landscape. The camera moves forward, showing the undulating terrain and dense green vegetation bordering the path.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "dirt road",
+        "trees",
+        "vegetation",
+        "utility poles",
+        "sky"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        2.067,
+        6.202,
+        10.337,
+        14.473,
+        18.607,
+        22.742,
+        26.877,
+        31.012,
+        35.148,
+        39.282,
+        43.417,
+        47.552
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T10:49:15Z"
     },
     {
       "file": "IMG_4332.MOV",
@@ -369,9 +552,27 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A dog walks along a dirt road in a rural area with lush green vegetation and a utility pole.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A dog walks along a dirt road in a rural area with lush green vegetation and a utility pole.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "dog",
+        "dirt road",
+        "vegetation",
+        "utility pole"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T10:49:29Z"
     },
     {
       "file": "IMG_4333.MOV",
@@ -393,9 +594,38 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A man in a white uniform drives a vehicle along a dirt road through a rural landscape with dense vegetation.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A man in a white uniform drives a vehicle along a dirt road through a rural landscape with dense vegetation.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "vehicle",
+        "dirt road",
+        "trees",
+        "vegetation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.537,
+        4.61,
+        7.683,
+        10.757,
+        13.83,
+        16.903,
+        19.977,
+        23.05,
+        26.123,
+        29.197,
+        32.27,
+        35.343
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T10:49:44Z"
     },
     {
       "file": "IMG_4334.MOV",
@@ -417,9 +647,26 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A handheld shot of a rural landscape featuring a dirt path, dense vegetation, and a wooden fence line under a bright sky.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld shot of a rural landscape featuring a dirt path, dense vegetation, and a wooden fence line under a bright sky.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "trees",
+        "fence",
+        "dirt path",
+        "vegetation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.065
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T10:49:47Z"
     },
     {
       "file": "IMG_4335.MOV",
@@ -441,9 +688,39 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "the championship, the quality, the quality, the quality, the quality.",
+      "description": "the championship, the quality, the quality, the quality, the quality.\n\nA handheld video taken from a moving vehicle traveling through a rural area with dirt roads, tropical vegetation, and small wooden houses. Several vehicles are parked near the dwellings as the camera passes by.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video taken from a moving vehicle traveling through a rural area with dirt roads, tropical vegetation, and small wooden houses. Several vehicles are parked near the dwellings as the camera passes by.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "dirt road",
+        "trees",
+        "houses",
+        "trucks",
+        "cars",
+        "vegetation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.965,
+        5.895,
+        9.825,
+        13.755,
+        17.685,
+        21.615,
+        25.545,
+        29.475,
+        33.405,
+        37.335,
+        41.265,
+        45.195
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T10:50:06Z"
     },
     {
       "file": "IMG_4336.MOV",
@@ -465,9 +742,27 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "Alright",
+      "description": "Alright\n\nA silver Toyota Hilux pickup truck is parked in a grassy outdoor area with trees in the background. A person is seen entering or exiting the vehicle in the first frame.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A silver Toyota Hilux pickup truck is parked in a grassy outdoor area with trees in the background. A person is seen entering or exiting the vehicle in the first frame.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "pickup truck",
+        "person",
+        "trees",
+        "grass"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T10:50:10Z"
     },
     {
       "file": "IMG_4338.MOV",
@@ -489,9 +784,38 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "Let's go! Where are you going? Where are you going? Good day, I don't say what. I don't say anything. Chef? Yes! Let's get there. Let's get there. Ok.",
+      "description": "Let's go! Where are you going? Where are you going? Good day, I don't say what. I don't say anything. Chef? Yes! Let's get there. Let's get there. Ok.\n\nA handheld video captures a meeting and handshake between men in a rural outdoor setting near a pink wooden house and several vehicles.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a meeting and handshake between men in a rural outdoor setting near a pink wooden house and several vehicles.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "men",
+        "cars",
+        "pink house",
+        "trees",
+        "dirt path"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.458,
+        4.374,
+        7.29,
+        10.205,
+        13.121,
+        16.037,
+        18.953,
+        21.869,
+        24.785,
+        27.7,
+        30.616,
+        33.532
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T10:50:30Z"
     },
     {
       "file": "IMG_4339.MOV",
@@ -513,9 +837,37 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "And this is where the gathering was happening.",
+      "description": "And this is where the gathering was happening.\n\nTwo men walk along a dirt path towards an outdoor gathering under a large white canopy tent.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "Two men walk along a dirt path towards an outdoor gathering under a large white canopy tent.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "tree",
+        "motorcycle",
+        "tent",
+        "car"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T10:50:47Z"
     },
     {
       "file": "IMG_4340.MOV",
@@ -537,9 +889,37 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "Wojia! Wojia! Wojia! Wojia! Wojia! You enabled Him to sofa here! Wojia! Wojia! Wojia! Wojia! If I had this. Seriously! Wojia! Wojia! Benzu! administrationsнуть... Wojia! Wojia! Wojia! Where are you going? Where are you going?",
+      "description": "Wojia! Wojia! Wojia! Wojia! Wojia! You enabled Him to sofa here! Wojia! Wojia! Wojia! Wojia! If I had this. Seriously! Wojia! Wojia! Benzu! administrationsнуть... Wojia! Wojia! Wojia! Where are you going? Where are you going?\n\nA handheld video follows a group of people walking through an outdoor wooded area and greeting others with handshakes and hugs. The scene takes place near a white tent and parked vehicles.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video follows a group of people walking through an outdoor wooded area and greeting others with handshakes and hugs. The scene takes place near a white tent and parked vehicles.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "people",
+        "trees",
+        "trucks",
+        "tent"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.915,
+        5.744,
+        9.573,
+        13.402,
+        17.231,
+        21.06,
+        24.89,
+        28.719,
+        32.548,
+        36.377,
+        40.206,
+        44.035
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T10:51:05Z"
     },
     {
       "file": "IMG_4341.MOV",
@@ -561,9 +941,35 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A group of men are gathered outdoors in a dirt clearing near large trees and a white tent, some talking while others look at mobile phones. The camera pans across the group, showing various individuals in casual and work attire.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A group of men are gathered outdoors in a dirt clearing near large trees and a white tent, some talking while others look at mobile phones. The camera pans across the group, showing various individuals in casual and work attire.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "men",
+        "trees",
+        "tent",
+        "truck",
+        "mobile phone"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T10:51:17Z"
     },
     {
       "file": "IMG_4342.MOV",
