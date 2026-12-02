@@ -47,9 +47,34 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A handheld video taken from a moving vehicle shows a roadside landscape with lush tropical vegetation and a distant structure under a cloudy sky.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video taken from a moving vehicle shows a roadside landscape with lush tropical vegetation and a distant structure under a cloudy sky.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "road",
+        "trees",
+        "vegetation",
+        "structure",
+        "sign"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T09:46:19Z"
     },
     {
       "file": "IMG_4323.MOV",
@@ -71,9 +96,37 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A white pickup truck travels down a paved rural road carrying several large white sacks in its bed. The camera follows the truck from behind as it moves through a landscape of green grass and trees under a cloudy sky.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A white pickup truck travels down a paved rural road carrying several large white sacks in its bed. The camera follows the truck from behind as it moves through a landscape of green grass and trees under a cloudy sky.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "truck",
+        "road",
+        "sacks",
+        "landscape"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.175,
+        3.526,
+        5.877,
+        8.228,
+        10.579,
+        12.93,
+        15.28,
+        17.631,
+        19.982,
+        22.333,
+        24.684,
+        27.035
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T09:46:39Z"
     },
     {
       "file": "IMG_4324.MOV",
@@ -95,9 +148,38 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A white pickup truck travels down a paved rural road carrying several large white sacks in its bed. The camera follows from behind as the truck navigates a hilly landscape surrounded by green vegetation.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A white pickup truck travels down a paved rural road carrying several large white sacks in its bed. The camera follows from behind as the truck navigates a hilly landscape surrounded by green vegetation.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "truck",
+        "road",
+        "sacks",
+        "vegetation",
+        "utility poles"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.833,
+        2.5,
+        4.167,
+        5.833,
+        7.5,
+        9.167,
+        10.833,
+        12.5,
+        14.167,
+        15.833,
+        17.5,
+        19.167
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T09:46:55Z"
     },
     {
       "file": "IMG_4325.MOV",
