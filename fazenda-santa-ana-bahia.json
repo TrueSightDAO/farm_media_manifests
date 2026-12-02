@@ -8624,7 +8624,37 @@
       "uploaded_at": "2026-09-07T11:11:00Z",
       "transcribed_at_utc": "2026-09-07T15:53:12.729144+00:00",
       "transcription_model": "faster-whisper-base",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8280.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8280.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people are on a small boat near a riverbank where a man is standing and filming with his phone. One man in the boat holds a large white plastic grocery bag from Center Supermercados.",
+      "description": "A group of people are on a small boat near a riverbank where a man is standing and filming with his phone. One man in the boat holds a large white plastic grocery bag from Center Supermercados.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "boat",
+        "river",
+        "grocery bag",
+        "smartphone"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.537,
+        1.612,
+        2.688,
+        3.762,
+        4.837,
+        5.912,
+        6.987,
+        8.062,
+        9.137,
+        10.213,
+        11.287,
+        12.362
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T02:08:21Z"
     },
     {
       "file": "IMG_8281.MOV",
@@ -8641,7 +8671,34 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 8.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8281.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8281.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing a sun hat and glasses speaks directly to a handheld camera while on a boat in a tropical river setting.",
+      "description": "A man wearing a sun hat and glasses speaks directly to a handheld camera while on a boat in a tropical river setting.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "boat",
+        "river",
+        "palm trees",
+        "sun hat"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T02:08:32Z"
     },
     {
       "file": "IMG_8282.MOV",
@@ -8658,7 +8715,33 @@
       "yt_id": null,
       "status": "PENDING",
       "duration_s": 7.8,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8282.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8282.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video taken from a small metal boat traveling across a wide river toward a forested shoreline.",
+      "description": "A handheld video taken from a small metal boat traveling across a wide river toward a forested shoreline.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "river",
+        "boat",
+        "forest",
+        "shoreline",
+        "sky"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T02:08:42Z"
     },
     {
       "file": "IMG_8283.MOV",
@@ -8678,7 +8761,36 @@
       "uploaded_at": "2026-09-07T11:11:00Z",
       "transcribed_at_utc": "2026-09-07T15:53:12.729171+00:00",
       "transcription_model": "faster-whisper-base",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8283.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8283.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a sun hat records a selfie video while riding on a boat down a river lined with tropical vegetation.",
+      "description": "A man in a sun hat records a selfie video while riding on a boat down a river lined with tropical vegetation.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "boat",
+        "river",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.642,
+        1.925,
+        3.208,
+        4.492,
+        5.775,
+        7.058,
+        8.342,
+        9.625,
+        10.908,
+        12.192,
+        13.475,
+        14.758
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T02:08:59Z"
     },
     {
       "file": "IMG_8284.MOV",
@@ -8698,7 +8810,37 @@
       "uploaded_at": "2026-09-07T11:11:00Z",
       "transcribed_at_utc": "2026-09-07T15:53:12.729198+00:00",
       "transcription_model": "faster-whisper-base",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8284.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-ana-bahia/IMG_8284.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A vehicle drives along a dirt road through a tropical landscape, passing a river and dense vegetation.",
+      "description": "A vehicle drives along a dirt road through a tropical landscape, passing a river and dense vegetation.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "road",
+        "river",
+        "trees",
+        "vehicle",
+        "grass"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.129,
+        3.388,
+        5.646,
+        7.904,
+        10.162,
+        12.421,
+        14.679,
+        16.938,
+        19.196,
+        21.454,
+        23.712,
+        25.971
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T02:09:15Z"
     }
   ],
   "note_2026_09_07": "Wave-1 curated subset of 16 videos transcoded (H.264) and uploaded to YouTube (yt_ids set, status UPLOADED). Transcoder: HEVC->H.264 crf23 yuv420p +faststart. Sidecar schema v2.0. Transcription pending (faster-whisper pt).",
