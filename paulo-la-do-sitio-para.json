@@ -2312,7 +2312,48 @@
       ],
       "yt_id": "IVTNM39XO50",
       "uploaded_at": "2026-08-31T18:58:09Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3983.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3983.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people are in a cacao grove, showing whole pods on trees and opened pods with wet beans inside.",
+      "description": "A group of people are in a cacao grove, showing whole pods on trees and opened pods with wet beans inside.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "cacao_pod",
+        "cacao_tree",
+        "wet_beans"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.872,
+        2.615,
+        4.358,
+        6.101,
+        9.588,
+        11.331,
+        14.817,
+        18.304,
+        20.047
+      ],
+      "frame_times": [
+        0.872,
+        2.615,
+        4.358,
+        6.101,
+        7.844,
+        9.588,
+        11.331,
+        13.074,
+        14.817,
+        16.56,
+        18.304,
+        20.047
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T22:54:56Z"
     },
     {
       "file": "IMG_3986.MOV",
@@ -2328,7 +2369,37 @@
       ],
       "yt_id": "RWFXl5_rOls",
       "uploaded_at": "2026-08-31T19:00:13Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3986.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3986.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld close-up video shows several cacao pods growing directly on the trunk of a tree in an outdoor plantation. A person's finger briefly points to a large yellow-orange pod in the second frame.",
+      "description": "A handheld close-up video shows several cacao pods growing directly on the trunk of a tree in an outdoor plantation. A person's finger briefly points to a large yellow-orange pod in the second frame.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao pod",
+        "tree trunk",
+        "person"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T22:55:05Z"
     },
     {
       "file": "IMG_3992.MOV",
@@ -2340,7 +2411,37 @@
       "objects": [],
       "yt_id": "Ku1D2Ii4ftA",
       "uploaded_at": "2026-08-31T19:00:18Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3992.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3992.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a cacao plantation, showing green cacao pods growing on the trunks and branches of trees.",
+      "description": "A handheld camera pans across a cacao plantation, showing green cacao pods growing on the trunks and branches of trees.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao tree",
+        "cacao pod",
+        "foliage",
+        "ground"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T22:55:14Z"
     },
     {
       "file": "IMG_4004.MOV",
@@ -2352,7 +2453,43 @@
       "objects": [],
       "yt_id": "WCc9COVWkLE",
       "uploaded_at": "2026-08-31T19:00:26Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4004.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4004.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a large termite nest in a tree before panning to show workers walking through a cacao plantation with ripe pods hanging from the trees.",
+      "description": "A handheld video captures a large termite nest in a tree before panning to show workers walking through a cacao plantation with ripe pods hanging from the trees.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "termite nest",
+        "tree",
+        "person",
+        "cacao pod",
+        "cacao tree"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        5.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T22:55:29Z"
     },
     {
       "file": "IMG_4005.MOV",
@@ -2366,7 +2503,36 @@
       ],
       "yt_id": "PpJYJfjw8Ww",
       "uploaded_at": "2026-08-31T19:00:30Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4005.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4005.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people walks along a leaf-covered path through a cacao plantation with visible pods on the trees.",
+      "description": "A group of people walks along a leaf-covered path through a cacao plantation with visible pods on the trees.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "people",
+        "cacao trees",
+        "cacao pods",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T22:55:39Z"
     },
     {
       "file": "IMG_4006.MOV",
@@ -2380,7 +2546,46 @@
       ],
       "yt_id": "KLht8_6HRZQ",
       "uploaded_at": "2026-08-31T19:00:35Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4006.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4006.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a walk through a cacao plantation where several people are inspecting trees with ripe pods. The camera moves through dense tropical vegetation including banana trees and cacao trees.",
+      "description": "A handheld video captures a walk through a cacao plantation where several people are inspecting trees with ripe pods. The camera moves through dense tropical vegetation including banana trees and cacao trees.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "banana tree",
+        "cacao pod"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        5.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T22:55:56Z"
     },
     {
       "file": "IMG_4007.MOV",
@@ -2394,7 +2599,50 @@
       ],
       "yt_id": "0K98cf01bBQ",
       "uploaded_at": "2026-08-31T19:00:40Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4007.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4007.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person harvests a cacao pod from a tree and opens it to reveal the wet beans inside. The video is shot in an outdoor plantation setting with fallen leaves on the ground.",
+      "description": "A person harvests a cacao pod from a tree and opens it to reveal the wet beans inside. The video is shot in an outdoor plantation setting with fallen leaves on the ground.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "cacao beans"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        1.013,
+        3.04,
+        5.066,
+        7.093,
+        9.119,
+        11.146,
+        13.172,
+        15.199,
+        17.225,
+        19.252,
+        21.279,
+        23.305
+      ],
+      "frame_times": [
+        1.013,
+        3.04,
+        5.066,
+        7.093,
+        9.119,
+        11.146,
+        13.172,
+        15.199,
+        17.225,
+        19.252,
+        21.279,
+        23.305
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T22:56:17Z"
     },
     {
       "file": "IMG_4011.MOV",
@@ -2404,7 +2652,9 @@
       "latitude": null,
       "longitude": null,
       "objects": [],
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4011.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4011.MOV",
+      "visual_attempts": 1,
+      "visual_error": "no usable duration ('')"
     },
     {
       "file": "IMG_4012.MOV",
@@ -2419,7 +2669,36 @@
       ],
       "yt_id": "CekmsZSo99Y",
       "uploaded_at": "2026-08-31T19:02:45Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4012.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4012.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people are seen harvesting and inspecting green citrus fruits in an outdoor grove. One person holds several harvested fruits while another points to a fruit still on the tree branch.",
+      "description": "A group of people are seen harvesting and inspecting green citrus fruits in an outdoor grove. One person holds several harvested fruits while another points to a fruit still on the tree branch.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "citrus fruit",
+        "trees",
+        "grove"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.771,
+        2.314,
+        3.857,
+        5.4,
+        6.943,
+        8.486,
+        10.029,
+        11.572,
+        13.115,
+        14.658,
+        16.201,
+        17.744
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T22:56:47Z"
     },
     {
       "file": "IMG_4013.MOV",
@@ -2436,7 +2715,42 @@
       ],
       "yt_id": "6q0ms4TwKTU",
       "uploaded_at": "2026-08-31T19:02:50Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4013.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4013.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video transitions from a wide shot of cattle grazing in a field to a medium shot of a woman holding a harvested yellow cacao pod in a garden.",
+      "description": "A handheld video transitions from a wide shot of cattle grazing in a field to a medium shot of a woman holding a harvested yellow cacao pod in a garden.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cattle",
+        "woman",
+        "cacao pod",
+        "trees",
+        "grass"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        10.744,
+        11.875,
+        13.006
+      ],
+      "frame_times": [
+        0.565,
+        1.696,
+        2.827,
+        3.958,
+        5.089,
+        6.22,
+        7.351,
+        8.482,
+        9.613,
+        10.744,
+        11.875,
+        13.006
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T22:57:10Z"
     },
     {
       "file": "IMG_4016.MOV",
@@ -2450,7 +2764,29 @@
       ],
       "yt_id": "TGZLWyLMQrw",
       "uploaded_at": "2026-09-09T07:56:31Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4016.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4016.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person picks a blade of grass from a large clump in an outdoor field while others stand nearby.",
+      "description": "A person picks a blade of grass from a large clump in an outdoor field while others stand nearby.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "grass",
+        "field"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T22:57:26Z"
     },
     {
       "file": "IMG_4018.MOV",
@@ -2464,7 +2800,28 @@
       ],
       "yt_id": "Lt8Nix-0Bew",
       "uploaded_at": "2026-08-31T19:02:54Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4018.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4018.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in glasses stands outdoors in front of tropical foliage, holding and smelling green leaves.",
+      "description": "A man in glasses stands outdoors in front of tropical foliage, holding and smelling green leaves.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "glasses",
+        "leaves",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T22:57:36Z"
     },
     {
       "file": "IMG_4019.MOV",
@@ -2479,7 +2836,31 @@
       ],
       "yt_id": "WczMUOuuwiQ",
       "uploaded_at": "2026-08-31T19:04:59Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4019.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4019.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in an orange polo shirt stands in a grassy field holding a green plastic bag and a flowering plant branch. The camera moves from a medium shot of the man to a close-up of the plant he is holding.",
+      "description": "A man in an orange polo shirt stands in a grassy field holding a green plastic bag and a flowering plant branch. The camera moves from a medium shot of the man to a close-up of the plant he is holding.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "plant",
+        "field",
+        "plastic bag"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T22:57:45Z"
     },
     {
       "file": "IMG_4020.MOV",
@@ -2493,7 +2874,31 @@
       ],
       "yt_id": "wPopzeR2jAE",
       "uploaded_at": "2026-08-31T19:05:04Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4020.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4020.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows a person's hand reaching toward green citrus fruits hanging from a tree branch in an outdoor setting.",
+      "description": "A handheld video shows a person's hand reaching toward green citrus fruits hanging from a tree branch in an outdoor setting.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "citrus tree",
+        "fruit",
+        "hand",
+        "leaves"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T22:57:54Z"
     },
     {
       "file": "IMG_4021.MOV",
@@ -2507,7 +2912,32 @@
       ],
       "yt_id": "X_S5mY4MOFA",
       "uploaded_at": "2026-08-31T19:05:09Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4021.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4021.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a rural outdoor setting featuring tall sugarcane plants, dry leaves on the ground, and a white truck in the distance.",
+      "description": "A handheld camera pans across a rural outdoor setting featuring tall sugarcane plants, dry leaves on the ground, and a white truck in the distance.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "sugarcane",
+        "dry leaves",
+        "truck",
+        "wooden building"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T22:58:10Z"
     },
     {
       "file": "IMG_4022.MOV",
@@ -2522,7 +2952,36 @@
       ],
       "yt_id": "ldGTqTBI3Cw",
       "uploaded_at": "2026-08-31T19:05:14Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4022.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4022.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man stands in a tropical garden holding small green fruits, gesturing toward a tall papaya tree laden with fruit and nearby banana plants.",
+      "description": "A man stands in a tropical garden holding small green fruits, gesturing toward a tall papaya tree laden with fruit and nearby banana plants.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "papaya tree",
+        "banana plant",
+        "fruit"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.17,
+        3.511,
+        5.852,
+        8.192,
+        10.533,
+        12.874,
+        15.215,
+        17.555,
+        19.896,
+        22.237,
+        24.577,
+        26.918
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T22:58:25Z"
     },
     {
       "file": "IMG_4023.MOV",
