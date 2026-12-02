@@ -1393,7 +1393,35 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:22:48Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2181.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2181.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a large pile of harvested cacao pods of various colors and conditions on the ground.",
+      "description": "A handheld camera pans across a large pile of harvested cacao pods of various colors and conditions on the ground.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao pods",
+        "leaves",
+        "ground"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T17:21:54Z"
     },
     {
       "file": "IMG_2182.MOV",
@@ -1412,7 +1440,39 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:22:52Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2182.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2182.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in sunglasses stands in a cacao grove before the camera follows another man walking down a leaf-strewn path.",
+      "description": "A man in sunglasses stands in a cacao grove before the camera follows another man walking down a leaf-strewn path.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao tree",
+        "path",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        6.5,
+        7.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T17:22:12Z"
     },
     {
       "file": "IMG_2183.MOV",
@@ -1431,7 +1491,42 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:22:56Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2183.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2183.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk along a muddy path through a cacao plantation with mature trees overhead. The camera follows them from behind as they navigate the wet terrain.",
+      "description": "Two men walk along a muddy path through a cacao plantation with mature trees overhead. The camera follows them from behind as they navigate the wet terrain.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "muddy path",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T17:22:25Z"
     },
     {
       "file": "IMG_2184.MOV",
@@ -1450,7 +1545,36 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:23:00Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2184.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2184.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a green shirt and sunglasses walks through a cacao plantation with an older man in a hat who is gesturing and speaking. The video captures the lush environment of the farm, including cacao trees and large tropical canopy trees.",
+      "description": "A man in a green shirt and sunglasses walks through a cacao plantation with an older man in a hat who is gesturing and speaking. The video captures the lush environment of the farm, including cacao trees and large tropical canopy trees.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "plantation",
+        "forest"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.754,
+        5.263,
+        8.771,
+        12.279,
+        15.787,
+        19.296,
+        22.804,
+        26.312,
+        29.821,
+        33.329,
+        36.837,
+        40.346
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T17:22:44Z"
     },
     {
       "file": "IMG_2185.MOV",
@@ -1469,7 +1593,42 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:23:04Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2185.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2185.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures chickens roaming through a cacao plantation with large trees and leaf-littered ground.",
+      "description": "A handheld video captures chickens roaming through a cacao plantation with large trees and leaf-littered ground.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "chicken",
+        "rooster",
+        "cacao tree",
+        "leaves"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T17:22:59Z"
     },
     {
       "file": "IMG_2186.MOV",
@@ -1488,7 +1647,35 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:23:08Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2186.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2186.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk through a dense tropical forest or cacao plantation with lush green foliage and leaf litter on the ground.",
+      "description": "Two men walk through a dense tropical forest or cacao plantation with lush green foliage and leaf litter on the ground.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "trees",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.654,
+        1.962,
+        3.271,
+        4.579,
+        5.888,
+        7.196,
+        8.504,
+        9.812,
+        11.121,
+        12.429,
+        13.738,
+        15.046
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T17:23:16Z"
     },
     {
       "file": "IMG_2187.MOV",
@@ -1507,7 +1694,28 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:23:13Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2187.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2187.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk through a muddy, densely vegetated cacao plantation. The camera follows them from behind as they navigate the wet terrain under a canopy of large leaves.",
+      "description": "Two men walk through a muddy, densely vegetated cacao plantation. The camera follows them from behind as they navigate the wet terrain under a canopy of large leaves.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "mud",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T17:23:26Z"
     },
     {
       "file": "IMG_2188.MOV",
@@ -1526,7 +1734,50 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:23:17Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2188.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2188.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man walks through a cacao plantation with two workers, pointing out ripe and unripe cacao pods growing directly on the tree trunks.",
+      "description": "A man walks through a cacao plantation with two workers, pointing out ripe and unripe cacao pods growing directly on the tree trunks.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "worker",
+        "cacao tree",
+        "cacao pod"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.729,
+        2.188,
+        3.646,
+        5.104,
+        6.562,
+        8.021,
+        9.479,
+        10.938,
+        12.396,
+        13.854,
+        15.312,
+        16.771
+      ],
+      "frame_times": [
+        0.729,
+        2.188,
+        3.646,
+        5.104,
+        6.562,
+        8.021,
+        9.479,
+        10.938,
+        12.396,
+        13.854,
+        15.312,
+        16.771
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T17:23:49Z"
     },
     {
       "file": "IMG_2189.MOV",
@@ -1545,7 +1796,42 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:23:21Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2189.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2189.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a cacao plantation points toward ripe yellow cacao pods hanging from a tree branch. The camera moves in for a closer look at the pods as the man moves out of the frame.",
+      "description": "A man in a cacao plantation points toward ripe yellow cacao pods hanging from a tree branch. The camera moves in for a closer look at the pods as the man moves out of the frame.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao pods",
+        "cacao trees",
+        "plantation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T17:24:00Z"
     },
     {
       "file": "IMG_2190.MOV",
@@ -1564,7 +1850,35 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:23:25Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2190.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2190.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing sunglasses and a t-shirt stands in a cacao grove with pods hanging from the trees behind him. He gestures with his hand while speaking to the camera.",
+      "description": "A man wearing sunglasses and a t-shirt stands in a cacao grove with pods hanging from the trees behind him. He gestures with his hand while speaking to the camera.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao trees",
+        "cacao pods"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T17:24:41Z"
     },
     {
       "file": "IMG_2191.HEIC",
@@ -1631,7 +1945,43 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:23:28Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2194.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2194.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing a Barry Callebaut hat walks through a cacao plantation, followed by a shot of another man in sunglasses standing among cacao trees.",
+      "description": "A man wearing a Barry Callebaut hat walks through a cacao plantation, followed by a shot of another man in sunglasses standing among cacao trees.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao trees",
+        "cacao pods",
+        "hat",
+        "sunglasses"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T17:25:06Z"
     },
     {
       "file": "IMG_2195.MOV",
@@ -1650,7 +2000,38 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:23:32Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2195.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2195.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera moves closer to a cluster of yellow and brown cacao pods hanging from a moss-covered tree branch in a plantation.",
+      "description": "A handheld camera moves closer to a cluster of yellow and brown cacao pods hanging from a moss-covered tree branch in a plantation.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao tree",
+        "cacao pod",
+        "moss",
+        "leaves"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T17:25:31Z"
     },
     {
       "file": "IMG_2199.MOV",
@@ -1669,7 +2050,40 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:23:35Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2199.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2199.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people are walking through a dense cacao plantation, crossing a small stream on the forest floor.",
+      "description": "A group of people are walking through a dense cacao plantation, crossing a small stream on the forest floor.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "forest floor",
+        "stream"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T17:25:44Z"
     },
     {
       "file": "IMG_2200.MOV",
@@ -1688,7 +2102,51 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:23:39Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2200.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2200.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Workers in a cacao grove are harvesting and opening ripe cacao pods to extract the wet beans into plastic crates. They use machetes to split the yellow and orange pods while sitting on the ground surrounded by discarded husks.",
+      "description": "Workers in a cacao grove are harvesting and opening ripe cacao pods to extract the wet beans into plastic crates. They use machetes to split the yellow and orange pods while sitting on the ground surrounded by discarded husks.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao pod",
+        "machete",
+        "plastic crate",
+        "cacao grove"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.917,
+        2.75,
+        4.583,
+        6.417,
+        8.25,
+        10.083,
+        11.917,
+        13.75,
+        15.583,
+        17.417,
+        19.25,
+        21.083
+      ],
+      "frame_times": [
+        0.917,
+        2.75,
+        4.583,
+        6.417,
+        8.25,
+        10.083,
+        11.917,
+        13.75,
+        15.583,
+        17.417,
+        19.25,
+        21.083
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T17:26:02Z"
     },
     {
       "file": "IMG_2201.MOV",
@@ -1707,7 +2165,52 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:23:43Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2201.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2201.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Workers in a cacao plantation are shown harvesting and processing cacao pods, including opening them with machetes and collecting wet beans into crates.",
+      "description": "Workers in a cacao plantation are shown harvesting and processing cacao pods, including opening them with machetes and collecting wet beans into crates.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao pod",
+        "cacao bean",
+        "machete",
+        "plastic crate",
+        "jute sack"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        1.392,
+        4.175,
+        6.958,
+        9.742,
+        12.525,
+        15.308,
+        18.092,
+        20.875,
+        23.658,
+        26.442,
+        29.225,
+        32.008
+      ],
+      "frame_times": [
+        1.392,
+        4.175,
+        6.958,
+        9.742,
+        12.525,
+        15.308,
+        18.092,
+        20.875,
+        23.658,
+        26.442,
+        29.225,
+        32.008
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T17:26:20Z"
     },
     {
       "file": "IMG_2202.MOV",
@@ -1726,7 +2229,36 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:23:47Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2202.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2202.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A donkey stands in a lush cacao plantation, equipped with a large woven basket for transporting harvested pods. The camera pans from the donkey's head along its body to show the basket and the surrounding forest environment.",
+      "description": "A donkey stands in a lush cacao plantation, equipped with a large woven basket for transporting harvested pods. The camera pans from the donkey's head along its body to show the basket and the surrounding forest environment.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "donkey",
+        "woven basket",
+        "cacao trees",
+        "forest floor"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.7,
+        2.1,
+        3.5,
+        4.9,
+        6.3,
+        7.7,
+        9.1,
+        10.5,
+        11.9,
+        13.3,
+        14.7,
+        16.1
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T17:26:42Z"
     },
     {
       "file": "IMG_2203.MOV",
