@@ -572,7 +572,36 @@
       "status": "PUBLISHED",
       "duration_s": 38.0,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8305.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8305.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera moves through a forest floor towards a small sheltered water source or well. The footage is shaky and shows a person walking near a rustic wooden structure with a plastic roof.",
+      "description": "A handheld camera moves through a forest floor towards a small sheltered water source or well. The footage is shaky and shows a person walking near a rustic wooden structure with a plastic roof.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "forest floor",
+        "wooden structure",
+        "water source",
+        "person"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.583,
+        4.75,
+        7.917,
+        11.083,
+        14.25,
+        17.417,
+        20.583,
+        23.75,
+        26.917,
+        30.083,
+        33.25,
+        36.417
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T03:13:48Z"
     },
     {
       "file": "IMG_8306.MOV",
@@ -590,7 +619,33 @@
       "status": "PUBLISHED",
       "duration_s": 9.0,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8306.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8306.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person holds up a colorful bird feather in a forest setting while another person in a utility vest stands nearby.",
+      "description": "A person holds up a colorful bird feather in a forest setting while another person in a utility vest stands nearby.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "feather",
+        "forest",
+        "utility vest"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T03:14:05Z"
     },
     {
       "file": "IMG_8307.MOV",
@@ -608,7 +663,36 @@
       "status": "PUBLISHED",
       "duration_s": 25.2,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8307.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8307.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person walks through a dense forest or plantation, passing a small wooden structure and encountering a dog resting on the leaf-covered ground.",
+      "description": "A person walks through a dense forest or plantation, passing a small wooden structure and encountering a dog resting on the leaf-covered ground.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "dog",
+        "forest",
+        "wooden structure"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.05,
+        3.15,
+        5.25,
+        7.35,
+        9.45,
+        11.55,
+        13.65,
+        15.75,
+        17.85,
+        19.95,
+        22.05,
+        24.15
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T03:14:24Z"
     },
     {
       "file": "IMG_8308.MOV",
@@ -626,7 +710,35 @@
       "status": "PUBLISHED",
       "duration_s": 11.3,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8308.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8308.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a walk through a cacao plantation, showing the dense canopy and tall shade trees. Two people are seen walking along a leaf-littered path through the grove.",
+      "description": "A handheld video captures a walk through a cacao plantation, showing the dense canopy and tall shade trees. Two people are seen walking along a leaf-littered path through the grove.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "shade tree",
+        "forest floor"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T03:14:41Z"
     },
     {
       "file": "IMG_8311.MOV",
@@ -644,7 +756,34 @@
       "status": "PUBLISHED",
       "duration_s": 10.5,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8311.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8311.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video follows two men and a dog walking through a cacao plantation under a canopy of tall trees. The camera pans from the lush green cacao trees up to the sky and then back down to the men as they stop to talk.",
+      "description": "A handheld video follows two men and a dog walking through a cacao plantation under a canopy of tall trees. The camera pans from the lush green cacao trees up to the sky and then back down to the men as they stop to talk.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "dog",
+        "cacao tree",
+        "forest"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T03:14:55Z"
     },
     {
       "file": "IMG_8312.MOV",
@@ -662,7 +801,34 @@
       "status": "PUBLISHED",
       "duration_s": 9.8,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8312.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8312.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans up a tall tree trunk with lichen patches toward the forest canopy before showing two men standing on a wooded hillside.",
+      "description": "A handheld camera pans up a tall tree trunk with lichen patches toward the forest canopy before showing two men standing on a wooded hillside.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "tree",
+        "forest",
+        "canopy",
+        "person"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T03:15:10Z"
     },
     {
       "file": "IMG_8313.MOV",
@@ -680,7 +846,35 @@
       "status": "PUBLISHED",
       "duration_s": 10.6,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8313.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8313.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a walk through a cacao plantation, showing various trees and people in the field.",
+      "description": "A handheld video captures a walk through a cacao plantation, showing various trees and people in the field.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "dog",
+        "forest"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T03:15:27Z"
     },
     {
       "file": "IMG_8314.MOV",
@@ -698,7 +892,42 @@
       "status": "PUBLISHED",
       "duration_s": 31.1,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8314.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8314.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans through a lush tropical cacao plantation, showing various trees and eventually revealing a worker and a dog.",
+      "description": "A handheld camera pans through a lush tropical cacao plantation, showing various trees and eventually revealing a worker and a dog.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao trees",
+        "forest",
+        "person",
+        "dog"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        1.296,
+        3.888,
+        14.254,
+        16.846
+      ],
+      "frame_times": [
+        1.296,
+        3.888,
+        6.479,
+        9.071,
+        11.663,
+        14.254,
+        16.846,
+        19.438,
+        22.029,
+        24.621,
+        27.213,
+        29.804
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T03:15:45Z"
     },
     {
       "file": "IMG_8316.MOV",
@@ -716,7 +945,9 @@
       "status": "PUBLISHED",
       "duration_s": null,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8316.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8316.MOV",
+      "visual_attempts": 1,
+      "visual_error": "no usable duration (None)"
     },
     {
       "file": "IMG_8317.MOV",
@@ -734,7 +965,36 @@
       "status": "PUBLISHED",
       "duration_s": 24.8,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8317.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8317.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk through a dense tropical forest or plantation, with one man eventually turning to face the camera and gesturing while speaking.",
+      "description": "Two men walk through a dense tropical forest or plantation, with one man eventually turning to face the camera and gesturing while speaking.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "forest",
+        "plantation",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.033,
+        3.1,
+        5.167,
+        7.233,
+        9.3,
+        11.367,
+        13.433,
+        15.5,
+        17.567,
+        19.633,
+        21.7,
+        23.767
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T03:16:02Z"
     },
     {
       "file": "IMG_8320.MOV",
@@ -752,7 +1012,37 @@
       "status": "PUBLISHED",
       "duration_s": 29.1,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8320.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8320.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a utility vest stands in a lush tropical forest, gesturing with his arms while another man in a branded t-shirt speaks to the camera.",
+      "description": "A man in a utility vest stands in a lush tropical forest, gesturing with his arms while another man in a branded t-shirt speaks to the camera.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "forest",
+        "trees",
+        "utility vest",
+        "t-shirt"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.213,
+        3.638,
+        6.063,
+        8.488,
+        10.913,
+        13.338,
+        15.763,
+        18.188,
+        20.613,
+        23.038,
+        25.463,
+        27.888
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T03:16:18Z"
     },
     {
       "file": "IMG_8322.MOV",
@@ -770,7 +1060,46 @@
       "status": "PUBLISHED",
       "duration_s": 12.9,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8322.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8322.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person points to a yellow cacao pod on a tree before the camera pans across a cacao plantation showing various trees with pods.",
+      "description": "A person points to a yellow cacao pod on a tree before the camera pans across a cacao plantation showing various trees with pods.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao_pod",
+        "tree",
+        "person",
+        "hand"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.537,
+        1.612,
+        2.688,
+        4.837,
+        5.912,
+        6.987,
+        8.062,
+        9.137
+      ],
+      "frame_times": [
+        0.537,
+        1.612,
+        2.688,
+        3.762,
+        4.837,
+        5.912,
+        6.987,
+        8.062,
+        9.137,
+        10.213,
+        11.287,
+        12.362
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T03:16:36Z"
     },
     {
       "file": "IMG_8323.MOV",
@@ -788,7 +1117,50 @@
       "status": "PUBLISHED",
       "duration_s": 38.0,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8323.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8323.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a tan vest stands in a cacao grove, holding a yellow cacao pod which he opens to reveal the wet beans inside. He then shows the white pulp-covered beans to the camera and tastes one.",
+      "description": "A man in a tan vest stands in a cacao grove, holding a yellow cacao pod which he opens to reveal the wet beans inside. He then shows the white pulp-covered beans to the camera and tastes one.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao pod",
+        "cacao beans",
+        "cacao tree"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        1.583,
+        4.75,
+        7.917,
+        11.083,
+        14.25,
+        17.417,
+        20.583,
+        23.75,
+        26.917,
+        30.083,
+        33.25,
+        36.417
+      ],
+      "frame_times": [
+        1.583,
+        4.75,
+        7.917,
+        11.083,
+        14.25,
+        17.417,
+        20.583,
+        23.75,
+        26.917,
+        30.083,
+        33.25,
+        36.417
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T03:16:55Z"
     },
     {
       "file": "IMG_8324.MOV",
@@ -806,7 +1178,28 @@
       "status": "PUBLISHED",
       "duration_s": 4.1,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8324.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8324.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across the forest floor, showing dry leaves, soil, and small green plants at the base of a tree.",
+      "description": "A handheld camera pans across the forest floor, showing dry leaves, soil, and small green plants at the base of a tree.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "soil",
+        "dry leaves",
+        "plants",
+        "tree trunk"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T03:17:01Z"
     },
     {
       "file": "IMG_8326.MOV",
@@ -824,7 +1217,36 @@
       "status": "PUBLISHED",
       "duration_s": 13.9,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8326.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8326.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in an outdoor setting is seen sliding a large, translucent roof panel over a wooden drying platform. The platform is empty, and the man moves from the side to the front as he secures the structure.",
+      "description": "A man in an outdoor setting is seen sliding a large, translucent roof panel over a wooden drying platform. The platform is empty, and the man moves from the side to the front as he secures the structure.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "drying_bed",
+        "roof_panel",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.579,
+        1.738,
+        2.896,
+        4.054,
+        5.213,
+        6.371,
+        7.529,
+        8.688,
+        9.846,
+        11.004,
+        12.163,
+        13.321
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T03:17:18Z"
     },
     {
       "file": "IMG_8333.MOV",
@@ -842,7 +1264,30 @@
       "status": "PUBLISHED",
       "duration_s": 4.0,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8333.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8333.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera moves from a rustic outdoor kitchen area toward an open doorway leading into a simple indoor room with a stove.",
+      "description": "A handheld camera moves from a rustic outdoor kitchen area toward an open doorway leading into a simple indoor room with a stove.",
+      "visual_framing": "medium",
+      "visual_setting": "mixed",
+      "visual_subjects": [
+        "kitchen",
+        "stove",
+        "table",
+        "chair",
+        "doorway",
+        "bags"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T03:17:27Z"
     },
     {
       "file": "IMG_8335.MOV",
