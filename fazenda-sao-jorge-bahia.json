@@ -48,7 +48,7 @@
       "status": "PUBLISHED",
       "source_zip": "sao_jorge_fazenda_complete.zip",
       "title": "Fazenda São Jorge — IMG_1614 (cacao)",
-      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.65340,-39.39230. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Itajuípe, Bahia",
+      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.65340,-39.39230. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Itajuípe, Bahia\n\nA vehicle drives along a dirt road through a lush tropical landscape with dense green vegetation and trees.",
       "tags": [
         "cacao",
         "agroverse",
@@ -56,7 +56,36 @@
         "itajuibe"
       ],
       "vtt": "IMG_1614.mp4.en.vtt",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1614.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1614.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A vehicle drives along a dirt road through a lush tropical landscape with dense green vegetation and trees.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "dirt road",
+        "trees",
+        "vegetation",
+        "car dashboard",
+        "windshield"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.929,
+        2.788,
+        4.646,
+        6.504,
+        8.363,
+        10.221,
+        12.079,
+        13.938,
+        15.796,
+        17.654,
+        19.512,
+        21.371
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T04:19:23Z"
     },
     {
       "file": "IMG_1616.HEIC",
@@ -92,7 +121,7 @@
       "uploaded_at": "2026-09-07T11:04:32.057329+00:00",
       "source_zip": "sao_jorge_fazenda_complete.zip",
       "title": "Fazenda São Jorge — IMG_1617 (cacao)",
-      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62950,-39.40240. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nAlright, yeah opening nice and it might not over there yeah she was outside",
+      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62950,-39.40240. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nAlright, yeah opening nice and it might not over there yeah she was outside\n\nA man opens a gate at Fazenda São Jorge, and the camera pans to show a woman inside a silver car.",
       "tags": [
         "cacao",
         "agroverse",
@@ -102,7 +131,37 @@
       "vtt": "IMG_1617.mp4.en.vtt",
       "place_name": "Ilhéus",
       "transcription_source": "sidecar",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1617.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1617.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man opens a gate at Fazenda São Jorge, and the camera pans to show a woman inside a silver car.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "car",
+        "gate",
+        "farmhouse",
+        "sign"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.633,
+        1.9,
+        3.167,
+        4.433,
+        5.7,
+        6.967,
+        8.233,
+        9.5,
+        10.767,
+        12.033,
+        13.3,
+        14.567
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T04:19:40Z"
     },
     {
       "file": "IMG_1618.HEIC",
@@ -170,7 +229,7 @@
       "uploaded_at": "2026-09-07T11:04:32.057329+00:00",
       "source_zip": "sao_jorge_fazenda_complete.zip",
       "title": "Fazenda São Jorge — IMG_1622 (cacao)",
-      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62920,-39.40230. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia",
+      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62920,-39.40230. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nA man and a woman walk away from the camera across a grassy area toward a farm entrance gate. The woman wears a hairnet and a shirt with a logo, while the man wears rubber boots.",
       "tags": [
         "cacao",
         "agroverse",
@@ -179,7 +238,32 @@
       ],
       "vtt": "IMG_1622.mp4.en.vtt",
       "place_name": "Ilhéus",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1622.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1622.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man and a woman walk away from the camera across a grassy area toward a farm entrance gate. The woman wears a hairnet and a shirt with a logo, while the man wears rubber boots.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "farm entrance",
+        "gate",
+        "trees",
+        "grass"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T04:19:50Z"
     },
     {
       "file": "IMG_1623.MOV",
@@ -199,7 +283,7 @@
       "uploaded_at": "2026-09-07T11:04:32.057329+00:00",
       "source_zip": "sao_jorge_fazenda_complete.zip",
       "title": "Fazenda São Jorge — IMG_1623 (cacao)",
-      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62950,-39.40250. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nIt's really good. It's really good. It's cool. I can't see it. It's cool. It's cool. Yes. It's cool. It's CCM 61.",
+      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62950,-39.40250. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nIt's really good. It's really good. It's cool. I can't see it. It's cool. It's cool. Yes. It's cool. It's CCM 61.\n\nA group of people walk through a cacao plantation with mature trees bearing pods. A man in a black shirt gestures and speaks while walking through the grove.",
       "tags": [
         "cacao",
         "agroverse",
@@ -209,7 +293,49 @@
       "vtt": "IMG_1623.mp4.en.vtt",
       "place_name": "Ilhéus",
       "transcription_source": "sidecar",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1623.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1623.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people walk through a cacao plantation with mature trees bearing pods. A man in a black shirt gestures and speaks while walking through the grove.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "grass",
+        "fence"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.758,
+        2.275,
+        3.792,
+        5.308,
+        6.825,
+        9.858,
+        11.375,
+        12.892,
+        14.408,
+        15.925,
+        17.442
+      ],
+      "frame_times": [
+        0.758,
+        2.275,
+        3.792,
+        5.308,
+        6.825,
+        8.342,
+        9.858,
+        11.375,
+        12.892,
+        14.408,
+        15.925,
+        17.442
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T04:20:07Z"
     },
     {
       "file": "IMG_1624.MOV",
@@ -229,7 +355,7 @@
       "uploaded_at": "2026-09-07T11:04:32.057329+00:00",
       "source_zip": "sao_jorge_fazenda_complete.zip",
       "title": "Fazenda São Jorge — IMG_1624 (cacao)",
-      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62960,-39.40250. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nCicero. Cicero. CCN 51. CCN 51. Okay. Got it. Oh. So this breeder all from Ecuador, huh? Yes. This type. I see. And they're using for ceremonial great cacao. Got it. This is a cacao cacao system, right? It's a cacao system. Okay. The cacao system. It's a cacao plant. It's a cacao plant. It's a cacao plant. It's a plant. It's a plant. It's a plant. It's a plant. It's like you can do toe trees, and cacao and the plants. I see. It's like the shades are providing. Yeah, toe tree trees. I see. In the shade tree. Yeah.",
+      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62960,-39.40250. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nCicero. Cicero. CCN 51. CCN 51. Okay. Got it. Oh. So this breeder all from Ecuador, huh? Yes. This type. I see. And they're using for ceremonial great cacao. Got it. This is a cacao cacao system, right? It's a cacao system. Okay. The cacao system. It's a cacao plant. It's a cacao plant. It's a cacao plant. It's a plant. It's a plant. It's a plant. It's a plant. It's like you can do toe trees, and cacao and the plants. I see. It's like the shades are providing. Yeah, toe tree trees. I see. In the shade tree. Yeah.\n\nA man and a woman walk through a cacao farm and stop to talk among the trees. The camera follows them as they navigate the grove filled with cacao pods.",
       "tags": [
         "cacao",
         "agroverse",
@@ -239,7 +365,49 @@
       "vtt": "IMG_1624.mp4.en.vtt",
       "place_name": "Ilhéus",
       "transcription_source": "sidecar",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1624.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1624.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man and a woman walk through a cacao farm and stop to talk among the trees. The camera follows them as they navigate the grove filled with cacao pods.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "cacao trees",
+        "cacao pods"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        1.583,
+        4.75,
+        7.917,
+        11.083,
+        14.25,
+        17.417,
+        20.583,
+        23.75,
+        26.917,
+        30.083,
+        33.25,
+        36.417
+      ],
+      "frame_times": [
+        1.583,
+        4.75,
+        7.917,
+        11.083,
+        14.25,
+        17.417,
+        20.583,
+        23.75,
+        26.917,
+        30.083,
+        33.25,
+        36.417
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T04:20:26Z"
     },
     {
       "file": "IMG_1625.MOV",
@@ -259,7 +427,7 @@
       "uploaded_at": "2026-09-07T11:04:32.057329+00:00",
       "source_zip": "sao_jorge_fazenda_complete.zip",
       "title": "Fazenda São Jorge — IMG_1625 (cacao)",
-      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62980,-39.40250. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nAnd these are the types of plantations that are used to grow with seed. That's the healthy ones. And the disease and the... Wow, it's like so many disease and only so little health. Not only the disease but it doesn't make for a well. I see. Wow, the production volume is like... I see, wow, it's like... This is the coconut coconut that we don't use to chocolate. I see.",
+      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62980,-39.40250. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nAnd these are the types of plantations that are used to grow with seed. That's the healthy ones. And the disease and the... Wow, it's like so many disease and only so little health. Not only the disease but it doesn't make for a well. I see. Wow, the production volume is like... I see, wow, it's like... This is the coconut coconut that we don't use to chocolate. I see.\n\nA woman in a hairnet and a man holding a phone stand in a cacao grove near piles of harvested whole pods and empty husks.",
       "tags": [
         "cacao",
         "agroverse",
@@ -269,7 +437,49 @@
       "vtt": "IMG_1625.mp4.en.vtt",
       "place_name": "Ilhéus",
       "transcription_source": "sidecar",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1625.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1625.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A woman in a hairnet and a man holding a phone stand in a cacao grove near piles of harvested whole pods and empty husks.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao pods",
+        "cacao husks",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        1.221,
+        3.663,
+        6.104,
+        8.546,
+        10.988,
+        13.429,
+        15.871,
+        18.312,
+        20.754,
+        23.196,
+        25.638,
+        28.079
+      ],
+      "frame_times": [
+        1.221,
+        3.663,
+        6.104,
+        8.546,
+        10.988,
+        13.429,
+        15.871,
+        18.312,
+        20.754,
+        23.196,
+        25.638,
+        28.079
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T04:20:43Z"
     },
     {
       "file": "IMG_1626.HEIC",
@@ -337,7 +547,7 @@
       "uploaded_at": "2026-09-07T11:04:32.057329+00:00",
       "source_zip": "sao_jorge_fazenda_complete.zip",
       "title": "Fazenda São Jorge — IMG_1630 (cacao)",
-      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62980,-39.40250. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nSo leave them in the sun for five days and under the sun and the concentration of sugar goes up and then after that she processes it. Make easier the fermentation process. I see, got it. Oh wow. I see. Okay.",
+      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62980,-39.40250. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nSo leave them in the sun for five days and under the sun and the concentration of sugar goes up and then after that she processes it. Make easier the fermentation process. I see, got it. Oh wow. I see. Okay.\n\nA man and a woman stand in a cacao grove next to piles of harvested whole cacao pods and discarded pod husks. The man gestures and speaks while the woman listens and eventually walks away into the trees.",
       "tags": [
         "cacao",
         "agroverse",
@@ -347,7 +557,50 @@
       "vtt": "IMG_1630.mp4.en.vtt",
       "place_name": "Ilhéus",
       "transcription_source": "sidecar",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1630.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1630.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man and a woman stand in a cacao grove next to piles of harvested whole cacao pods and discarded pod husks. The man gestures and speaks while the woman listens and eventually walks away into the trees.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "cacao pods",
+        "cacao husks",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        1.008,
+        3.025,
+        5.042,
+        7.058,
+        9.075,
+        11.092,
+        13.108,
+        15.125,
+        17.142,
+        19.158,
+        21.175,
+        23.192
+      ],
+      "frame_times": [
+        1.008,
+        3.025,
+        5.042,
+        7.058,
+        9.075,
+        11.092,
+        13.108,
+        15.125,
+        17.142,
+        19.158,
+        21.175,
+        23.192
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T04:21:01Z"
     },
     {
       "file": "IMG_1631.MOV",
@@ -367,7 +620,7 @@
       "uploaded_at": "2026-09-07T11:04:32.057329+00:00",
       "source_zip": "sao_jorge_fazenda_complete.zip",
       "title": "Fazenda São Jorge — IMG_1631 (cacao)",
-      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62990,-39.40270. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nIt's a notification that you in US, it doesn't accept. They don't? No, because it's a... I forgot the name, exactly. N.O.P? No, no. It's certified in Serpivizing by other communities. It's a mutual certification. Yes, exactly. But it's not accepted by the US because... It's okay in Brazil, but to export it, it doesn't accept. No, I see. I see. Got it. I see. It was like starting the certification, like a portata as well. It was like a different one. I'll use CCN to feed on. Look at this. Yes. Yeah. Oh! Where did it come from? Came for the ride, huh? Yeah. Okay, okay.",
+      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62990,-39.40270. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nIt's a notification that you in US, it doesn't accept. They don't? No, because it's a... I forgot the name, exactly. N.O.P? No, no. It's certified in Serpivizing by other communities. It's a mutual certification. Yes, exactly. But it's not accepted by the US because... It's okay in Brazil, but to export it, it doesn't accept. No, I see. I see. Got it. I see. It was like starting the certification, like a portata as well. It was like a different one. I'll use CCN to feed on. Look at this. Yes. Yeah. Oh! Where did it come from? Came for the ride, huh? Yeah. Okay, okay.\n\nA man and a woman walk through a cacao plantation where purple pods are growing on the trees. The man gestures and speaks toward the camera while navigating the leaf-covered ground.",
       "tags": [
         "cacao",
         "agroverse",
@@ -377,7 +630,47 @@
       "vtt": "IMG_1631.mp4.en.vtt",
       "place_name": "Ilhéus",
       "transcription_source": "sidecar",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1631.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1631.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man and a woman walk through a cacao plantation where purple pods are growing on the trees. The man gestures and speaks toward the camera while navigating the leaf-covered ground.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "cacao trees",
+        "cacao pods"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        2.125,
+        6.375,
+        10.625,
+        14.875,
+        19.125,
+        23.375,
+        27.625,
+        31.875,
+        36.125,
+        44.625
+      ],
+      "frame_times": [
+        2.125,
+        6.375,
+        10.625,
+        14.875,
+        19.125,
+        23.375,
+        27.625,
+        31.875,
+        36.125,
+        40.375,
+        44.625,
+        48.875
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T04:21:19Z"
     },
     {
       "file": "IMG_1632.HEIC",
@@ -477,7 +770,7 @@
       "uploaded_at": "2026-09-07T11:04:32.057329+00:00",
       "source_zip": "sao_jorge_fazenda_complete.zip",
       "title": "Fazenda São Jorge — IMG_1638 (cacao)",
-      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62990,-39.40260. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nLatia, what are you going to do? Tell me. I'm trying to eat this. It's so green, it's so green. Yeah. How is it? It's really different from this one for example. Yeah, this one is really milky. Yeah. It's really different. It's more soft. Look at this. Look at this side. Yeah, yeah, yeah. Yeah, the street. So you chew the whole thing? Yeah.",
+      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62990,-39.40260. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nLatia, what are you going to do? Tell me. I'm trying to eat this. It's so green, it's so green. Yeah. How is it? It's really different from this one for example. Yeah, this one is really milky. Yeah. It's really different. It's more soft. Look at this. Look at this side. Yeah, yeah, yeah. Yeah, the street. So you chew the whole thing? Yeah.\n\nA group of people in an outdoor setting are opening and examining fresh cacao pods, showing the wet beans inside. One person holds up a single bean that has been bitten or cut to reveal the purple interior.",
       "tags": [
         "cacao",
         "agroverse",
@@ -487,7 +780,48 @@
       "vtt": "IMG_1638.mp4.en.vtt",
       "place_name": "Ilhéus",
       "transcription_source": "sidecar",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1638.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1638.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people in an outdoor setting are opening and examining fresh cacao pods, showing the wet beans inside. One person holds up a single bean that has been bitten or cut to reveal the purple interior.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao pod",
+        "wet beans"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.958,
+        2.875,
+        4.792,
+        6.708,
+        8.625,
+        10.542,
+        12.458,
+        14.375,
+        16.292,
+        18.208,
+        20.125,
+        22.042
+      ],
+      "frame_times": [
+        0.958,
+        2.875,
+        4.792,
+        6.708,
+        8.625,
+        10.542,
+        12.458,
+        14.375,
+        16.292,
+        18.208,
+        20.125,
+        22.042
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T04:21:37Z"
     },
     {
       "file": "IMG_1639.HEIC",
@@ -539,7 +873,7 @@
       "uploaded_at": "2026-09-07T11:04:32.057329+00:00",
       "source_zip": "sao_jorge_fazenda_complete.zip",
       "title": "Fazenda São Jorge — IMG_1641 (cacao)",
-      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62930,-39.40240. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia",
+      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62930,-39.40240. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nThree people stand in a grassy outdoor area near a yellow building, holding and eating from open cacao pods.",
       "tags": [
         "cacao",
         "agroverse",
@@ -548,7 +882,48 @@
       ],
       "vtt": "IMG_1641.mp4.en.vtt",
       "place_name": "Ilhéus",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1641.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1641.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Three people stand in a grassy outdoor area near a yellow building, holding and eating from open cacao pods.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_pod",
+        "trees",
+        "building",
+        "fence"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T04:21:51Z"
     },
     {
       "file": "IMG_1642.MOV",
@@ -568,7 +943,7 @@
       "uploaded_at": "2026-09-07T11:04:32.057329+00:00",
       "source_zip": "sao_jorge_fazenda_complete.zip",
       "title": "Fazenda São Jorge — IMG_1642 (cacao)",
-      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62900,-39.40260. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nYes, this is the last one of the gardens of this city! This is the last one!",
+      "description": "Cacao farm visit, Fazenda São Jorge (Matheus & Mailan), Itajuípe, Bahia, Brazil. GPS -14.62900,-39.40260. Source: 2023-06-06 farm visit. [Auto-uploaded via farm-media daemon]\n\n📍 Ilhéus, Bahia\n\nYes, this is the last one of the gardens of this city! This is the last one!\n\nA group of people are standing outdoors near a building, holding and discussing a cacao pod and its contents. One man points toward the distance while others observe the fruit.",
       "tags": [
         "cacao",
         "agroverse",
@@ -578,7 +953,45 @@
       "vtt": "IMG_1642.mp4.en.vtt",
       "place_name": "Ilhéus",
       "transcription_source": "sidecar",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1642.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-sao-jorge-bahia/IMG_1642.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people are standing outdoors near a building, holding and discussing a cacao pod and its contents. One man points toward the distance while others observe the fruit.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "cacao pod",
+        "cacao beans"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        4.604,
+        6.446,
+        8.288,
+        10.129,
+        11.971,
+        13.812,
+        19.338,
+        21.179
+      ],
+      "frame_times": [
+        0.921,
+        2.763,
+        4.604,
+        6.446,
+        8.288,
+        10.129,
+        11.971,
+        13.812,
+        15.654,
+        17.496,
+        19.338,
+        21.179
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T04:22:09Z"
     },
     {
       "file": "IMG_1643.MOV",
