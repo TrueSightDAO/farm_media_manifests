@@ -43,7 +43,9 @@
       "privacy": "public",
       "transcription_status": "done",
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_error": "ambiguous: 3 local copies of 'IMG_7654.mp4'",
+      "visual_status": "unindexable"
     },
     {
       "file": "IMG_7833.mp4",
@@ -57,7 +59,7 @@
       "longitude": null,
       "yt_id": "HLlM8mcoqaU",
       "title": "Post-Harvest Bean Sorting in Para, Brazil",
-      "description": "Sorting fermented cacao beans on drying racks at a CEPOTX network farm in Para. Cacao farm visit, CEPOTX, Para, Brazil.",
+      "description": "Sorting fermented cacao beans on drying racks at a CEPOTX network farm in Para. Cacao farm visit, CEPOTX, Para, Brazil.\n\nA person outdoors uses pruning shears to cut open a wet cacao bean to inspect the interior. The scene includes a stone ledge with various stages of cacao beans and a white plastic chair.",
       "transcript_en": "I'm going to show you",
       "vtt": "IMG_7833.mp4.en.vtt",
       "tags": [
@@ -70,7 +72,49 @@
       "privacy": "public",
       "transcription_status": "done",
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_attempts": 1,
+      "visual_description": "A person outdoors uses pruning shears to cut open a wet cacao bean to inspect the interior. The scene includes a stone ledge with various stages of cacao beans and a white plastic chair.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao bean",
+        "pruning shears",
+        "cacao pod"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "cacao_visible_frames": [
+        0.507,
+        1.52,
+        2.533,
+        3.546,
+        4.56,
+        5.573,
+        6.586,
+        7.599,
+        8.613,
+        9.626,
+        10.639,
+        11.652
+      ],
+      "frame_times": [
+        0.507,
+        1.52,
+        2.533,
+        3.546,
+        4.56,
+        5.573,
+        6.586,
+        7.599,
+        8.613,
+        9.626,
+        10.639,
+        11.652
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T09:45:16Z"
     },
     {
       "file": "IMG_7835.mp4",
@@ -84,7 +128,7 @@
       "longitude": null,
       "yt_id": "SHmMBaA22bM",
       "title": "Opening Fresh Cacao Pods in Para, Brazil",
-      "description": "Close-up of hands splitting open a fresh cacao pod, revealing white pulp and beans. Cacao farm visit, CEPOTX, Para, Brazil.",
+      "description": "Close-up of hands splitting open a fresh cacao pod, revealing white pulp and beans. Cacao farm visit, CEPOTX, Para, Brazil.\n\nA man opens a fresh cacao pod and cuts a wet bean in half to show the purple interior. The video transitions from showing the whole pod to the wet beans inside and finally a cross-section of a single bean.",
       "transcript_en": "It's a bit... It's a bit... It's a bit... Yes!",
       "vtt": "IMG_7835.mp4.en.vtt",
       "tags": [
@@ -97,7 +141,49 @@
       "privacy": "public",
       "transcription_status": "done",
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_attempts": 1,
+      "visual_description": "A man opens a fresh cacao pod and cuts a wet bean in half to show the purple interior. The video transitions from showing the whole pod to the wet beans inside and finally a cross-section of a single bean.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao pod",
+        "cacao bean",
+        "pruning shears"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        1.229,
+        3.688,
+        6.146,
+        8.605,
+        11.064,
+        13.522,
+        15.981,
+        18.439,
+        20.898,
+        23.357,
+        25.815,
+        28.274
+      ],
+      "frame_times": [
+        1.229,
+        3.688,
+        6.146,
+        8.605,
+        11.064,
+        13.522,
+        15.981,
+        18.439,
+        20.898,
+        23.357,
+        25.815,
+        28.274
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T09:45:39Z"
     },
     {
       "file": "IMG_7848.mp4",
@@ -111,7 +197,7 @@
       "longitude": null,
       "yt_id": "VmP8btqNZmQ",
       "title": "Cacao Pod Anatomy - From Whole Fruit to Beans",
-      "description": "A lineup of freshly cracked cacao pods showing the progression from whole fruit to exposed beans. Cacao farm visit, CEPOTX, Para, Brazil.",
+      "description": "A lineup of freshly cracked cacao pods showing the progression from whole fruit to exposed beans. Cacao farm visit, CEPOTX, Para, Brazil.\n\nA man demonstrates the quality of cacao beans by opening pods and cutting into the beans to show their internal color. He uses a small hand tool to slice the beans on a concrete surface next to sorting trays.",
       "transcript_en": "Maybe it's the same thing Let's take it Let's not do this, because there is not much experience You can get it Let's verify No, no, no, this one Oh, hybrid This one If you have Inside No, it's another We need to study better, but these are different varieties It's important to know that these are different varieties This is a 61 and this is a hybrid These are other varieties that need to be identified Differentiate Okay, okay Thank you",
       "vtt": "IMG_7848.mp4.en.vtt",
       "tags": [
@@ -124,7 +210,49 @@
       "privacy": "public",
       "transcription_status": "done",
       "uploaded_at": null,
-      "error": null
+      "error": null,
+      "visual_attempts": 1,
+      "visual_description": "A man demonstrates the quality of cacao beans by opening pods and cutting into the beans to show their internal color. He uses a small hand tool to slice the beans on a concrete surface next to sorting trays.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao pods",
+        "cacao beans",
+        "cutting tool",
+        "sorting trays"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        2.966,
+        8.896,
+        14.828,
+        20.759,
+        26.689,
+        32.62,
+        38.551,
+        44.483,
+        50.413,
+        62.276,
+        68.207
+      ],
+      "frame_times": [
+        2.966,
+        8.896,
+        14.828,
+        20.759,
+        26.689,
+        32.62,
+        38.551,
+        44.483,
+        50.413,
+        56.345,
+        62.276,
+        68.207
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T09:46:06Z"
     }
   ]
 }
