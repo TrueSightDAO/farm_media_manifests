@@ -2277,7 +2277,46 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:23:51Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2203.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2203.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of workers are harvesting and processing cacao pods in a plantation, using a donkey with baskets to transport the harvest.",
+      "description": "A group of workers are harvesting and processing cacao pods in a plantation, using a donkey with baskets to transport the harvest.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_pod",
+        "donkey",
+        "machete",
+        "basket",
+        "jute_sack"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        1.062,
+        3.188,
+        5.312,
+        7.438,
+        18.062,
+        24.438
+      ],
+      "frame_times": [
+        1.062,
+        3.188,
+        5.312,
+        7.438,
+        9.562,
+        11.688,
+        13.812,
+        15.938,
+        18.062,
+        20.188,
+        22.312,
+        24.438
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T18:27:21Z"
     },
     {
       "file": "IMG_2205.MOV",
@@ -2296,7 +2335,36 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:23:55Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2205.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2205.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk along a narrow dirt path through a grassy field toward a forested hill under a cloudy sky. One man turns back toward the camera and smiles while walking.",
+      "description": "Two men walk along a narrow dirt path through a grassy field toward a forested hill under a cloudy sky. One man turns back toward the camera and smiles while walking.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "path",
+        "field",
+        "trees",
+        "hills"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T18:27:48Z"
     },
     {
       "file": "IMG_2206.MOV",
@@ -2315,7 +2383,37 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:23:59Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2206.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2206.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in sunglasses walks along a dirt road while talking to an older man in a cap and rubber boots. They are surrounded by lush green tropical vegetation under a bright sky.",
+      "description": "A man in sunglasses walks along a dirt road while talking to an older man in a cap and rubber boots. They are surrounded by lush green tropical vegetation under a bright sky.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "older man",
+        "dirt road",
+        "trees",
+        "vegetation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        2.975,
+        8.925,
+        14.875,
+        20.825,
+        26.775,
+        32.725,
+        38.675,
+        44.625,
+        50.575,
+        56.525,
+        62.475,
+        68.425
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T18:28:06Z"
     },
     {
       "file": "IMG_2207.MOV",
@@ -2334,7 +2432,35 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:24:03Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2207.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2207.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a green t-shirt and sunglasses walks through an outdoor rural setting while gesturing and speaking. Another man in a tan shirt and cap is briefly visible walking ahead of him.",
+      "description": "A man in a green t-shirt and sunglasses walks through an outdoor rural setting while gesturing and speaking. Another man in a tan shirt and cap is briefly visible walking ahead of him.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "trees",
+        "dirt path"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.754,
+        5.263,
+        8.771,
+        12.279,
+        15.787,
+        19.296,
+        22.804,
+        26.312,
+        29.821,
+        33.329,
+        36.837,
+        40.346
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T18:28:26Z"
     },
     {
       "file": "IMG_2208.MOV",
@@ -2353,7 +2479,36 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:24:08Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2208.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2208.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk along a dirt path through a lush tropical farm environment. One man wears sunglasses and a green t-shirt while the other wears a cap and rubber boots.",
+      "description": "Two men walk along a dirt path through a lush tropical farm environment. One man wears sunglasses and a green t-shirt while the other wears a cap and rubber boots.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "trees",
+        "dirt path",
+        "tropical plants"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        2.417,
+        7.25,
+        12.083,
+        16.917,
+        21.75,
+        26.583,
+        31.417,
+        36.25,
+        41.083,
+        45.917,
+        50.75,
+        55.583
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T18:28:43Z"
     },
     {
       "file": "IMG_2209.MOV",
@@ -2372,7 +2527,36 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:24:11Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2209.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2209.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk along a dirt path on a farm, passing by a small brick building and piles of wood covered in plastic.",
+      "description": "Two men walk along a dirt path on a farm, passing by a small brick building and piles of wood covered in plastic.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "path",
+        "trees",
+        "building"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.525,
+        1.575,
+        2.625,
+        3.675,
+        4.725,
+        5.775,
+        6.825,
+        7.875,
+        8.925,
+        9.975,
+        11.025,
+        12.075
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T18:28:59Z"
     },
     {
       "file": "IMG_2210.MOV",
@@ -2391,7 +2575,35 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:24:15Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2210.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2210.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man opens a weathered wooden door to reveal a storage area containing stacks of fertilizer bags. He points to a specific bag of YaraMila Complex fertilizer.",
+      "description": "A man opens a weathered wooden door to reveal a storage area containing stacks of fertilizer bags. He points to a specific bag of YaraMila Complex fertilizer.",
+      "visual_framing": "medium",
+      "visual_setting": "mixed",
+      "visual_subjects": [
+        "man",
+        "fertilizer_bag",
+        "storage_shed"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.567,
+        1.7,
+        2.833,
+        3.967,
+        5.1,
+        6.233,
+        7.367,
+        8.5,
+        9.633,
+        10.767,
+        11.9,
+        13.033
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T18:29:18Z"
     },
     {
       "file": "IMG_2213.MOV",
@@ -2410,7 +2622,35 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:24:19Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2213.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2213.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man stands outdoors by a silver vehicle, talking and gesturing while holding a smartphone.",
+      "description": "A man stands outdoors by a silver vehicle, talking and gesturing while holding a smartphone.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "vehicle",
+        "smartphone"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.725,
+        2.175,
+        3.625,
+        5.075,
+        6.525,
+        7.975,
+        9.425,
+        10.875,
+        12.325,
+        13.775,
+        15.225,
+        16.675
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T18:29:34Z"
     },
     {
       "file": "IMG_2214.MOV",
@@ -2429,7 +2669,36 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:24:23Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2214.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2214.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man stands in front of a weathered building before the camera pans to follow a silver SUV backing down a dirt path.",
+      "description": "A man stands in front of a weathered building before the camera pans to follow a silver SUV backing down a dirt path.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "building",
+        "suv",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.412,
+        4.237,
+        7.062,
+        9.887,
+        12.712,
+        15.537,
+        18.362,
+        21.187,
+        24.012,
+        26.837,
+        29.662,
+        32.487
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T18:29:58Z"
     },
     {
       "file": "IMG_2215.MOV",
@@ -2448,7 +2717,36 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:24:25Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2215.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2215.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a green t-shirt and jeans exits a silver SUV and walks toward a white building. He enters through a wooden door into a dark interior.",
+      "description": "A man in a green t-shirt and jeans exits a silver SUV and walks toward a white building. He enters through a wooden door into a dark interior.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "suv",
+        "building",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.779,
+        2.337,
+        3.896,
+        5.454,
+        7.013,
+        8.571,
+        10.129,
+        11.688,
+        13.246,
+        14.804,
+        16.363,
+        17.921
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T18:30:20Z"
     },
     {
       "file": "IMG_2216.MOV",
@@ -2467,7 +2765,37 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:24:27Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2216.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2216.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man lifts a large white sack from a wooden fermentation box and carries it to an old mechanical scale where an older man prepares to weigh it.",
+      "description": "A man lifts a large white sack from a wooden fermentation box and carries it to an old mechanical scale where an older man prepares to weigh it.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "older man",
+        "white sack",
+        "fermentation box",
+        "mechanical scale"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "frame_times": [
+        2.363,
+        7.088,
+        11.813,
+        16.538,
+        21.263,
+        25.988,
+        30.713,
+        35.438,
+        40.163,
+        44.888,
+        49.613,
+        54.338
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T18:30:47Z"
     },
     {
       "file": "IMG_2217.MOV",
@@ -2486,7 +2814,32 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:24:29Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2217.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2217.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man carries a large white sack into a rustic building and places it on a mechanical scale for weighing.",
+      "description": "A man carries a large white sack into a rustic building and places it on a mechanical scale for weighing.",
+      "visual_framing": "medium",
+      "visual_setting": "mixed",
+      "visual_subjects": [
+        "man",
+        "sack",
+        "scale"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T18:31:00Z"
     },
     {
       "file": "IMG_2218.MOV",
@@ -2505,7 +2858,36 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:24:31Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2218.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2218.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a cap and rubber boots operates an antique mechanical scale next to large white sacks in an indoor setting.",
+      "description": "A man in a cap and rubber boots operates an antique mechanical scale next to large white sacks in an indoor setting.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "scale",
+        "white sacks",
+        "weights"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.938,
+        5.812,
+        9.688,
+        13.562,
+        17.438,
+        21.312,
+        25.188,
+        29.062,
+        32.938,
+        36.812,
+        40.688,
+        44.562
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T18:31:29Z"
     },
     {
       "file": "IMG_2219.MOV",
@@ -2524,7 +2906,37 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:24:33Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2219.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2219.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men are weighing large white sacks on a mechanical scale inside a rustic building. One man adjusts the weights while the other moves the sacks onto the scale platform.",
+      "description": "Two men are weighing large white sacks on a mechanical scale inside a rustic building. One man adjusts the weights while the other moves the sacks onto the scale platform.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "sack",
+        "scale",
+        "boots",
+        "brick wall"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "frame_times": [
+        0.925,
+        2.775,
+        4.625,
+        6.475,
+        8.325,
+        10.175,
+        12.025,
+        13.875,
+        15.725,
+        17.575,
+        19.425,
+        21.275
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T18:31:46Z"
     },
     {
       "file": "IMG_2220.MOV",
@@ -2543,7 +2955,26 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:24:34Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2220.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2220.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows two white sacks sitting on a mechanical platform scale against a brick and plaster wall.",
+      "description": "A handheld video shows two white sacks sitting on a mechanical platform scale against a brick and plaster wall.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "sack",
+        "scale",
+        "brick wall"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T18:32:09Z"
     },
     {
       "file": "IMG_2222.MOV",
@@ -2562,7 +2993,37 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-07T08:24:36Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2222.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2222.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man opens the trunk of a silver SUV to reveal a colorful grocery bag inside, while an older man works on a door in the background.",
+      "description": "A man opens the trunk of a silver SUV to reveal a colorful grocery bag inside, while an older man works on a door in the background.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "older man",
+        "suv",
+        "grocery bag",
+        "building"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.721,
+        2.163,
+        3.604,
+        5.046,
+        6.487,
+        7.929,
+        9.371,
+        10.812,
+        12.254,
+        13.696,
+        15.137,
+        16.579
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T18:32:28Z"
     },
     {
       "file": "IMG_2223.MOV",
