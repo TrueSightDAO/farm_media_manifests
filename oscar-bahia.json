@@ -47,7 +47,37 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-06T07:04:04Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2143.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2143.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A vehicle travels along a dirt road through a rural landscape with lush vegetation and rolling hills. The camera follows a red pickup truck from the perspective of another car's dashboard.",
+      "description": "A vehicle travels along a dirt road through a rural landscape with lush vegetation and rolling hills. The camera follows a red pickup truck from the perspective of another car's dashboard.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "truck",
+        "road",
+        "vegetation",
+        "hills",
+        "motorcycle"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.179,
+        3.538,
+        5.896,
+        8.254,
+        10.613,
+        12.971,
+        15.329,
+        17.688,
+        20.046,
+        22.404,
+        24.762,
+        27.121
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T15:08:50Z"
     },
     {
       "file": "IMG_2148.MOV",
@@ -66,7 +96,26 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-06T07:04:08Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2148.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2148.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man stands outdoors near a red pickup truck, holding a small object in his hands while being filmed from inside another vehicle.",
+      "description": "A man stands outdoors near a red pickup truck, holding a small object in his hands while being filmed from inside another vehicle.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "pickup truck",
+        "vehicle interior",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T15:08:54Z"
     },
     {
       "file": "IMG_2149.MOV",
@@ -85,7 +134,30 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-06T07:04:12Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2149.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2149.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a man in a cap shaking hands with someone off-camera next to a red pickup truck in a grassy outdoor area.",
+      "description": "A handheld video captures a man in a cap shaking hands with someone off-camera next to a red pickup truck in a grassy outdoor area.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "truck",
+        "handshake",
+        "phone",
+        "keys"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T15:09:03Z"
     },
     {
       "file": "IMG_2150.MOV",
@@ -104,7 +176,42 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-06T07:04:15Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2150.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2150.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men stand outdoors near a silver vehicle and a cacao tree, greeting each other with a handshake.",
+      "description": "Two men stand outdoors near a silver vehicle and a cacao tree, greeting each other with a handshake.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "car",
+        "cacao tree",
+        "house"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T15:09:17Z"
     },
     {
       "file": "IMG_2152.MOV",
@@ -123,7 +230,34 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-06T07:04:19Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2152.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2152.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of men walk along a stone path between old buildings on a farm. One man in a white shirt and rubber boots points toward the ground while a small dog follows.",
+      "description": "A group of men walk along a stone path between old buildings on a farm. One man in a white shirt and rubber boots points toward the ground while a small dog follows.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "dog",
+        "building",
+        "stone path",
+        "rubber boots"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T15:09:38Z"
     },
     {
       "file": "IMG_2153.MOV",
@@ -142,7 +276,44 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-06T07:04:23Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2153.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2153.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of men walk up concrete stairs to a rooftop drying area where cacao beans are spread out. One man stands on the roof looking over the drying cacao beans.",
+      "description": "A group of men walk up concrete stairs to a rooftop drying area where cacao beans are spread out. One man stands on the roof looking over the drying cacao beans.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "machete",
+        "stairs",
+        "building",
+        "cacao_bean",
+        "rake"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        22.046,
+        32.221,
+        35.613,
+        39.004
+      ],
+      "frame_times": [
+        1.696,
+        5.088,
+        8.479,
+        11.871,
+        15.263,
+        18.654,
+        22.046,
+        25.438,
+        28.829,
+        32.221,
+        35.613,
+        39.004
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T15:10:01Z"
     },
     {
       "file": "IMG_2154.MOV",
@@ -161,7 +332,51 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-06T07:04:27Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2154.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2154.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of men stand on a concrete ledge overlooking a large wooden drying bed covered in cacao beans, before the camera pans across the drying area.",
+      "description": "A group of men stand on a concrete ledge overlooking a large wooden drying bed covered in cacao beans, before the camera pans across the drying area.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao beans",
+        "drying bed",
+        "rake",
+        "building"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        0.521,
+        1.562,
+        2.604,
+        3.646,
+        4.688,
+        5.729,
+        6.771,
+        7.813,
+        8.854,
+        9.896,
+        10.938,
+        11.979
+      ],
+      "frame_times": [
+        0.521,
+        1.562,
+        2.604,
+        3.646,
+        4.688,
+        5.729,
+        6.771,
+        7.813,
+        8.854,
+        9.896,
+        10.938,
+        11.979
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T15:10:45Z"
     },
     {
       "file": "IMG_2155.MOV",
@@ -180,7 +395,42 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-06T07:04:31Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2155.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2155.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in sunglasses stands near a drying platform where cacao beans are spread out to dry in the sun. The camera pans from the man to show the extensive drying area on a rooftop.",
+      "description": "A man in sunglasses stands near a drying platform where cacao beans are spread out to dry in the sun. The camera pans from the man to show the extensive drying area on a rooftop.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "drying platform",
+        "roof"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        13.954,
+        15.596,
+        17.238,
+        18.879
+      ],
+      "frame_times": [
+        0.821,
+        2.462,
+        4.104,
+        5.746,
+        7.387,
+        9.029,
+        10.671,
+        12.312,
+        13.954,
+        15.596,
+        17.238,
+        18.879
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T15:11:10Z"
     },
     {
       "file": "IMG_2156.MOV",
@@ -199,7 +449,35 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-06T07:04:35Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2156.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2156.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a rural outdoor scene featuring a greenhouse and two men standing near a corrugated metal roof. One man wears a hat with a corporate logo while the other wears sunglasses and points toward the landscape.",
+      "description": "A handheld video captures a rural outdoor scene featuring a greenhouse and two men standing near a corrugated metal roof. One man wears a hat with a corporate logo while the other wears sunglasses and points toward the landscape.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "greenhouse",
+        "roof",
+        "trees",
+        "hat"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T15:11:39Z"
     },
     {
       "file": "IMG_2157.MOV",
@@ -218,7 +496,44 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-06T07:04:40Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2157.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2157.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in sunglasses speaks to the camera while standing near a drying bed filled with cacao beans. The video transitions from a close-up of the beans to the man and then briefly shows an older man walking past the drying area.",
+      "description": "A man in sunglasses speaks to the camera while standing near a drying bed filled with cacao beans. The video transitions from a close-up of the beans to the man and then briefly shows an older man walking past the drying area.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "drying bed",
+        "roof",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        0.879,
+        2.638,
+        16.704,
+        18.463,
+        20.221
+      ],
+      "frame_times": [
+        0.879,
+        2.638,
+        4.396,
+        6.154,
+        7.913,
+        9.671,
+        11.429,
+        13.188,
+        14.946,
+        16.704,
+        18.463,
+        20.221
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T15:12:01Z"
     },
     {
       "file": "IMG_2158.MOV",
@@ -237,7 +552,26 @@
       "status": "UPLOADED",
       "uploaded_at": "2026-09-06T07:04:44Z",
       "source_zip": "oscar_complete.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2158.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/oscar-bahia/IMG_2158.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A weathered wooden structure with fermentation boxes is shown outdoors under a corrugated roof. The structure is supported by concrete pillars and surrounded by green vegetation.",
+      "description": "A weathered wooden structure with fermentation boxes is shown outdoors under a corrugated roof. The structure is supported by concrete pillars and surrounded by green vegetation.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "fermentation_box",
+        "concrete_pillar",
+        "wooden_structure",
+        "roof",
+        "vegetation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.2
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T15:12:09Z"
     },
     {
       "file": "IMG_2159.MOV",
