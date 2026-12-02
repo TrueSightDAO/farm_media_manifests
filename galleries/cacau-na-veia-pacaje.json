@@ -3,102 +3,138 @@
  "hero": {
   "type": "image",
   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9494.jpg",
-  "alt": "IMG_9494"
+  "alt": "IMG_9494",
+  "latitude": -3.609319,
+  "longitude": -51.033661
  },
  "gallery": [
   {
    "type": "youtube",
    "videoId": "tBwb-lY0avY",
    "title": "IMG_9493 (97 s)",
+   "latitude": -3.6093,
+   "longitude": -51.0336,
    "caption": "plot N-06-37"
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9494.jpg",
-   "alt": "IMG_9494"
+   "alt": "IMG_9494",
+   "latitude": -3.609319,
+   "longitude": -51.033661
   },
   {
    "type": "youtube",
    "videoId": "R-UAgsRw328",
    "title": "IMG_9495 (14 s)",
+   "latitude": -3.6093,
+   "longitude": -51.0337,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "VnjaKiA5xlM",
    "title": "IMG_9496 (19 s)",
+   "latitude": -3.6093,
+   "longitude": -51.0337,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "zZcz_a_hsOA",
    "title": "IMG_9497 (11 s)",
+   "latitude": -3.6094,
+   "longitude": -51.0337,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "QaMAjKSp6UI",
    "title": "IMG_9498 (7 s)",
+   "latitude": -3.6094,
+   "longitude": -51.0337,
    "caption": "plot N-06-37"
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9499.jpg",
-   "alt": "IMG_9499"
+   "alt": "IMG_9499",
+   "latitude": -3.609353,
+   "longitude": -51.033675
   },
   {
    "type": "youtube",
    "videoId": "XGUD9-Czxrg",
    "title": "IMG_9501 (8 s)",
+   "latitude": -3.6094,
+   "longitude": -51.0337,
    "caption": "plot N-06-37"
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9502.jpg",
-   "alt": "IMG_9502"
+   "alt": "IMG_9502",
+   "latitude": -3.609256,
+   "longitude": -51.033664
   },
   {
    "type": "youtube",
    "videoId": "w5sHEoWkE8k",
    "title": "IMG_9503 (29 s)",
+   "latitude": -3.6092,
+   "longitude": -51.0337,
    "caption": "plot N-06-37"
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9504.jpg",
-   "alt": "IMG_9504"
+   "alt": "IMG_9504",
+   "latitude": -3.609264,
+   "longitude": -51.033661
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9506.jpg",
-   "alt": "IMG_9506"
+   "alt": "IMG_9506",
+   "latitude": -3.609319,
+   "longitude": -51.03365
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9507.jpg",
-   "alt": "IMG_9507"
+   "alt": "IMG_9507",
+   "latitude": -3.609294,
+   "longitude": -51.033628
   },
   {
    "type": "youtube",
    "videoId": "aEsQPY4ghV8",
    "title": "IMG_9508 (53 s)",
+   "latitude": -3.6093,
+   "longitude": -51.0336,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "orQ-QmWD6BY",
    "title": "IMG_9509 (0 s)",
+   "latitude": -3.6092,
+   "longitude": -51.0335,
    "caption": "plot N-06-37"
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9510.jpg",
-   "alt": "IMG_9510"
+   "alt": "IMG_9510",
+   "latitude": -3.609181,
+   "longitude": -51.033469
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9511.jpg",
-   "alt": "IMG_9511"
+   "alt": "IMG_9511",
+   "latitude": -3.608553,
+   "longitude": -51.032403
   },
   {
    "type": "youtube",
@@ -110,35 +146,47 @@
    "type": "youtube",
    "videoId": "NB2r9gyMb4Q",
    "title": "IMG_9513 (33 s)",
+   "latitude": -3.6094,
+   "longitude": -51.0336,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "xKDr_2MAK_g",
    "title": "IMG_9514 (42 s)",
+   "latitude": -3.6093,
+   "longitude": -51.0337,
    "caption": "plot N-06-37"
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9516.jpg",
-   "alt": "IMG_9516"
+   "alt": "IMG_9516",
+   "latitude": -3.609242,
+   "longitude": -51.033572
   },
   {
    "type": "youtube",
    "videoId": "QPt93CXhvMU",
    "title": "IMG_9524 (9 s)",
+   "latitude": -3.6093,
+   "longitude": -51.0342,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "YCnphzAO3wA",
    "title": "IMG_9528 (37 s)",
+   "latitude": -3.6097,
+   "longitude": -51.0341,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "Aet59voqC98",
    "title": "IMG_9531 (24 s)",
+   "latitude": -3.6088,
+   "longitude": -51.0329,
    "caption": "plot N-06-37"
   },
   {
@@ -151,118 +199,158 @@
    "type": "youtube",
    "videoId": "A507SJm6LjA",
    "title": "IMG_9533 (33 s)",
+   "latitude": -3.6092,
+   "longitude": -51.034,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "8W98d8r3O2k",
    "title": "IMG_9534 (11 s)",
+   "latitude": -3.6092,
+   "longitude": -51.0341,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "66YaR_gmPXs",
    "title": "IMG_9535 (5 s)",
+   "latitude": -3.6092,
+   "longitude": -51.0341,
    "caption": "plot N-06-37"
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9536.jpg",
-   "alt": "IMG_9536"
+   "alt": "IMG_9536",
+   "latitude": -3.609242,
+   "longitude": -51.034175
   },
   {
    "type": "youtube",
    "videoId": "O7lX6tCbDKo",
    "title": "IMG_9537 (34 s)",
+   "latitude": -3.6085,
+   "longitude": -51.0324,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "9hkFmhK9HtQ",
    "title": "IMG_9538 (30 s)",
+   "latitude": -3.6096,
+   "longitude": -51.0345,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "ppoCjII2biM",
    "title": "IMG_9539 (31 s)",
+   "latitude": -3.6097,
+   "longitude": -51.0346,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "2zLf74yrE1g",
    "title": "IMG_9541 (8 s)",
+   "latitude": -3.6097,
+   "longitude": -51.035,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "5r2wMzY5tyg",
    "title": "IMG_9542 (62 s)",
+   "latitude": -3.6097,
+   "longitude": -51.0355,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "84limG_TUI4",
    "title": "IMG_9543 (29 s)",
+   "latitude": -3.6098,
+   "longitude": -51.0359,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "8mhxDam_PzM",
    "title": "IMG_9544 (13 s)",
+   "latitude": -3.6097,
+   "longitude": -51.0362,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "6lbVS8QHsJs",
    "title": "IMG_9545 (78 s)",
+   "latitude": -3.6098,
+   "longitude": -51.0363,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "258c8N4YevI",
    "title": "IMG_9546 (12 s)",
+   "latitude": -3.6097,
+   "longitude": -51.0363,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "lIWvD5x5jMY",
    "title": "IMG_9547 (17 s)",
+   "latitude": -3.6094,
+   "longitude": -51.0344,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "Jqp5PMCCy60",
    "title": "IMG_9549 (5 s)",
+   "latitude": -3.6091,
+   "longitude": -51.0339,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "efPtmMXx1hc",
    "title": "IMG_9550 (2 s)",
+   "latitude": -3.6088,
+   "longitude": -51.034,
    "caption": "plot N-06-37"
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9553.jpg",
-   "alt": "IMG_9553"
+   "alt": "IMG_9553",
+   "latitude": -3.608586,
+   "longitude": -51.034019
   },
   {
    "type": "youtube",
    "videoId": "w5Qvev7W2XU",
    "title": "IMG_9555 (33 s)",
+   "latitude": -3.6086,
+   "longitude": -51.0336,
    "caption": "plot N-06-37"
   },
   {
    "type": "youtube",
    "videoId": "6TWK1uKk6qA",
    "title": "IMG_9556 (26 s)",
+   "latitude": -3.6093,
+   "longitude": -51.0337,
    "caption": "plot N-06-37"
   },
   {
    "type": "image",
    "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9557.jpg",
-   "alt": "IMG_9557"
+   "alt": "IMG_9557",
+   "latitude": -3.609369,
+   "longitude": -51.033689
   }
  ]
 }
