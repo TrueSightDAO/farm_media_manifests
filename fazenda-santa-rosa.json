@@ -946,7 +946,7 @@
       "duration_s": null,
       "source_zip": "fazenda_santa_rosa.zip",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8316.MOV",
-      "visual_attempts": 1,
+      "visual_attempts": 2,
       "visual_error": "no usable duration (None)"
     },
     {
@@ -1305,7 +1305,34 @@
       "status": "PUBLISHED",
       "duration_s": 9.1,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8335.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8335.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows an outdoor farm setting with wooden fermentation barrels under a makeshift roof and two men standing nearby.",
+      "description": "A handheld video shows an outdoor farm setting with wooden fermentation barrels under a makeshift roof and two men standing nearby.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "wooden_barrel",
+        "fermentation_structure",
+        "truck",
+        "house"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T04:18:21Z"
     },
     {
       "file": "IMG_8336.MOV",
@@ -1323,7 +1350,31 @@
       "status": "PUBLISHED",
       "duration_s": 8.1,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8336.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8336.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a white shirt and tan vest stands by a wooden door looking into a simple interior room. The camera pans slightly to show the doorway and the items hanging on the wall beside it.",
+      "description": "A man in a white shirt and tan vest stands by a wooden door looking into a simple interior room. The camera pans slightly to show the doorway and the items hanging on the wall beside it.",
+      "visual_framing": "medium",
+      "visual_setting": "mixed",
+      "visual_subjects": [
+        "man",
+        "doorway",
+        "interior"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T04:18:34Z"
     },
     {
       "file": "IMG_8337.MOV",
@@ -1341,7 +1392,42 @@
       "status": "PUBLISHED",
       "duration_s": 42.9,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8337.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8337.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a tan vest inspects dried cacao beans from large white sacks in an indoor setting.",
+      "description": "A man in a tan vest inspects dried cacao beans from large white sacks in an indoor setting.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "dried cacao beans",
+        "sacks"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        19.662,
+        23.237,
+        33.962,
+        37.537,
+        41.112
+      ],
+      "frame_times": [
+        1.787,
+        5.362,
+        8.938,
+        12.512,
+        16.087,
+        19.662,
+        23.237,
+        26.812,
+        30.387,
+        33.962,
+        37.537,
+        41.112
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T04:18:49Z"
     },
     {
       "file": "IMG_8340.MOV",
@@ -1359,7 +1445,45 @@
       "status": "PUBLISHED",
       "duration_s": 18.3,
       "source_zip": "fazenda_santa_rosa.zip",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8340.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8340.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man is shown indoors transferring dried cacao beans from a large white sack into a smaller green plastic bag.",
+      "description": "A man is shown indoors transferring dried cacao beans from a large white sack into a smaller green plastic bag.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "sack",
+        "plastic bag"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        8.388,
+        9.913,
+        11.438,
+        12.963,
+        14.488,
+        16.013,
+        17.538
+      ],
+      "frame_times": [
+        0.763,
+        2.288,
+        3.813,
+        5.338,
+        6.863,
+        8.388,
+        9.913,
+        11.438,
+        12.963,
+        14.488,
+        16.013,
+        17.538
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T04:19:05Z"
     },
     {
       "file": "IMG_8283.HEIC",
