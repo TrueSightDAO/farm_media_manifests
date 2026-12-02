@@ -5766,9 +5766,53 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "You have more to come here. You have more to come here? The more to come here, the more to come here. The more there is not as good. Yeah. I got it.",
+      "description": "You have more to come here. You have more to come here? The more to come here, the more to come here. The more there is not as good. Yeah. I got it.\n\nA person is sorting dried cacao beans on a wooden board with indentations, likely for quality testing. The scene includes various tools like a scale, sample bottles, and a sampling probe on a white table.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A person is sorting dried cacao beans on a wooden board with indentations, likely for quality testing. The scene includes various tools like a scale, sample bottles, and a sampling probe on a white table.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao beans",
+        "wooden board",
+        "scale",
+        "bottles",
+        "sampling probe"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        0.57,
+        1.709,
+        2.848,
+        3.987,
+        5.126,
+        6.265,
+        7.405,
+        8.544,
+        9.683,
+        10.822,
+        11.961,
+        13.1
+      ],
+      "frame_times": [
+        0.57,
+        1.709,
+        2.848,
+        3.987,
+        5.126,
+        6.265,
+        7.405,
+        8.544,
+        9.683,
+        10.822,
+        11.961,
+        13.1
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T14:03:27Z"
     },
     {
       "file": "IMG_4513.MOV",
@@ -5790,9 +5834,42 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "The ones in the board, the ones in the board has parties.",
+      "description": "The ones in the board, the ones in the board has parties.\n\nA handheld video shows dried cacao beans being sorted and weighed on a white table outdoors.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows dried cacao beans being sorted and weighed on a white table outdoors.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao_bean",
+        "scale",
+        "person",
+        "pruning_shears",
+        "bowl"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T14:03:39Z"
     },
     {
       "file": "IMG_4514.MOV",
@@ -5814,9 +5891,52 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "This is Type 1 isn't it? Yes, it is. And that one? It's not considered the defects that we opened up, but it will be a good case. There is a lot of sygemon, which is called the Duplet. A Fungus Balkan Type 1. So this is a Balkan type 1? It's called the Fungus and the Sygemon.",
+      "description": "This is Type 1 isn't it? Yes, it is. And that one? It's not considered the defects that we opened up, but it will be a good case. There is a lot of sygemon, which is called the Duplet. A Fungus Balkan Type 1. So this is a Balkan type 1? It's called the Fungus and the Sygemon.\n\nA handheld camera pans across a white table surface where roasted cacao beans are being sorted and examined alongside tools like pruning shears.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a white table surface where roasted cacao beans are being sorted and examined alongside tools like pruning shears.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "cacao_bean",
+        "pruning_shears",
+        "plate",
+        "bowl",
+        "person"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "roasted",
+      "cacao_visible_frames": [
+        0.752,
+        2.255,
+        3.758,
+        5.262,
+        6.765,
+        8.268,
+        9.772,
+        11.275,
+        12.778,
+        14.282,
+        15.785,
+        17.288
+      ],
+      "frame_times": [
+        0.752,
+        2.255,
+        3.758,
+        5.262,
+        6.765,
+        8.268,
+        9.772,
+        11.275,
+        12.778,
+        14.282,
+        15.785,
+        17.288
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T14:03:58Z"
     },
     {
       "file": "IMG_4515.MOV",
@@ -5838,9 +5958,36 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "I'm fungus, not thyme. Not thyme? They are fangs. And the fangs? And the fangs? And the fangs? I'm not going to give it to you. And thyme? Yes, thyme. And thyme. Firme. Okay, you got it. And thyme. And thyme. Hi, see you.",
+      "description": "I'm fungus, not thyme. Not thyme? They are fangs. And the fangs? And the fangs? And the fangs? I'm not going to give it to you. And thyme? Yes, thyme. And thyme. Firme. Okay, you got it. And thyme. And thyme. Hi, see you.\n\nA person holds up printed cutouts of cacao bean cross-sections to demonstrate different fermentation stages. The camera is handheld and looks down at the cutouts being displayed outdoors.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A person holds up printed cutouts of cacao bean cross-sections to demonstrate different fermentation stages. The camera is handheld and looks down at the cutouts being displayed outdoors.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "printed cutout",
+        "cacao bean cross-section"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.72,
+        2.16,
+        3.6,
+        5.04,
+        6.48,
+        7.92,
+        9.36,
+        10.8,
+        12.24,
+        13.68,
+        15.12,
+        16.56
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T14:04:17Z"
     },
     {
       "file": "IMG_4516.MOV",
@@ -5862,9 +6009,44 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "the line was going to be short and I thought that it was too late I thought that the line was too late I thought that the line was too late",
+      "description": "the line was going to be short and I thought that it was too late I thought that the line was too late I thought that the line was too late\n\nA group of people are gathered outdoors around a table for a cacao bean quality assessment or demonstration. A man in an orange shirt points to beans arranged on a wooden board while others observe and take notes.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A group of people are gathered outdoors around a table for a cacao bean quality assessment or demonstration. A man in an orange shirt points to beans arranged on a wooden board while others observe and take notes.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao beans",
+        "scale",
+        "notebook",
+        "wooden board"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T14:04:30Z"
     },
     {
       "file": "IMG_4517.MOV",
@@ -5886,9 +6068,37 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "I'm sorry, I'm sorry. I'm sorry, I'm sorry.",
+      "description": "I'm sorry, I'm sorry. I'm sorry, I'm sorry.\n\nA handheld video shows dried cacao beans scattered on white plates during an inspection or sorting process. Tools like pruning shears and a notebook are visible on the table alongside the beans.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows dried cacao beans scattered on white plates during an inspection or sorting process. Tools like pruning shears and a notebook are visible on the table alongside the beans.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao_bean",
+        "person",
+        "pruning_shears",
+        "notebook"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T14:04:38Z"
     },
     {
       "file": "IMG_4518.MOV",
@@ -5910,9 +6120,47 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "Fungus has no SML. In this case, Fungus has no SML.",
+      "description": "Fungus has no SML. In this case, Fungus has no SML.\n\nA man in a black t-shirt and glasses is outdoors, holding a small object up to his nose to smell it. Another person is partially visible in the background of some frames.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A man in a black t-shirt and glasses is outdoors, holding a small object up to his nose to smell it. Another person is partially visible in the background of some frames.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "glasses",
+        "t-shirt",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        0.51,
+        1.529,
+        2.548,
+        3.567,
+        7.644,
+        8.663,
+        9.682,
+        10.701
+      ],
+      "frame_times": [
+        0.51,
+        1.529,
+        2.548,
+        3.567,
+        4.586,
+        5.605,
+        6.625,
+        7.644,
+        8.663,
+        9.682,
+        10.701,
+        11.72
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T14:04:53Z"
     },
     {
       "file": "IMG_4519.MOV",
@@ -5934,9 +6182,47 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "The mental aspect of the world. The mental aspect of the relationship. The relationship is...",
+      "description": "The mental aspect of the world. The mental aspect of the relationship. The relationship is...\n\nA collection of dried cacao beans are spread out on a white plate for inspection, with a hand picking one up to show it closely.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A collection of dried cacao beans are spread out on a white plate for inspection, with a hand picking one up to show it closely.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "cacao_bean",
+        "plate",
+        "hand",
+        "pruning_shears"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T14:05:06Z"
     },
     {
       "file": "IMG_4520.HEIC",
@@ -6016,9 +6302,43 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": true,
-      "description": null,
+      "description": "A handheld camera moves across a white surface where dried cacao beans are spread out for inspection. Several white plastic chairs and orange-handled tools are visible in the blurred background.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera moves across a white surface where dried cacao beans are spread out for inspection. Several white plastic chairs and orange-handled tools are visible in the blurred background.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao_bean",
+        "table",
+        "chair",
+        "tool"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T14:05:21Z"
     },
     {
       "file": "IMG_4523.MOV",
@@ -6040,9 +6360,45 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "the funders' infection, under fermentation, perfectly fermented with no fungus.",
+      "description": "the funders' infection, under fermentation, perfectly fermented with no fungus.\n\nA handheld close-up video showing roasted cacao beans placed in a wooden cut-test board for quality inspection. The camera moves across the board, revealing different beans that have been sliced open to show their internal structure.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A handheld close-up video showing roasted cacao beans placed in a wooden cut-test board for quality inspection. The camera moves across the board, revealing different beans that have been sliced open to show their internal structure.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "cacao_bean",
+        "wooden_board"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "roasted",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T14:05:35Z"
     },
     {
       "file": "IMG_4524.MOV",
@@ -6064,9 +6420,39 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "And this is the good ones are here, these are not good, let's see",
+      "description": "And this is the good ones are here, these are not good, let's see\n\nA person's hand points to and touches roasted cacao beans arranged in a wooden sorting tray. The tray features numerous carved indentations for individual beans.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A person's hand points to and touches roasted cacao beans arranged in a wooden sorting tray. The tray features numerous carved indentations for individual beans.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "cacao_bean",
+        "hand",
+        "sorting_tray",
+        "scale"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "roasted",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T14:05:43Z"
     },
     {
       "file": "IMG_4525.MOV",
@@ -6088,9 +6474,40 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "Hmm, very balanced smell. This is a fungus. Very acidic smell. Okay, got it.",
+      "description": "Hmm, very balanced smell. This is a fungus. Very acidic smell. Okay, got it.\n\nA man in a black t-shirt stands outdoors, holding a single dried cacao bean up to his nose to smell it.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A man in a black t-shirt stands outdoors, holding a single dried cacao bean up to his nose to smell it.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao bean"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        1.5,
+        2.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T14:05:57Z"
     },
     {
       "file": "IMG_4526.MOV",
@@ -6112,9 +6529,32 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "Let's go.",
+      "description": "Let's go.\n\nA woman speaks into a microphone during an outdoor gathering under a large tree, with a television screen showing a presentation in the background.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A woman speaks into a microphone during an outdoor gathering under a large tree, with a television screen showing a presentation in the background.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "woman",
+        "man",
+        "microphone",
+        "television",
+        "table",
+        "chairs",
+        "audience"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T14:06:05Z"
     },
     {
       "file": "IMG_4527.MOV",
@@ -6136,9 +6576,33 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "I'm Ayara Cardoso for those who don't know me Guys, let's get back to work",
+      "description": "I'm Ayara Cardoso for those who don't know me Guys, let's get back to work\n\nA woman and a man give a presentation outdoors about cacao cultivation using a television screen as a visual aid. The camera pans from the woman speaking into a microphone to the screen and then to the man standing nearby.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A woman and a man give a presentation outdoors about cacao cultivation using a television screen as a visual aid. The camera pans from the woman speaking into a microphone to the screen and then to the man standing nearby.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "woman",
+        "man",
+        "television",
+        "microphone",
+        "speaker",
+        "chairs",
+        "table"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T14:06:13Z"
     },
     {
       "file": "IMG_4528.HEIC",
@@ -6379,9 +6843,39 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "to address the needy according to the needy of the project. It's not just to get there, to sell, I have this good package here. No, we ask, how is it there? What can we do? How is the financial issue going? So, we have set up, biologists, for example, both for the issue of control and the loss of money. Of course, I'm not talking about milk. I'm not talking about milk.",
+      "description": "to address the needy according to the needy of the project. It's not just to get there, to sell, I have this good package here. No, we ask, how is it there? What can we do? How is the financial issue going? So, we have set up, biologists, for example, both for the issue of control and the loss of money. Of course, I'm not talking about milk. I'm not talking about milk.\n\nA woman gives a presentation outdoors using a microphone and a television screen showing microbiological samples. The video alternates between shots of the speaker and the display screen.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A woman gives a presentation outdoors using a microphone and a television screen showing microbiological samples. The video alternates between shots of the speaker and the display screen.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "microphone",
+        "television",
+        "speaker",
+        "table",
+        "motorcycle"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.196,
+        3.589,
+        5.981,
+        8.374,
+        10.766,
+        13.159,
+        15.551,
+        17.944,
+        20.336,
+        22.729,
+        25.121,
+        27.514
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T14:06:35Z"
     },
     {
       "file": "IMG_4536.HEIC",
@@ -6647,9 +7141,40 @@
       "transcription_lang": "en",
       "translation_of_lang": "pt",
       "silent": false,
-      "description": "So they're getting ready for the purple pot breaking competition.",
+      "description": "So they're getting ready for the purple pot breaking competition.\n\nA group of people are gathered outdoors under a tent, where several white sacks are being unloaded from a truck and placed on the ground. A television screen is set up on a table in the background showing a video.",
       "status": "ARCHIVED",
-      "yt_id": null
+      "yt_id": null,
+      "visual_attempts": 1,
+      "visual_description": "A group of people are gathered outdoors under a tent, where several white sacks are being unloaded from a truck and placed on the ground. A television screen is set up on a table in the background showing a video.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "white sacks",
+        "truck",
+        "television",
+        "tent"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T14:06:44Z"
     },
     {
       "file": "IMG_4545.MOV",
