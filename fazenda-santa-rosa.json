@@ -946,7 +946,7 @@
       "duration_s": null,
       "source_zip": "fazenda_santa_rosa.zip",
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/fazenda-santa-rosa/IMG_8316.MOV",
-      "visual_attempts": 2,
+      "visual_attempts": 3,
       "visual_error": "no usable duration (None)"
     },
     {
