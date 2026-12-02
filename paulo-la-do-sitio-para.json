@@ -697,7 +697,38 @@
       ],
       "yt_id": "xfl9118N5AU",
       "uploaded_at": "2026-08-31T00:00:00Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3899.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3899.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures the harvest of yellow cacao pods in an outdoor plantation, showing pods on the ground and being collected into a wheelbarrow.",
+      "description": "A handheld video captures the harvest of yellow cacao pods in an outdoor plantation, showing pods on the ground and being collected into a wheelbarrow.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao pods",
+        "wheelbarrow",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T20:41:05Z"
     },
     {
       "file": "IMG_3900.MOV",
@@ -712,7 +743,50 @@
       ],
       "yt_id": "c72Sxq13G1I",
       "uploaded_at": "2026-08-31T00:00:00Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3900.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3900.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people are in a cacao grove where they are harvesting and opening ripe cacao pods to inspect the wet beans inside.",
+      "description": "A group of people are in a cacao grove where they are harvesting and opening ripe cacao pods to inspect the wet beans inside.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao pod",
+        "cacao tree",
+        "wet beans"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        2.991,
+        8.973,
+        14.956,
+        20.938,
+        26.92,
+        32.902,
+        38.884,
+        44.867,
+        50.849,
+        56.831,
+        62.813,
+        68.796
+      ],
+      "frame_times": [
+        2.991,
+        8.973,
+        14.956,
+        20.938,
+        26.92,
+        32.902,
+        38.884,
+        44.867,
+        50.849,
+        56.831,
+        62.813,
+        68.796
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T20:41:30Z"
     },
     {
       "file": "IMG_3901.MOV",
@@ -726,7 +800,37 @@
       ],
       "yt_id": "ARgEJUek63A",
       "uploaded_at": "2026-08-31T00:00:00Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3901.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3901.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man stands in an outdoor setting with cacao pods hanging from trees behind him while he tastes a white cacao bean.",
+      "description": "A man stands in an outdoor setting with cacao pods hanging from trees behind him while he tastes a white cacao bean.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao pods",
+        "cacao bean"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T20:41:47Z"
     },
     {
       "file": "IMG_3902.MOV",
@@ -741,7 +845,47 @@
       ],
       "yt_id": "iSI_2IIZAZo",
       "uploaded_at": "2026-08-31T00:00:00Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3902.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3902.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person stands near a pile of harvested yellow and green cacao pods on a forest floor covered in dry leaves. The camera shifts from the pods to a man in a blue shirt standing in the plantation.",
+      "description": "A person stands near a pile of harvested yellow and green cacao pods on a forest floor covered in dry leaves. The camera shifts from the pods to a man in a blue shirt standing in the plantation.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_pod",
+        "forest",
+        "tree"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.538,
+        1.614,
+        2.69,
+        3.765,
+        8.069,
+        9.145,
+        10.22,
+        11.296,
+        12.372
+      ],
+      "frame_times": [
+        0.538,
+        1.614,
+        2.69,
+        3.765,
+        4.841,
+        5.917,
+        6.993,
+        8.069,
+        9.145,
+        10.22,
+        11.296,
+        12.372
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T20:42:10Z"
     },
     {
       "file": "IMG_3908.MOV",
@@ -758,7 +902,50 @@
       ],
       "yt_id": "StfWJS_AnTg",
       "uploaded_at": "2026-08-31T17:35:46Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3908.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3908.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures several people in a cacao grove, with some holding harvested pods and others standing near piles of yellow cacao pods on the ground.",
+      "description": "A handheld video captures several people in a cacao grove, with some holding harvested pods and others standing near piles of yellow cacao pods on the ground.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_pod",
+        "cacao_tree",
+        "forest_floor"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        10.578,
+        31.735,
+        52.891,
+        74.048,
+        95.204,
+        116.361,
+        137.517,
+        158.674,
+        179.83,
+        200.987,
+        222.144,
+        243.3
+      ],
+      "frame_times": [
+        10.578,
+        31.735,
+        52.891,
+        74.048,
+        95.204,
+        116.361,
+        137.517,
+        158.674,
+        179.83,
+        200.987,
+        222.144,
+        243.3
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T20:42:31Z"
     },
     {
       "file": "IMG_3909.MOV",
@@ -772,7 +959,49 @@
       ],
       "yt_id": "4VF_rd025KA",
       "uploaded_at": "2026-08-31T17:55:53Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3909.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3909.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a blue polo shirt stands in a cacao grove and uses hand gestures while speaking to the camera. Green cacao pods are visible growing on the trees behind him, and some harvested yellow pods are on the ground in the background.",
+      "description": "A man in a blue polo shirt stands in a cacao grove and uses hand gestures while speaking to the camera. Green cacao pods are visible growing on the trees behind him, and some harvested yellow pods are on the ground in the background.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao trees",
+        "cacao pods"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        3.367,
+        10.1,
+        16.834,
+        23.567,
+        30.301,
+        37.034,
+        43.768,
+        50.501,
+        57.235,
+        63.968,
+        70.701,
+        77.435
+      ],
+      "frame_times": [
+        3.367,
+        10.1,
+        16.834,
+        23.567,
+        30.301,
+        37.034,
+        43.768,
+        50.501,
+        57.235,
+        63.968,
+        70.701,
+        77.435
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T20:42:55Z"
     },
     {
       "file": "IMG_3910.MOV",
@@ -786,7 +1015,49 @@
       ],
       "yt_id": "GQd4Hy57YtQ",
       "uploaded_at": "2026-08-31T18:01:59Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3910.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3910.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a blue polo shirt stands in a cacao grove and speaks to the camera while gesturing with his hands. The ground is covered in dry leaves and several yellow cacao pods are visible in the background.",
+      "description": "A man in a blue polo shirt stands in a cacao grove and speaks to the camera while gesturing with his hands. The ground is covered in dry leaves and several yellow cacao pods are visible in the background.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao grove",
+        "cacao pods"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        1.328,
+        3.983,
+        6.638,
+        9.293,
+        11.948,
+        14.603,
+        17.258,
+        19.914,
+        22.569,
+        25.224,
+        27.879,
+        30.534
+      ],
+      "frame_times": [
+        1.328,
+        3.983,
+        6.638,
+        9.293,
+        11.948,
+        14.603,
+        17.258,
+        19.914,
+        22.569,
+        25.224,
+        27.879,
+        30.534
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T20:43:12Z"
     },
     {
       "file": "IMG_3911.MOV",
@@ -800,7 +1071,45 @@
       ],
       "yt_id": "DGNKdHxxDE0",
       "uploaded_at": "2026-08-31T18:06:04Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3911.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3911.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a blue polo shirt and a man in an orange polo shirt are seen in a cacao grove, with the man in blue gesturing and speaking toward the camera. Cacao pods are visible both growing on trees and harvested in piles on the ground.",
+      "description": "A man in a blue polo shirt and a man in an orange polo shirt are seen in a cacao grove, with the man in blue gesturing and speaking toward the camera. Cacao pods are visible both growing on trees and harvested in piles on the ground.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao tree",
+        "cacao pod",
+        "forest floor"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        2.748,
+        13.741,
+        19.237,
+        24.734,
+        30.23,
+        35.727,
+        46.719
+      ],
+      "frame_times": [
+        2.748,
+        8.245,
+        13.741,
+        19.237,
+        24.734,
+        30.23,
+        35.727,
+        41.223,
+        46.719,
+        52.216,
+        57.712,
+        63.208
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T20:43:43Z"
     },
     {
       "file": "IMG_3912.MOV",
@@ -815,7 +1124,50 @@
       ],
       "yt_id": "hc8yfQv7iZg",
       "uploaded_at": "2026-08-31T18:34:11Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3912.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3912.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in an orange shirt and a man in a blue shirt stand in a cacao grove near a pile of harvested pods.",
+      "description": "A man in an orange shirt and a man in a blue shirt stand in a cacao grove near a pile of harvested pods.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_tree",
+        "cacao_pod",
+        "leaves"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        2.197,
+        6.59,
+        10.983,
+        15.377,
+        19.77,
+        24.163,
+        28.557,
+        32.95,
+        37.343,
+        41.737,
+        46.13,
+        50.523
+      ],
+      "frame_times": [
+        2.197,
+        6.59,
+        10.983,
+        15.377,
+        19.77,
+        24.163,
+        28.557,
+        32.95,
+        37.343,
+        41.737,
+        46.13,
+        50.523
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T20:44:05Z"
     },
     {
       "file": "IMG_3913.MOV",
@@ -830,7 +1182,37 @@
       ],
       "yt_id": "S-w8d-WNPqk",
       "uploaded_at": "2026-08-31T18:36:17Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3913.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3913.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people are gathered outdoors at a cacao processing site, where an older man points to a banner with logos and a young man speaks to the camera.",
+      "description": "A group of people are gathered outdoors at a cacao processing site, where an older man points to a banner with logos and a young man speaks to the camera.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "banner",
+        "wooden structure",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.187,
+        3.561,
+        5.935,
+        8.31,
+        10.684,
+        13.058,
+        15.432,
+        17.806,
+        20.18,
+        22.555,
+        24.929,
+        27.303
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T20:44:26Z"
     },
     {
       "file": "IMG_3914.MOV",
@@ -844,7 +1226,49 @@
       ],
       "yt_id": "mldzClzD2XM",
       "uploaded_at": "2026-08-31T18:38:22Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3914.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3914.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A video showing an older man and a younger man talking in a cacao plantation, with the older man gesturing toward the trees.",
+      "description": "A video showing an older man and a younger man talking in a cacao plantation, with the older man gesturing toward the trees.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao tree",
+        "cacao pod"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        2.948,
+        8.845,
+        14.742,
+        20.639,
+        26.536,
+        32.432,
+        38.329,
+        44.226,
+        50.123,
+        56.02,
+        61.916,
+        67.813
+      ],
+      "frame_times": [
+        2.948,
+        8.845,
+        14.742,
+        20.639,
+        26.536,
+        32.432,
+        38.329,
+        44.226,
+        50.123,
+        56.02,
+        61.916,
+        67.813
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T20:44:53Z"
     },
     {
       "file": "IMG_3915.MOV",
@@ -859,7 +1283,36 @@
       ],
       "yt_id": "MnBU0Meshl8",
       "uploaded_at": "2026-08-31T18:40:27Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3915.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3915.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a blue shirt stands next to wooden fermentation boxes and a large covered drying bed at a cacao farm.",
+      "description": "A man in a blue shirt stands next to wooden fermentation boxes and a large covered drying bed at a cacao farm.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "fermentation_box",
+        "drying_bed",
+        "banana_leaves"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.042,
+        3.127,
+        5.211,
+        7.296,
+        9.381,
+        11.465,
+        13.55,
+        15.634,
+        17.719,
+        19.804,
+        21.888,
+        23.973
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T20:45:11Z"
     },
     {
       "file": "IMG_3916.MOV",
@@ -874,7 +1327,36 @@
       ],
       "yt_id": "VPm4lH9jpco",
       "uploaded_at": "2026-08-31T18:42:32Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3916.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3916.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person inspects a wooden fermentation box lined with dried banana leaves, while another person looks into the box from above.",
+      "description": "A person inspects a wooden fermentation box lined with dried banana leaves, while another person looks into the box from above.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "fermentation_box",
+        "banana_leaves",
+        "ants"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "frame_times": [
+        1.519,
+        4.558,
+        7.597,
+        10.636,
+        13.674,
+        16.713,
+        19.752,
+        22.791,
+        25.829,
+        28.868,
+        31.907,
+        34.946
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T20:45:36Z"
     },
     {
       "file": "IMG_3917.MOV",
@@ -888,7 +1370,37 @@
       ],
       "yt_id": "oJq806sikDQ",
       "uploaded_at": "2026-08-31T18:42:37Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3917.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3917.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people inspect empty wooden fermentation boxes under a corrugated roof, eventually discovering a wasp nest attached to the structure.",
+      "description": "A group of people inspect empty wooden fermentation boxes under a corrugated roof, eventually discovering a wasp nest attached to the structure.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "fermentation_box",
+        "wasp_nest",
+        "truck",
+        "bucket"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.817,
+        2.452,
+        4.086,
+        5.721,
+        7.356,
+        8.99,
+        10.625,
+        12.259,
+        13.894,
+        15.529,
+        17.163,
+        18.798
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T20:46:05Z"
     },
     {
       "file": "IMG_3918.MOV",
@@ -903,7 +1415,32 @@
       ],
       "yt_id": "Z3wmPa3v1RY",
       "uploaded_at": "2026-08-31T18:44:41Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3918.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3918.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a white t-shirt and cap is shown adjusting wooden slats in a fermentation box structure under a translucent roof. The camera pans from the man to the empty interior of the wooden fermentation compartments.",
+      "description": "A man in a white t-shirt and cap is shown adjusting wooden slats in a fermentation box structure under a translucent roof. The camera pans from the man to the empty interior of the wooden fermentation compartments.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "fermentation_box",
+        "bucket"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T20:46:21Z"
     },
     {
       "file": "IMG_3919.MOV",
@@ -915,7 +1452,29 @@
       "objects": [],
       "yt_id": "72cUAVTmTdo",
       "uploaded_at": "2026-08-31T18:44:46Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3919.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_3919.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A close-up video shows a paper wasp nest attached to the underside of a wooden structure in an outdoor setting. Several wasps are active on the surface of the honeycomb-like nest.",
+      "description": "A close-up video shows a paper wasp nest attached to the underside of a wooden structure in an outdoor setting. Several wasps are active on the surface of the honeycomb-like nest.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "wasps",
+        "wasp nest",
+        "wood",
+        "vegetation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T20:46:40Z"
     },
     {
       "file": "IMG_3920.MOV",
