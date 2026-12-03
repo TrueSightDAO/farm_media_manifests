@@ -2,12 +2,19 @@
  "schemaVersion": 1,
  "hero": {
   "type": "image",
-  "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9642.jpg",
-  "alt": "IMG_9642",
-  "latitude": -3.5402,
-  "longitude": -51.1454
+  "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9622.jpg",
+  "alt": "IMG_9622",
+  "latitude": -3.5292,
+  "longitude": -51.1452
  },
  "gallery": [
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9622.jpg",
+   "alt": "IMG_9622",
+   "latitude": -3.5292,
+   "longitude": -51.1452
+  },
   {
    "type": "youtube",
    "videoId": "fL_9DhOnVQE",
@@ -33,6 +40,13 @@
    "caption": "Pacajá · plot N-06-66 — A man and a boy walk through a cacao plantation under a bright sky. The video includes a brief selfie shot of the man before returning to follow them through the rows of trees."
   },
   {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9626.jpg",
+   "alt": "IMG_9626",
+   "latitude": -3.5393,
+   "longitude": -51.1447
+  },
+  {
    "type": "youtube",
    "videoId": "V4BskLlDYbM",
    "title": "IMG_9627 (13 s)",
@@ -49,12 +63,66 @@
    "caption": "Pacajá · plot N-06-66 — Two people walk through a cacao plantation with a ground covered in dry leaves, followed by a close-up of a man speaking to the camera."
   },
   {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9629.jpg",
+   "alt": "IMG_9629",
+   "latitude": -3.5394,
+   "longitude": -51.1453
+  },
+  {
    "type": "youtube",
    "videoId": "-kjuAqLjfaQ",
    "title": "IMG_9630 (34 s)",
    "latitude": -3.5394,
    "longitude": -51.1453,
    "caption": "Pacajá · plot N-06-66 — Two men walk through a cacao plantation with mature trees and fallen leaves on the ground. One man wears a wide-brimmed sun hat and uses a smartphone while the other wears a baseball cap."
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9632.jpg",
+   "alt": "IMG_9632"
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9633.jpg",
+   "alt": "IMG_9633",
+   "latitude": -3.5392,
+   "longitude": -51.1453
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9634.jpg",
+   "alt": "IMG_9634",
+   "latitude": -3.5392,
+   "longitude": -51.1455
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9635.jpg",
+   "alt": "IMG_9635",
+   "latitude": -3.5393,
+   "longitude": -51.1455
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9636.jpg",
+   "alt": "IMG_9636",
+   "latitude": -3.5395,
+   "longitude": -51.1455
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9638.jpg",
+   "alt": "IMG_9638",
+   "latitude": -3.5394,
+   "longitude": -51.1455
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9639.jpg",
+   "alt": "IMG_9639",
+   "latitude": -3.5396,
+   "longitude": -51.1455
   },
   {
    "type": "youtube",
@@ -104,12 +172,33 @@
    "caption": "Pacajá · plot N-06-66 — A handheld video captures a cacao plantation, starting with views up into the canopy and transitioning to people standing in a field with cacao trees and banana plants."
   },
   {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9647.jpg",
+   "alt": "IMG_9647",
+   "latitude": -3.54,
+   "longitude": -51.145
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9648.jpg",
+   "alt": "IMG_9648",
+   "latitude": -3.5399,
+   "longitude": -51.145
+  },
+  {
    "type": "youtube",
    "videoId": "DgnC1biqtds",
    "title": "IMG_9649 (27 s)",
    "latitude": -3.5398,
    "longitude": -51.145,
    "caption": "Pacajá · plot N-06-66 — A man in a sun hat stands in a cacao plantation, gesturing toward a tall tree and then walking through the grove with a child."
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9650.jpg",
+   "alt": "IMG_9650",
+   "latitude": -3.5395,
+   "longitude": -51.1446
   },
   {
    "type": "youtube",
@@ -126,6 +215,27 @@
    "latitude": -3.5369,
    "longitude": -51.1443,
    "caption": "Pacajá · plot N-06-66 — A man in a black t-shirt stands in front of a massive, moss-covered tree in a forest, gesturing towards its height. The camera tilts up to show the full scale of the tree trunk and its canopy."
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9654.jpg",
+   "alt": "IMG_9654",
+   "latitude": -3.5369,
+   "longitude": -51.1443
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9655.jpg",
+   "alt": "IMG_9655",
+   "latitude": -3.5369,
+   "longitude": -51.1443
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9656.jpg",
+   "alt": "IMG_9656",
+   "latitude": -3.5369,
+   "longitude": -51.1443
   },
   {
    "type": "youtube",
@@ -174,6 +284,13 @@
    "longitude": -51.1436
   },
   {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9663.jpg",
+   "alt": "IMG_9663",
+   "latitude": -3.5367,
+   "longitude": -51.1436
+  },
+  {
    "type": "youtube",
    "videoId": "0ouizRdR1MY",
    "title": "IMG_9664 (48 s)",
@@ -197,6 +314,13 @@
    "longitude": -51.1433
   },
   {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9667.jpg",
+   "alt": "IMG_9667",
+   "latitude": -3.5367,
+   "longitude": -51.1433
+  },
+  {
    "type": "youtube",
    "videoId": "O3xxud1Y7eE",
    "title": "IMG_9668 (34 s)",
@@ -214,8 +338,36 @@
   },
   {
    "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9670.jpg",
+   "alt": "IMG_9670",
+   "latitude": -3.5366,
+   "longitude": -51.1436
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9671.jpg",
+   "alt": "IMG_9671",
+   "latitude": -3.5366,
+   "longitude": -51.1436
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9672.jpg",
+   "alt": "IMG_9672",
+   "latitude": -3.5366,
+   "longitude": -51.1436
+  },
+  {
+   "type": "image",
    "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9673.jpg",
    "alt": "IMG_9673",
+   "latitude": -3.5298,
+   "longitude": -51.1451
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9674.jpg",
+   "alt": "IMG_9674",
    "latitude": -3.5298,
    "longitude": -51.1451
   },
@@ -231,6 +383,13 @@
    "type": "image",
    "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9676.jpg",
    "alt": "IMG_9676",
+   "latitude": -3.5299,
+   "longitude": -51.1451
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9677.jpg",
+   "alt": "IMG_9677",
    "latitude": -3.5299,
    "longitude": -51.1451
   },
@@ -262,6 +421,34 @@
    "type": "image",
    "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9682.jpg",
    "alt": "IMG_9682",
+   "latitude": -3.5295,
+   "longitude": -51.1452
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9683.jpg",
+   "alt": "IMG_9683",
+   "latitude": -3.5295,
+   "longitude": -51.1452
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9684.jpg",
+   "alt": "IMG_9684",
+   "latitude": -3.5295,
+   "longitude": -51.1452
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9685.jpg",
+   "alt": "IMG_9685",
+   "latitude": -3.5295,
+   "longitude": -51.1452
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/sitio-torres-pacaja-para-IMG_9686.jpg",
+   "alt": "IMG_9686",
    "latitude": -3.5295,
    "longitude": -51.1452
   },
