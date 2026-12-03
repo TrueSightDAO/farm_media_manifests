@@ -38,7 +38,28 @@
       "gps_raw": "3 deg 17' 45.96\" S, 52 deg 34' 59.52\" W, 116.58 m Above Sea Level",
       "duration_s": 4.5,
       "size_bytes": 6328847,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-1/IMG_7622.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-1/IMG_7622.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a field where young cacao saplings have been planted, showing irrigation lines and surrounding tropical vegetation.",
+      "description": "A handheld camera pans across a field where young cacao saplings have been planted, showing irrigation lines and surrounding tropical vegetation.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao saplings",
+        "irrigation pipes",
+        "trees",
+        "field"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T01:04:59Z"
     },
     {
       "file": "plot1/rancho maranta plot 1/IMG_7623.MOV",
@@ -50,7 +71,30 @@
       "gps_raw": "3 deg 17' 45.96\" S, 52 deg 34' 59.52\" W, 119.009 m Above Sea Level",
       "duration_s": 6.4,
       "size_bytes": 9726160,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-1/IMG_7623.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-1/IMG_7623.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a field of young cacao saplings planted in dry soil with a blue irrigation pipe running through the area.",
+      "description": "A handheld camera pans across a field of young cacao saplings planted in dry soil with a blue irrigation pipe running through the area.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao saplings",
+        "irrigation pipe",
+        "field",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T01:05:11Z"
     },
     {
       "file": "plot1/rancho maranta plot 1/IMG_7625.HEIC",
@@ -83,7 +127,37 @@
       "duration_s": 27.0,
       "size_bytes": 41746098,
       "yt_id": "NZThWnbWZE8",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-1/IMG_7621.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-1/IMG_7621.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a rural property showing a makeshift shelter with construction materials, a brick building under construction, and various farm equipment in a field.",
+      "description": "A handheld camera pans across a rural property showing a makeshift shelter with construction materials, a brick building under construction, and various farm equipment in a field.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cement_bags",
+        "construction_site",
+        "trees",
+        "farm_equipment"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.125,
+        3.375,
+        5.625,
+        7.875,
+        10.125,
+        12.375,
+        14.625,
+        16.875,
+        19.125,
+        21.375,
+        23.625,
+        25.875
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T01:05:29Z"
     },
     {
       "file": "plot1/rancho maranta plot 1/IMG_7624.HEIC",
