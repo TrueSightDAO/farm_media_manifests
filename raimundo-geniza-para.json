@@ -25,7 +25,9 @@
       "sha256": "30e107172ec3e4609546efef22ee012417cedf6618ca202b3f0ee81af7d416c6",
       "size_bytes": 24565129,
       "yt_id": "HQOcuvdXVHs",
-      "title": "Sítio Raimundo & Geniza — IMG_8206 (Uruará, Pará)"
+      "title": "Sítio Raimundo & Geniza — IMG_8206 (Uruará, Pará)",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8209.MOV",
@@ -38,7 +40,9 @@
       "sha256": "912c2e5cc33923789c059e92d3771d5433e969b21fb69b63dd478f8cf6faa81b",
       "size_bytes": 2267502,
       "yt_id": "zMFRPQvYIro",
-      "title": "Sítio Raimundo & Geniza — IMG_8209 (Uruará, Pará)"
+      "title": "Sítio Raimundo & Geniza — IMG_8209 (Uruará, Pará)",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8210.MOV",
