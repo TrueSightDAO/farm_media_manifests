@@ -10854,7 +10854,36 @@
       "transcript_lang": "pt",
       "transcript_chars": 135,
       "transcript": "Mas aí, deixa eu pegar a direção para não... Virar a trefa! Virar! Boa! Que horrível, galera! Pegou? Pegou! Aqui eu sou! Estou um pera!",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1790.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1790.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men work together to lift a large white sack onto one man's shoulder inside a greenhouse-style drying structure.",
+      "description": "Two men work together to lift a large white sack onto one man's shoulder inside a greenhouse-style drying structure.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "sack",
+        "machete",
+        "greenhouse"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "frame_times": [
+        0.547,
+        1.643,
+        2.737,
+        3.833,
+        4.928,
+        6.022,
+        7.117,
+        8.213,
+        9.307,
+        10.402,
+        11.498,
+        12.592
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T21:30:00Z"
     },
     {
       "file": "IMG_1791.MOV",
@@ -10872,7 +10901,36 @@
       "transcript_lang": "pt",
       "transcript_chars": 82,
       "transcript": "e aí ele vem oh oh tranquilo, tranquilo dá pra descer por um calor dá mais boa boa",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1791.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1791.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A worker carries a large white sack down a set of stairs and loads it into the back of a pickup truck.",
+      "description": "A worker carries a large white sack down a set of stairs and loads it into the back of a pickup truck.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "worker",
+        "sack",
+        "pickup truck",
+        "machete"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "frame_times": [
+        1.373,
+        4.12,
+        6.867,
+        9.613,
+        12.36,
+        15.107,
+        17.853,
+        20.6,
+        23.347,
+        26.093,
+        28.84,
+        31.587
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T21:30:21Z"
     },
     {
       "file": "IMG_1792.MOV",
@@ -10890,7 +10948,39 @@
       "transcript_lang": "pt",
       "transcript_chars": 87,
       "transcript": "e aí vem a segunda volta e esse é o nosso enta... 90kg de loja e loja bom ahahah, gaudi",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1792.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1792.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A worker carries a large white sack down a set of stairs and loads it into the back of a pickup truck, where another man helps secure the cargo cover.",
+      "description": "A worker carries a large white sack down a set of stairs and loads it into the back of a pickup truck, where another man helps secure the cargo cover.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "sack",
+        "pickup truck",
+        "stairs"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        31.253
+      ],
+      "frame_times": [
+        3.473,
+        10.418,
+        17.363,
+        24.308,
+        31.253,
+        38.198,
+        45.142,
+        52.088,
+        59.032,
+        65.978,
+        72.922,
+        79.868
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T21:30:44Z"
     },
     {
       "file": "IMG_1793.MOV",
@@ -10908,7 +10998,37 @@
       "transcript_lang": "pt",
       "transcript_chars": 153,
       "transcript": "Podia pegar aquele spoiler, né? Ah, mas já botou no carro. É, botou o cacau no carro, mas não tinha lá. Olha, eu gosto da manhã, mas tem lá. Amanhã como?",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1793.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1793.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man stands on a concrete balcony overlooking a lush tropical landscape with cacao trees and banana plants. He is seen adjusting a hammock tied to a wooden post.",
+      "description": "A man stands on a concrete balcony overlooking a lush tropical landscape with cacao trees and banana plants. He is seen adjusting a hammock tied to a wooden post.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "hammock",
+        "cacao trees",
+        "banana plant",
+        "balcony"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5,
+        11.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T21:31:07Z"
     },
     {
       "file": "IMG_1794.MOV",
@@ -10926,7 +11046,36 @@
       "transcript_lang": "pt",
       "transcript_chars": 49,
       "transcript": "Ah, é? Flávio? Ah, é? Ok, ok. Ok. Eu vou. Ok. Ok.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1794.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1794.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man sits in a green and black hammock outdoors before standing up and walking away. The camera follows his movement as he exits the frame.",
+      "description": "A man sits in a green and black hammock outdoors before standing up and walking away. The camera follows his movement as he exits the frame.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "hammock",
+        "building",
+        "stairs"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.613,
+        1.839,
+        3.065,
+        4.29,
+        5.516,
+        6.742,
+        7.968,
+        9.194,
+        10.42,
+        11.645,
+        12.871,
+        14.097
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T21:31:26Z"
     },
     {
       "file": "IMG_1795.MOV",
@@ -10944,7 +11093,36 @@
       "transcript_lang": "pt",
       "transcript_chars": 164,
       "transcript": "Agora é só a hora de calmar, enquanto espere para ir à Ile-au para descer. Agora é a hora de descer, enquanto espere para ir à Ile-au para descer as bolas de cacao.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1795.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1795.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing a black t-shirt with yellow text and glasses is sitting in a green and black patterned hammock outdoors.",
+      "description": "A man wearing a black t-shirt with yellow text and glasses is sitting in a green and black patterned hammock outdoors.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "hammock",
+        "glasses",
+        "t-shirt"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.61,
+        1.829,
+        3.048,
+        4.267,
+        5.486,
+        6.705,
+        7.925,
+        9.144,
+        10.363,
+        11.582,
+        12.801,
+        14.02
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T21:31:42Z"
     },
     {
       "file": "IMG_1796.MOV",
@@ -10962,7 +11140,28 @@
       "transcript_lang": "pt",
       "transcript_chars": 46,
       "transcript": "Depois de um dia de calor, vamos para o Katao.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1796.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1796.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person rests in a green and black hammock on a porch overlooking a lush cacao plantation. The camera pans slightly across the tropical landscape under a clear blue sky.",
+      "description": "A person rests in a green and black hammock on a porch overlooking a lush cacao plantation. The camera pans slightly across the tropical landscape under a clear blue sky.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "hammock",
+        "cacao trees",
+        "porch",
+        "banana tree"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T21:31:48Z"
     },
     {
       "file": "IMG_1797.MOV",
@@ -10980,7 +11179,29 @@
       "transcript_lang": "pt",
       "transcript_chars": 85,
       "transcript": "Nós calmo um pouco antes de cobrirmos para a ilhaosca e descermos o cacao em um arco.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1797.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1797.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man lies in a green and black patterned hammock while speaking directly to the camera. He makes a peace sign in the first frame and rests his head on his hand in subsequent frames.",
+      "description": "A man lies in a green and black patterned hammock while speaking directly to the camera. He makes a peace sign in the first frame and rests his head on his hand in subsequent frames.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "hammock"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T21:32:00Z"
     },
     {
       "file": "IMG_1798.MOV",
@@ -10998,7 +11219,26 @@
       "transcript_lang": "pt",
       "transcript_chars": 22,
       "transcript": "After a hot day's work",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1798.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1798.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man is lying down in a green and black patterned hammock, looking directly into the camera and speaking.",
+      "description": "A man is lying down in a green and black patterned hammock, looking directly into the camera and speaking.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "hammock",
+        "glasses"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T21:32:08Z"
     },
     {
       "file": "IMG_1799.MOV",
@@ -11016,7 +11256,27 @@
       "transcript_lang": "pt",
       "transcript_chars": 46,
       "transcript": "Depois de um dia de feitos, ficamos com calma!",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1799.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1799.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man lies in a green and black patterned hammock while speaking directly to a handheld camera.",
+      "description": "A man lies in a green and black patterned hammock while speaking directly to a handheld camera.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "hammock",
+        "sunglasses"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T21:32:16Z"
     },
     {
       "file": "IMG_1800.MOV",
@@ -11034,7 +11294,29 @@
       "transcript_lang": "pt",
       "transcript_chars": 70,
       "transcript": "do farm, antes de irmos para a ilha, para retirar o cacau em sua casa.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1800.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1800.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a tropical landscape from a balcony, showing a person resting in a hammock overlooking a cacao plantation.",
+      "description": "A handheld camera pans across a tropical landscape from a balcony, showing a person resting in a hammock overlooking a cacao plantation.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "hammock",
+        "cacao trees",
+        "banana tree",
+        "balcony"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T21:32:24Z"
     },
     {
       "file": "IMG_1801.MOV",
@@ -11052,7 +11334,34 @@
       "transcript_lang": "pt",
       "transcript_chars": 123,
       "transcript": "Então agora nós nos desceramos um pouco antes de nos retirar das bairras de cacau em Ileos. Ah, com o veículo atrás de nós.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1801.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1801.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man lies in a hammock outdoors, speaking to the camera before panning to show a balcony overlooking a lush tropical landscape.",
+      "description": "A man lies in a hammock outdoors, speaking to the camera before panning to show a balcony overlooking a lush tropical landscape.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "hammock",
+        "balcony",
+        "trees",
+        "sky"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T21:32:38Z"
     },
     {
       "file": "IMG_1802.MOV",
@@ -11070,7 +11379,43 @@
       "transcript_lang": "pt",
       "transcript_chars": 41,
       "transcript": "O que é mais bem, é o meu time em Amazon.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1802.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1802.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a balcony overlooking a lush cacao plantation under a bright sky.",
+      "description": "A handheld camera pans across a balcony overlooking a lush cacao plantation under a bright sky.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao tree",
+        "cacao pod",
+        "balcony",
+        "hammock",
+        "banana tree"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T21:32:51Z"
     },
     {
       "file": "IMG_1803.MOV",
@@ -11088,7 +11433,34 @@
       "transcript_lang": "pt",
       "transcript_chars": 0,
       "transcript": "",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1803.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1803.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a balcony overlooking a lush cacao plantation under a blue sky.",
+      "description": "A handheld camera pans across a balcony overlooking a lush cacao plantation under a blue sky.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao trees",
+        "hammock",
+        "balcony",
+        "banana tree",
+        "sky"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        2.5,
+        3.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T21:33:00Z"
     },
     {
       "file": "IMG_1804.MOV",
@@ -11106,7 +11478,37 @@
       "transcript_lang": "pt",
       "transcript_chars": 0,
       "transcript": "",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1804.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1804.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across an outdoor patio area featuring bird statues, a swimming pool with murky water, and a covered porch with laundry hanging.",
+      "description": "A handheld camera pans across an outdoor patio area featuring bird statues, a swimming pool with murky water, and a covered porch with laundry hanging.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "bird statue",
+        "swimming pool",
+        "laundry",
+        "porch",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.833,
+        2.498,
+        4.162,
+        5.828,
+        7.492,
+        9.158,
+        10.822,
+        12.488,
+        14.152,
+        15.818,
+        17.483,
+        19.148
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T21:33:16Z"
     },
     {
       "file": "IMG_1805.MOV",
@@ -11124,7 +11526,45 @@
       "transcript_lang": "pt",
       "transcript_chars": 0,
       "transcript": "",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1805.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1805.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a concrete balcony overlooking a lush tropical landscape with cacao trees and a banana plant. A dark green hammock is strung between wooden posts in the foreground.",
+      "description": "A handheld camera pans across a concrete balcony overlooking a lush tropical landscape with cacao trees and a banana plant. A dark green hammock is strung between wooden posts in the foreground.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "hammock",
+        "cacao tree",
+        "banana plant",
+        "balcony",
+        "forest"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.926,
+        8.332,
+        10.184,
+        12.036,
+        19.442,
+        21.294
+      ],
+      "frame_times": [
+        0.926,
+        2.777,
+        4.629,
+        6.481,
+        8.332,
+        10.184,
+        12.036,
+        13.887,
+        15.739,
+        17.591,
+        19.442,
+        21.294
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T21:33:32Z"
     }
   ]
 }
