@@ -1,6 +1,181 @@
 {
  "schemaVersion": 1,
+ "hero": {
+  "type": "image",
+  "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0360.jpg",
+  "alt": "IMG_0360",
+  "latitude": -14.461280555555556,
+  "longitude": -39.13126388888889
+ },
  "gallery": [
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0360.jpg",
+   "alt": "IMG_0360",
+   "latitude": -14.461280555555556,
+   "longitude": -39.13126388888889
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0362.jpg",
+   "alt": "IMG_0362",
+   "latitude": -14.460891666666665,
+   "longitude": -39.13093611111111
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0363.jpg",
+   "alt": "IMG_0363",
+   "latitude": -14.461144444444443,
+   "longitude": -39.13113055555556
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0364.jpg",
+   "alt": "IMG_0364",
+   "latitude": -14.461130555555554,
+   "longitude": -39.13118611111111
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0365.jpg",
+   "alt": "IMG_0365",
+   "latitude": -14.46111111111111,
+   "longitude": -39.1312
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0366.jpg",
+   "alt": "IMG_0366",
+   "latitude": -14.461102777777777,
+   "longitude": -39.131191666666666
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0367.jpg",
+   "alt": "IMG_0367",
+   "latitude": -14.46111111111111,
+   "longitude": -39.13118611111111
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0368.jpg",
+   "alt": "IMG_0368",
+   "latitude": -14.461102777777777,
+   "longitude": -39.13115
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0378.jpg",
+   "alt": "IMG_0378",
+   "latitude": -14.461549999999999,
+   "longitude": -39.13115555555556
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0381.jpg",
+   "alt": "IMG_0381",
+   "latitude": -14.461258333333333,
+   "longitude": -39.131211111111114
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0384.jpg",
+   "alt": "IMG_0384",
+   "latitude": -14.461244444444445,
+   "longitude": -39.13105
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0385.jpg",
+   "alt": "IMG_0385",
+   "latitude": -14.461252777777776,
+   "longitude": -39.13104722222222
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0393.jpg",
+   "alt": "IMG_0393",
+   "latitude": -14.461224999999999,
+   "longitude": -39.130875
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0395.jpg",
+   "alt": "IMG_0395",
+   "latitude": -14.461219444444444,
+   "longitude": -39.130877777777776
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0396.jpg",
+   "alt": "IMG_0396",
+   "latitude": -14.461219444444444,
+   "longitude": -39.13086944444444
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0398.jpg",
+   "alt": "IMG_0398",
+   "latitude": -14.461219444444444,
+   "longitude": -39.13088333333334
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0399.jpg",
+   "alt": "IMG_0399",
+   "latitude": -14.461219444444444,
+   "longitude": -39.13088888888889
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0416.jpg",
+   "alt": "IMG_0416",
+   "latitude": -14.463541666666666,
+   "longitude": -39.13243888888889
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0422.jpg",
+   "alt": "IMG_0422",
+   "latitude": -14.4636,
+   "longitude": -39.1323
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0424.jpg",
+   "alt": "IMG_0424",
+   "latitude": -14.463580555555556,
+   "longitude": -39.132325
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0425.jpg",
+   "alt": "IMG_0425",
+   "latitude": -14.463580555555556,
+   "longitude": -39.132325
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-6DA1902F-C441-4F7C-B84F-5E9C0BA96E19.jpg",
+   "alt": "6DA1902F-C441-4F7C-B84F-5E9C0BA96E19",
+   "latitude": -14.463580555555556,
+   "longitude": -39.132325
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0427.jpg",
+   "alt": "IMG_0427",
+   "latitude": -14.463438888888888,
+   "longitude": -39.131725
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-clara-bahia-IMG_0432.jpg",
+   "alt": "IMG_0432",
+   "latitude": -14.463497222222221,
+   "longitude": -39.13243611111111
+  },
   {
    "type": "youtube",
    "videoId": "0QB8LpaENLU",
