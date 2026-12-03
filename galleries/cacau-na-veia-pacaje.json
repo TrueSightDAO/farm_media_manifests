@@ -63,6 +63,13 @@
    "longitude": -51.033675
   },
   {
+   "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9500.jpg",
+   "alt": "IMG_9500",
+   "latitude": -3.609358,
+   "longitude": -51.033733
+  },
+  {
    "type": "youtube",
    "videoId": "XGUD9-Czxrg",
    "title": "IMG_9501 (8 s)",
@@ -91,6 +98,13 @@
    "alt": "IMG_9504",
    "latitude": -3.609264,
    "longitude": -51.033661
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9505.jpg",
+   "alt": "IMG_9505",
+   "latitude": -3.609314,
+   "longitude": -51.03365
   },
   {
    "type": "image",
@@ -160,10 +174,66 @@
   },
   {
    "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9515.jpg",
+   "alt": "IMG_9515",
+   "latitude": -3.609283,
+   "longitude": -51.033592
+  },
+  {
+   "type": "image",
    "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9516.jpg",
    "alt": "IMG_9516",
    "latitude": -3.609242,
    "longitude": -51.033572
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9517.jpg",
+   "alt": "IMG_9517",
+   "latitude": -3.609228,
+   "longitude": -51.033603
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9518.jpg",
+   "alt": "IMG_9518",
+   "latitude": -3.609242,
+   "longitude": -51.033578
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9519.jpg",
+   "alt": "IMG_9519",
+   "latitude": -3.609208,
+   "longitude": -51.033519
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9520.jpg",
+   "alt": "IMG_9520",
+   "latitude": -3.608928,
+   "longitude": -51.033394
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9521.jpg",
+   "alt": "IMG_9521",
+   "latitude": -3.608944,
+   "longitude": -51.033578
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9522.jpg",
+   "alt": "IMG_9522",
+   "latitude": -3.608981,
+   "longitude": -51.033839
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9523.jpg",
+   "alt": "IMG_9523",
+   "latitude": -3.609258,
+   "longitude": -51.034236
   },
   {
    "type": "youtube",
@@ -174,12 +244,47 @@
    "caption": "plot N-06-37"
   },
   {
+   "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9525.jpg",
+   "alt": "IMG_9525",
+   "latitude": -3.609192,
+   "longitude": -51.034231
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9526.jpg",
+   "alt": "IMG_9526",
+   "latitude": -3.609478,
+   "longitude": -51.034186
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9527.jpg",
+   "alt": "IMG_9527",
+   "latitude": -3.609697,
+   "longitude": -51.034211
+  },
+  {
    "type": "youtube",
    "videoId": "YCnphzAO3wA",
    "title": "IMG_9528 (37 s)",
    "latitude": -3.6097,
    "longitude": -51.0341,
    "caption": "plot N-06-37"
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9529.jpg",
+   "alt": "IMG_9529",
+   "latitude": -3.609617,
+   "longitude": -51.033864
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9530.jpg",
+   "alt": "IMG_9530",
+   "latitude": -3.609508,
+   "longitude": -51.033969
   },
   {
    "type": "youtube",
@@ -307,6 +412,13 @@
    "caption": "plot N-06-37"
   },
   {
+   "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9548.jpg",
+   "alt": "IMG_9548",
+   "latitude": -3.609353,
+   "longitude": -51.034236
+  },
+  {
    "type": "youtube",
    "videoId": "Jqp5PMCCy60",
    "title": "IMG_9549 (5 s)",
@@ -324,10 +436,31 @@
   },
   {
    "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9551.jpg",
+   "alt": "IMG_9551",
+   "latitude": -3.60875,
+   "longitude": -51.034169
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9552.jpg",
+   "alt": "IMG_9552",
+   "latitude": -3.608539,
+   "longitude": -51.034022
+  },
+  {
+   "type": "image",
    "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9553.jpg",
    "alt": "IMG_9553",
    "latitude": -3.608586,
    "longitude": -51.034019
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/cacau-na-veia-pacaje-IMG_9554.jpg",
+   "alt": "IMG_9554",
+   "latitude": -3.608578,
+   "longitude": -51.034008
   },
   {
    "type": "youtube",
