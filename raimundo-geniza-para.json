@@ -55,7 +55,9 @@
       "sha256": "d449864c376284e6d3329e33257d05f4d1bff9884da62f362a75db0334a5825a",
       "size_bytes": 30318983,
       "yt_id": "YitQkzR8dtY",
-      "title": "Sítio Raimundo & Geniza — IMG_8210 (Uruará, Pará)"
+      "title": "Sítio Raimundo & Geniza — IMG_8210 (Uruará, Pará)",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8215.MOV",
@@ -68,7 +70,9 @@
       "sha256": "b6271ddd88a554da9c592de74a598ae4597c83eb7fb822f203a28084b9e78c2a",
       "size_bytes": 14752197,
       "yt_id": "CBEahJEoYxw",
-      "title": "Sítio Raimundo & Geniza — IMG_8215 (Uruará, Pará)"
+      "title": "Sítio Raimundo & Geniza — IMG_8215 (Uruará, Pará)",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8235.MOV",
@@ -81,7 +85,9 @@
       "sha256": "02b0012998df6051573c0d5683eb9224b6e2cb636b189a71da030d4f0a242a41",
       "size_bytes": 30002572,
       "yt_id": "xAWFfPzVpas",
-      "title": "Sítio Raimundo & Geniza — IMG_8235 (Uruará, Pará)"
+      "title": "Sítio Raimundo & Geniza — IMG_8235 (Uruará, Pará)",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8237.MOV",
@@ -94,7 +100,9 @@
       "sha256": "fe43344c635671a2c6dcf0f1a8a543ec557abb5b68a5fe2696a9d3597512a740",
       "size_bytes": 9045660,
       "yt_id": "XKfM27PJr1c",
-      "title": "Sítio Raimundo & Geniza — IMG_8237 (Uruará, Pará)"
+      "title": "Sítio Raimundo & Geniza — IMG_8237 (Uruará, Pará)",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8239.MOV",
@@ -107,7 +115,9 @@
       "sha256": "a2d58057a806a15aab014d08a29b08dc5705aae82b86278b4c6bad2ed782b0dc",
       "size_bytes": 6449518,
       "yt_id": "gIxIHjIYcUI",
-      "title": "Sítio Raimundo & Geniza — IMG_8239 (Uruará, Pará)"
+      "title": "Sítio Raimundo & Geniza — IMG_8239 (Uruará, Pará)",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8242 2.MOV",
@@ -120,7 +130,9 @@
       "sha256": "71880623af9fc1d3e7ce0bee5ba375b38361cdd387a7a0fc5050ccff071ef78b",
       "size_bytes": 9639443,
       "yt_id": "MM4xxqHM2y0",
-      "title": "Sítio Raimundo & Geniza — IMG_8242 2 (Uruará, Pará)"
+      "title": "Sítio Raimundo & Geniza — IMG_8242 2 (Uruará, Pará)",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8244.MOV",
@@ -133,7 +145,9 @@
       "sha256": "642ab78fc3bfca9919ce12031464cd4b41755e500f227ceff7be8705c5d29520",
       "size_bytes": 28577081,
       "yt_id": "G--yy3d3ljM",
-      "title": "Sítio Raimundo & Geniza — IMG_8244 (Uruará, Pará)"
+      "title": "Sítio Raimundo & Geniza — IMG_8244 (Uruará, Pará)",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8245.MOV",
@@ -146,7 +160,9 @@
       "sha256": "63be0928ffb6fb0c22548e4650c50534333c6c7bfefecb6eac03976254ac6730",
       "size_bytes": 23242300,
       "yt_id": "Qptt10C097k",
-      "title": "Sítio Raimundo & Geniza — IMG_8245 (Uruará, Pará)"
+      "title": "Sítio Raimundo & Geniza — IMG_8245 (Uruará, Pará)",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8246.MOV",
@@ -159,7 +175,9 @@
       "sha256": "95b9c3e9a4a278d3c6ccc3871fdff5617366734adc3b3c941eb5d3d12253da62",
       "size_bytes": 8291042,
       "yt_id": "1QmDWuGdngs",
-      "title": "Sítio Raimundo & Geniza — IMG_8246 (Uruará, Pará)"
+      "title": "Sítio Raimundo & Geniza — IMG_8246 (Uruará, Pará)",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8247.MOV",
@@ -172,7 +190,9 @@
       "sha256": "2d3623c815a476b6833ca43ca2287e516fef5296e628bb6abc1b2d57904e1421",
       "size_bytes": 35798884,
       "yt_id": "SHDwW39Up0U",
-      "title": "Sítio Raimundo & Geniza — IMG_8247 (Uruará, Pará)"
+      "title": "Sítio Raimundo & Geniza — IMG_8247 (Uruará, Pará)",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8248.MOV",
@@ -185,7 +205,9 @@
       "sha256": "502cf54b100488a0b0dc357782ad2e168c843a9b80425477a0b98564390b51af",
       "size_bytes": 34783528,
       "yt_id": "G-If2PHUazU",
-      "title": "Sítio Raimundo & Geniza — IMG_8248 (Uruará, Pará)"
+      "title": "Sítio Raimundo & Geniza — IMG_8248 (Uruará, Pará)",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     },
     {
       "basename": "IMG_8259.MOV",
@@ -198,7 +220,9 @@
       "sha256": "fdf02fa458a9b74594da823945e618758f8bcccc74a67a1e5855cac044763902",
       "size_bytes": 6693600,
       "yt_id": "BsRuAHKy3RI",
-      "title": "Sítio Raimundo & Geniza — IMG_8259 (Uruará, Pará)"
+      "title": "Sítio Raimundo & Geniza — IMG_8259 (Uruará, Pará)",
+      "visual_error": "no video source: no raw_url and not on disk (preview_url is a still, cannot supply frames)",
+      "visual_status": "unindexable"
     }
   ],
   "note_plot_id": "plot_id RG-P1 -> CEPOTX site code U-06-07 (governor-confirmed 2026-09-05)"
