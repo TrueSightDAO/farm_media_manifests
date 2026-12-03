@@ -3874,7 +3874,40 @@
       "transcript_lang": "pt",
       "transcript_chars": 79,
       "transcript": "A gente está apenas durante o cacau, para que ele se convide, mesmo em semente.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1291.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1291.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a black t-shirt stands in front of a fermentation box filled with cacao beans while another man watches in the background. The man in the foreground reaches into the beans to demonstrate the fermentation process.",
+      "description": "A man in a black t-shirt stands in front of a fermentation box filled with cacao beans while another man watches in the background. The man in the foreground reaches into the beans to demonstrate the fermentation process.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "fermentation box",
+        "cacao beans",
+        "banana leaves"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T12:50:37Z"
     },
     {
       "file": "IMG_1292.MOV",
@@ -3892,7 +3925,46 @@
       "transcript_lang": "pt",
       "transcript_chars": 81,
       "transcript": "no mercado, no shopping. Não sabe nem o procedimento, né? O processo. Até chegar.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1292.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1292.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man and another person are seen mixing wet cacao beans inside a wooden fermentation box lined with banana leaves. The camera moves from a medium shot of the man to close-up views of the beans being turned by hand.",
+      "description": "A man and another person are seen mixing wet cacao beans inside a wooden fermentation box lined with banana leaves. The camera moves from a medium shot of the man to close-up views of the beans being turned by hand.",
+      "visual_framing": "mixed",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "fermentation box",
+        "banana leaves"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T12:50:53Z"
     },
     {
       "file": "IMG_1293.MOV",
@@ -3910,7 +3982,49 @@
       "transcript_lang": "pt",
       "transcript_chars": 89,
       "transcript": "É uma dança! É uma dança! É uma dança! Você pode pegar? Pode pegar? Vamos ver! Vamos ver!",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1293.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1293.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man and a woman are shown working with cacao beans in a fermentation box, with the man covering them with banana leaves.",
+      "description": "A man and a woman are shown working with cacao beans in a fermentation box, with the man covering them with banana leaves.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "cacao_bean",
+        "fermentation_box",
+        "banana_leaf"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "cacao_visible_frames": [
+        0.543,
+        1.63,
+        2.717,
+        3.803,
+        5.977,
+        7.063,
+        8.15,
+        9.237,
+        10.323,
+        11.41,
+        12.497
+      ],
+      "frame_times": [
+        0.543,
+        1.63,
+        2.717,
+        3.803,
+        4.89,
+        5.977,
+        7.063,
+        8.15,
+        9.237,
+        10.323,
+        11.41,
+        12.497
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T12:51:15Z"
     },
     {
       "file": "IMG_1294.MOV",
@@ -3928,7 +4042,48 @@
       "transcript_lang": "pt",
       "transcript_chars": 54,
       "transcript": "Ok bom! É uma maiora ação! É! Ok, ok! Ok bom! Ok aqui!",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1294.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1294.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing boots and a striped shirt is treading on fermenting cacao beans inside a large wooden fermentation box.",
+      "description": "A man wearing boots and a striped shirt is treading on fermenting cacao beans inside a large wooden fermentation box.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "fermentation box"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5,
+        11.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T12:51:38Z"
     },
     {
       "file": "IMG_1295.MOV",
@@ -3946,7 +4101,49 @@
       "transcript_lang": "pt",
       "transcript_chars": 696,
       "transcript": "Então, é hora de ir para o Rom! É, é, é, é! Dança! Reggae night! Penelope! Penelope! Aqui? Sim, sim! Reggae night! Penelope! Muito! Caminho! Muito bem! É, brincadeira em massifundo, sério ele vai... Aqui? Sim, sim, sim! Porque sou compartimento, mas é só... É um trabalho real. É melhor que o Tracknail. Eu te mostro. Quando você tem esse brilho de cacao e o que me parece com o meu pedaço, você sabe o que é. Olha como é. Ok, ok. Então eles usam seus pés para não... Você vai ter um relatório muito grande, Viggy. Ele lá, você, toda a história do cacau, você vai levar para... Eu não sei como eles realmente fermentam o gomé e o gomé cacau, porque ele é muito especial. Ua! Ua! Ua! Take a break!",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1295.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1295.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men are seen inside a wooden fermentation box, treading on a large quantity of wet cacao beans to mix them. The camera captures them from a medium angle as they move through the beans.",
+      "description": "Two men are seen inside a wooden fermentation box, treading on a large quantity of wet cacao beans to mix them. The camera captures them from a medium angle as they move through the beans.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "cacao beans",
+        "fermentation box"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "cacao_visible_frames": [
+        4.751,
+        14.254,
+        23.756,
+        33.259,
+        42.761,
+        52.264,
+        61.766,
+        71.269,
+        80.771,
+        90.274,
+        99.776,
+        109.279
+      ],
+      "frame_times": [
+        4.751,
+        14.254,
+        23.756,
+        33.259,
+        42.761,
+        52.264,
+        61.766,
+        71.269,
+        80.771,
+        90.274,
+        99.776,
+        109.279
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T12:51:56Z"
     },
     {
       "file": "IMG_1300.MOV",
@@ -3964,7 +4161,35 @@
       "transcript_lang": "pt",
       "transcript_chars": 8,
       "transcript": "Não. Ok.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1300.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1300.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person uses their bare foot to mix wet cacao beans inside a wooden fermentation box. The camera captures the movement of the foot as it churns the sticky beans.",
+      "description": "A person uses their bare foot to mix wet cacao beans inside a wooden fermentation box. The camera captures the movement of the foot as it churns the sticky beans.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "cacao beans",
+        "fermentation box"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T12:52:07Z"
     },
     {
       "file": "IMG_1303.MOV",
@@ -3982,7 +4207,28 @@
       "transcript_lang": "pt",
       "transcript_chars": 30,
       "transcript": "Ah, no 90's? Era um talfáfaro?",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1303.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1303.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures two people smiling and talking inside a rustic structure with a corrugated roof. The camera moves around, showing glimpses of the surrounding greenery through an open side.",
+      "description": "A handheld video captures two people smiling and talking inside a rustic structure with a corrugated roof. The camera moves around, showing glimpses of the surrounding greenery through an open side.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "glasses",
+        "backpack"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T12:52:15Z"
     },
     {
       "file": "IMG_1304.MOV",
@@ -4000,7 +4246,49 @@
       "transcript_lang": "pt",
       "transcript_chars": 233,
       "transcript": "e os caráteres vão fazer isso. Ah, realmente? E os cemais da sopa opera. E todo o Brasil foi muito popular. É como eu sei que você pode fazer isso. Ah, então, com isso? Sim. Ok. Olha isso. É um pulo de cacau. Sim, é bom e warm, sabe?",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1304.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1304.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A woman with curly hair is shown interacting with a large wooden fermentation box filled with cacao beans. She smiles and laughs as she lifts handfuls of the wet beans to show the camera.",
+      "description": "A woman with curly hair is shown interacting with a large wooden fermentation box filled with cacao beans. She smiles and laughs as she lifts handfuls of the wet beans to show the camera.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "woman",
+        "cacao beans",
+        "fermentation box"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "cacao_visible_frames": [
+        1.063,
+        3.19,
+        5.317,
+        7.443,
+        9.57,
+        11.697,
+        13.823,
+        15.95,
+        18.077,
+        20.203,
+        22.33,
+        24.457
+      ],
+      "frame_times": [
+        1.063,
+        3.19,
+        5.317,
+        7.443,
+        9.57,
+        11.697,
+        13.823,
+        15.95,
+        18.077,
+        20.203,
+        22.33,
+        24.457
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T12:52:31Z"
     },
     {
       "file": "IMG_1305.MOV",
@@ -4018,7 +4306,49 @@
       "transcript_lang": "pt",
       "transcript_chars": 128,
       "transcript": "Então, essa é usando a mão essa vez? É difícil se encontrar nessa data um tanto isso. Ah, é? Por que? Porque... Isso é composto.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1305.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1305.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a white long-sleeved shirt is shown mixing wet cacao beans in a large blue plastic tub before the camera pans to a pile of discarded cacao pod husks and banana leaves.",
+      "description": "A man in a white long-sleeved shirt is shown mixing wet cacao beans in a large blue plastic tub before the camera pans to a pile of discarded cacao pod husks and banana leaves.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "blue tub",
+        "cacao husks",
+        "banana leaves"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.573,
+        1.718,
+        2.862,
+        4.008,
+        5.152,
+        6.298,
+        7.442,
+        8.588,
+        9.732,
+        10.877
+      ],
+      "frame_times": [
+        0.573,
+        1.718,
+        2.862,
+        4.008,
+        5.152,
+        6.298,
+        7.442,
+        8.588,
+        9.732,
+        10.877,
+        12.023,
+        13.168
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T12:52:48Z"
     },
     {
       "file": "IMG_1306.MOV",
@@ -4036,7 +4366,50 @@
       "transcript_lang": "pt",
       "transcript_chars": 166,
       "transcript": "Não, não, muito foca. Aí da boquinha mesmo tem lá o muro, né, que faz as visitações. Não tem um cacau, tem seus pés lá. Mas a gente sempre tem que trocar um pincacau.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1306.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1306.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A woman and a man are manually mixing a large quantity of wet cacao beans inside a blue plastic vat outdoors.",
+      "description": "A woman and a man are manually mixing a large quantity of wet cacao beans inside a blue plastic vat outdoors.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "woman",
+        "man",
+        "cacao beans",
+        "vat"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.941,
+        2.824,
+        4.706,
+        6.589,
+        8.471,
+        10.354,
+        12.236,
+        14.119,
+        16.001,
+        17.884,
+        19.766,
+        21.649
+      ],
+      "frame_times": [
+        0.941,
+        2.824,
+        4.706,
+        6.589,
+        8.471,
+        10.354,
+        12.236,
+        14.119,
+        16.001,
+        17.884,
+        19.766,
+        21.649
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T12:53:02Z"
     },
     {
       "file": "IMG_1307.MOV",
@@ -4054,7 +4427,49 @@
       "transcript_lang": "pt",
       "transcript_chars": 229,
       "transcript": "O bordo está muito caldo porque não tem o oxigênio no bordo É por isso que eles têm de se tornar Porém, tem uma inframedação incêndice O bordo está caldo Mas ele está embaixo já Ele precisa de que você vá pisando Você vai pisando",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1307.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1307.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two people are seen mixing wet cacao beans by hand inside a large blue container. The camera starts with close-up shots of the beans and hands before pulling back to show the individuals and the full container.",
+      "description": "Two people are seen mixing wet cacao beans by hand inside a large blue container. The camera starts with close-up shots of the beans and hands before pulling back to show the individuals and the full container.",
+      "visual_framing": "mixed",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "cacao beans",
+        "blue container"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "cacao_visible_frames": [
+        0.616,
+        1.848,
+        3.079,
+        4.311,
+        5.543,
+        6.774,
+        8.006,
+        9.238,
+        10.469,
+        11.701,
+        12.933,
+        14.164
+      ],
+      "frame_times": [
+        0.616,
+        1.848,
+        3.079,
+        4.311,
+        5.543,
+        6.774,
+        8.006,
+        9.238,
+        10.469,
+        11.701,
+        12.933,
+        14.164
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T12:53:25Z"
     },
     {
       "file": "IMG_1308.MOV",
@@ -4072,7 +4487,49 @@
       "transcript_lang": "pt",
       "transcript_chars": 316,
       "transcript": "O chão da chácao é o que não está muito cometer. O chão da chácao está no topo. É o chão da chácao. O fome do chão tem uma fica. Então, a temperatura é muito boa. Mas a temperatura é muito boa. É o sinal da fica. Então, se a fica não estiver comendo o chão da chácao, o chão da chácao vai se transformar em uma fica.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1308.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1308.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person's hands are seen mixing and turning a large quantity of wet cacao beans inside a blue container.",
+      "description": "A person's hands are seen mixing and turning a large quantity of wet cacao beans inside a blue container.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "cacao_bean",
+        "container"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.885,
+        2.656,
+        4.427,
+        6.198,
+        7.969,
+        9.74,
+        11.51,
+        13.281,
+        15.052,
+        16.823,
+        18.594,
+        20.365
+      ],
+      "frame_times": [
+        0.885,
+        2.656,
+        4.427,
+        6.198,
+        7.969,
+        9.74,
+        11.51,
+        13.281,
+        15.052,
+        16.823,
+        18.594,
+        20.365
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T12:53:45Z"
     },
     {
       "file": "IMG_1309.MOV",
@@ -4090,7 +4547,49 @@
       "transcript_lang": "pt",
       "transcript_chars": 129,
       "transcript": "do mel de cacau? Ah, mel de cacau? Ok, 8 homens de saturday. Depois que ele fica, processos, depois sentivos. Outro procedimento.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1309.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1309.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A video showing a large blue plastic tub filled with wet cacao beans being inspected by two people. The camera pans up from the beans to reveal the individuals standing by the container.",
+      "description": "A video showing a large blue plastic tub filled with wet cacao beans being inspected by two people. The camera pans up from the beans to reveal the individuals standing by the container.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao beans",
+        "plastic tub"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.587,
+        1.76,
+        2.933,
+        4.107,
+        5.28,
+        6.453,
+        7.627,
+        8.8,
+        9.973,
+        11.147,
+        12.32,
+        13.493
+      ],
+      "frame_times": [
+        0.587,
+        1.76,
+        2.933,
+        4.107,
+        5.28,
+        6.453,
+        7.627,
+        8.8,
+        9.973,
+        11.147,
+        12.32,
+        13.493
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T12:54:09Z"
     },
     {
       "file": "IMG_1310.MOV",
@@ -4108,7 +4607,41 @@
       "transcript_lang": "pt",
       "transcript_chars": 118,
       "transcript": "O que? Pra não levar pra frente. É... Não, não, não, não, você é minha fã. Ah, é... Fuck you, fuck you. Não, isso é...",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1310.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1310.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a white long-sleeved shirt stands over a large blue tub filled with wet cacao beans, reaching in to mix them by hand.",
+      "description": "A man in a white long-sleeved shirt stands over a large blue tub filled with wet cacao beans, reaching in to mix them by hand.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "blue tub"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T12:54:21Z"
     },
     {
       "file": "IMG_1312.MOV",
@@ -4126,7 +4659,50 @@
       "transcript_lang": "pt",
       "transcript_chars": 214,
       "transcript": "Você reconhece qual é qual? Aqui é impossível. Esse aqui, por exemplo, esse é o tamanho dele. Ele é um sessão de 10, ele é um maior. Você diz a Gelleris, por favor, que nós vamos fazer aqui no centro de referência.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1312.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1312.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man and a woman are handling wet cacao beans in a large blue plastic tub, likely during the fermentation process. The camera zooms out from a close-up of the beans to show the two people interacting and examining the sticky pulp.",
+      "description": "A man and a woman are handling wet cacao beans in a large blue plastic tub, likely during the fermentation process. The camera zooms out from a close-up of the beans to show the two people interacting and examining the sticky pulp.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "cacao beans",
+        "blue tub"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "cacao_visible_frames": [
+        0.812,
+        2.435,
+        4.058,
+        5.682,
+        7.305,
+        8.928,
+        10.552,
+        12.175,
+        13.798,
+        15.422,
+        17.045,
+        18.668
+      ],
+      "frame_times": [
+        0.812,
+        2.435,
+        4.058,
+        5.682,
+        7.305,
+        8.928,
+        10.552,
+        12.175,
+        13.798,
+        15.422,
+        17.045,
+        18.668
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T12:54:40Z"
     },
     {
       "file": "IMG_1313.MOV",
@@ -4144,7 +4720,50 @@
       "transcript_lang": "pt",
       "transcript_chars": 104,
       "transcript": "É um churro de cacao. Churros feito da flecha de cacao. Obrigado. Tchau. É muito bom. Como é? Muito bom.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1313.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1313.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man pours a pale liquid from a plastic bottle into a glass held by a woman whose hands and arms are covered in cacao pulp. The woman then tastes the drink and smiles.",
+      "description": "A man pours a pale liquid from a plastic bottle into a glass held by a woman whose hands and arms are covered in cacao pulp. The woman then tastes the drink and smiles.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "bottle",
+        "glass",
+        "cacao pulp"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        4.279,
+        7.131,
+        9.984,
+        12.836,
+        15.689,
+        18.541,
+        21.394,
+        24.246,
+        27.099,
+        29.951,
+        32.804
+      ],
+      "frame_times": [
+        1.426,
+        4.279,
+        7.131,
+        9.984,
+        12.836,
+        15.689,
+        18.541,
+        21.394,
+        24.246,
+        27.099,
+        29.951,
+        32.804
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T12:54:56Z"
     },
     {
       "file": "IMG_1314.MOV",
