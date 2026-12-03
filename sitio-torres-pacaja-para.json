@@ -1236,8 +1236,25 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9661\n\n📍 Pacajá, Pará\n\nLegendas pela comunidade de Amara.org",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9661.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9661\n\n📍 Pacajá, Pará\n\nLegendas pela comunidade de Amara.org\n\nThree people walk through a dense tropical forest with tall trees and lush green foliage.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9661.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Three people walk through a dense tropical forest with tall trees and lush green foliage.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "trees",
+        "forest",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.234
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T06:23:29Z"
     },
     {
       "file": "IMG_9662.HEIC",
@@ -1284,8 +1301,36 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9664\n\n📍 Pacajá, Pará\n\nOh, gigante, oh, wow. Gigante, né? Então, eu não sei dizer que tem algum grão, alguns altos na farmácia. Eu não entendo como são altos. Olha o tamanho desse grão. Oh, wow. Isso é enorme. Eu acho que esse grão é mais que 100 anos altos. Ah, gigante. Antes de entrarmos, ele me disse que esse grão tem algo bem antigo. Eu não sei, é bem antigo, olha. Eu acho que é mais de 100 anos.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9664.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9664\n\n📍 Pacajá, Pará\n\nOh, gigante, oh, wow. Gigante, né? Então, eu não sei dizer que tem algum grão, alguns altos na farmácia. Eu não entendo como são altos. Olha o tamanho desse grão. Oh, wow. Isso é enorme. Eu acho que esse grão é mais que 100 anos altos. Ah, gigante. Antes de entrarmos, ele me disse que esse grão tem algo bem antigo. Eu não sei, é bem antigo, olha. Eu acho que é mais de 100 anos.\n\nA group of people walks through a dense tropical forest, and a man speaks directly to the camera in a selfie-style shot. The video captures the lush vegetation, including tall trees and palm fronds.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9664.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people walks through a dense tropical forest, and a man speaks directly to the camera in a selfie-style shot. The video captures the lush vegetation, including tall trees and palm fronds.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "trees",
+        "forest",
+        "palm frond"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.986,
+        5.959,
+        9.932,
+        13.905,
+        17.878,
+        21.851,
+        25.824,
+        29.797,
+        33.77,
+        37.743,
+        41.716,
+        45.689
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T06:23:47Z"
     },
     {
       "file": "IMG_9665.MOV",
@@ -1310,8 +1355,35 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9665\n\n📍 Pacajá, Pará",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9665.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9665\n\n📍 Pacajá, Pará\n\nA handheld video captures two people walking through a dense tropical forest past a very large tree with buttress roots. The camera pans and moves around the base of the massive tree trunk.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9665.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures two people walking through a dense tropical forest past a very large tree with buttress roots. The camera pans and moves around the base of the massive tree trunk.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "tree",
+        "forest",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T06:24:02Z"
     },
     {
       "file": "IMG_9666.HEIC",
@@ -1358,8 +1430,35 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9668\n\n📍 Pacajá, Pará\n\nO que é isso? O que é isso? O que é isso? Então, nós estamos suportando o agrobarco projéctico. Essas são as árvores que estamos ajudando a preservar. Essa árvore, em si, é mais do que 100 anos anteriores. Vamos ver se é tão grande, certo? O que é isso? Nós estamos suportando o agrobarco projéctico, para manter esses 100 anos anteriores, para não que eles estiverem atrasados. Obrigado!",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9668.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9668\n\n📍 Pacajá, Pará\n\nO que é isso? O que é isso? O que é isso? Então, nós estamos suportando o agrobarco projéctico. Essas são as árvores que estamos ajudando a preservar. Essa árvore, em si, é mais do que 100 anos anteriores. Vamos ver se é tão grande, certo? O que é isso? Nós estamos suportando o agrobarco projéctico, para manter esses 100 anos anteriores, para não que eles estiverem atrasados. Obrigado!\n\nThree men stand in a dense forest in front of a massive, ancient tree trunk. One man points upward toward the canopy while the others look on or at the camera.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9668.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Three men stand in a dense forest in front of a massive, ancient tree trunk. One man points upward toward the canopy while the others look on or at the camera.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "tree",
+        "forest"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.432,
+        4.295,
+        7.159,
+        10.023,
+        12.886,
+        15.75,
+        18.613,
+        21.477,
+        24.34,
+        27.204,
+        30.068,
+        32.931
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T06:24:16Z"
     },
     {
       "file": "IMG_9669.MOV",
@@ -1384,8 +1483,28 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9669\n\n📍 Pacajá, Pará\n\nÉ? Oi. Tá se criando? Ah, oh. Tem que se levar assim.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9669.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9669\n\n📍 Pacajá, Pará\n\nÉ? Oi. Tá se criando? Ah, oh. Tem que se levar assim.\n\nA handheld camera pans up the trunk of a massive tropical tree covered in vines and moss within a dense forest.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9669.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans up the trunk of a massive tropical tree covered in vines and moss within a dense forest.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "tree",
+        "vines",
+        "forest",
+        "canopy"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T06:24:22Z"
     },
     {
       "file": "IMG_9670.HEIC",
@@ -1465,8 +1584,33 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9675\n\n📍 Pacajá, Pará",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9675.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9675\n\n📍 Pacajá, Pará\n\nA man walks toward and enters a large greenhouse structure with a plastic roof and wooden frame. Inside, the ground is bare dirt and the structure appears empty of crops.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9675.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man walks toward and enters a large greenhouse structure with a plastic roof and wooden frame. Inside, the ground is bare dirt and the structure appears empty of crops.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "greenhouse",
+        "wooden structure"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T06:24:38Z"
     },
     {
       "file": "IMG_9676.HEIC",
@@ -1513,8 +1657,35 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9678\n\n📍 Pacajá, Pará\n\nNós perdemos a sessão, então a toda farmácia é, literalmente, aberta de cacau-beins, neste momento. Então é o fermentação tanque, este aberto.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9678.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9678\n\n📍 Pacajá, Pará\n\nNós perdemos a sessão, então a toda farmácia é, literalmente, aberta de cacau-beins, neste momento. Então é o fermentação tanque, este aberto.\n\nA man in a black t-shirt speaks to the camera inside a large greenhouse structure, showing an empty wooden fermentation or drying bin.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9678.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a black t-shirt speaks to the camera inside a large greenhouse structure, showing an empty wooden fermentation or drying bin.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "greenhouse",
+        "wooden bin"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.521,
+        1.562,
+        2.604,
+        3.646,
+        4.688,
+        5.729,
+        6.771,
+        7.813,
+        8.854,
+        9.896,
+        10.938,
+        11.979
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T06:24:52Z"
     },
     {
       "file": "IMG_9679.MOV",
@@ -1539,8 +1710,33 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9679\n\n📍 Pacajá, Pará",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9679.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9679\n\n📍 Pacajá, Pará\n\nA handheld video shows several people standing on a dirt path near a farm, followed by a silver pickup truck and a greenhouse structure.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9679.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows several people standing on a dirt path near a farm, followed by a silver pickup truck and a greenhouse structure.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "truck",
+        "greenhouse",
+        "dirt road",
+        "vegetation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T06:25:03Z"
     },
     {
       "file": "IMG_9680.MOV",
@@ -1565,8 +1761,36 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9680\n\n📍 Pacajá, Pará\n\nO que é mostrado é demonstrar como fazer o trecho no recorde. Então, o que é mostrado é explicar como fazer as filmes, então, nos ensino, no próximo ano. Nós estamos começando a entrar a cerca de 4 horas. Então, de onde nós fomos, a este lugar, há cerca de 4 horas.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9680.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9680\n\n📍 Pacajá, Pará\n\nO que é mostrado é demonstrar como fazer o trecho no recorde. Então, o que é mostrado é explicar como fazer as filmes, então, nos ensino, no próximo ano. Nós estamos começando a entrar a cerca de 4 horas. Então, de onde nós fomos, a este lugar, há cerca de 4 horas.\n\nTwo men stand on a dirt path discussing something on a smartphone before the camera switches to a selfie view of a third man speaking.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9680.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men stand on a dirt path discussing something on a smartphone before the camera switches to a selfie view of a third man speaking.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "smartphone",
+        "hat",
+        "glasses"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.126,
+        3.378,
+        5.63,
+        7.882,
+        10.134,
+        12.386,
+        14.637,
+        16.889,
+        19.141,
+        21.393,
+        23.645,
+        25.897
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T06:25:17Z"
     },
     {
       "file": "IMG_9681.PNG",
@@ -1720,8 +1944,47 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9693\n\n📍 Pacajá, Pará\n\nEsse formato de coisa é tudo que faz, hein? Sabe por abertura? Foi.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9693.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9693\n\n📍 Pacajá, Pará\n\nEsse formato de coisa é tudo que faz, hein? Sabe por abertura? Foi.\n\nA person is shown peeling the shell off a roasted cacao bean by hand over a table. The video transitions from showing a bowl of beans to a close-up of the peeling process and ends with a blurry motion shot.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9693.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person is shown peeling the shell off a roasted cacao bean by hand over a table. The video transitions from showing a bowl of beans to a close-up of the peeling process and ends with a blurry motion shot.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "cacao bean",
+        "bowl"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "roasted",
+      "cacao_visible_frames": [
+        0.687,
+        2.06,
+        3.434,
+        4.807,
+        6.181,
+        7.554,
+        8.928,
+        10.301,
+        11.675,
+        13.048
+      ],
+      "frame_times": [
+        0.687,
+        2.06,
+        3.434,
+        4.807,
+        6.181,
+        7.554,
+        8.928,
+        10.301,
+        11.675,
+        13.048,
+        14.422,
+        15.795
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T06:25:33Z"
     },
     {
       "file": "IMG_9694.PNG",
@@ -1766,8 +2029,49 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9697\n\n📍 Pacajá, Pará\n\nQuando você vai torrar o cacau, você tem que torrar considerando a temperatura do forno, então não pode ser uma temperatura muito alta, em média em 120 graus e em 25 minutos, 30 minutos de torra, ok? Sempre torra o cacau? Você sempre torra? Você faz o que depois? Eu torrei para descascar, para fazer nas calas, para tentar o problema. 200 graus é muito alto? É. Se a gente tiver interesse, vai procurando, tem outra, tem que diminuir a temperatura, senão ele vai ficar muito forte, vai lembrar muito café. Mas pode torrar na tonela também? Pode, tem uma pipoqueira dá para torrar. Mas se ele tem, é que ele gradua até quanto? Você vai ter que graduar, acho que 120, eu por ai no massa, 120. Tem 100? 100 e quanto? Tem 50. Mas deve ter um ponto aí, 100 e um pouquinho, tem que deixar 100.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9697.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9697\n\n📍 Pacajá, Pará\n\nQuando você vai torrar o cacau, você tem que torrar considerando a temperatura do forno, então não pode ser uma temperatura muito alta, em média em 120 graus e em 25 minutos, 30 minutos de torra, ok? Sempre torra o cacau? Você sempre torra? Você faz o que depois? Eu torrei para descascar, para fazer nas calas, para tentar o problema. 200 graus é muito alto? É. Se a gente tiver interesse, vai procurando, tem outra, tem que diminuir a temperatura, senão ele vai ficar muito forte, vai lembrar muito café. Mas pode torrar na tonela também? Pode, tem uma pipoqueira dá para torrar. Mas se ele tem, é que ele gradua até quanto? Você vai ter que graduar, acho que 120, eu por ai no massa, 120. Tem 100? 100 e quanto? Tem 50. Mas deve ter um ponto aí, 100 e um pouquinho, tem que deixar 100.\n\nA man and a woman are in a kitchen where the man is tasting roasted cacao beans from a bowl and the woman is operating a small oven.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9697.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man and a woman are in a kitchen where the man is tasting roasted cacao beans from a bowl and the woman is operating a small oven.",
+      "visual_framing": "mixed",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "cacao beans",
+        "kitchen",
+        "oven"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "roasted",
+      "cacao_visible_frames": [
+        3.8,
+        11.402,
+        19.003,
+        26.604,
+        34.205,
+        41.806,
+        49.407,
+        57.008,
+        79.811,
+        87.412
+      ],
+      "frame_times": [
+        3.8,
+        11.402,
+        19.003,
+        26.604,
+        34.205,
+        41.806,
+        49.407,
+        57.008,
+        64.609,
+        72.21,
+        79.811,
+        87.412
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T06:25:51Z"
     },
     {
       "file": "IMG_9698.PNG",
@@ -1802,8 +2106,49 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9699\n\n📍 Pacajá, Pará",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9699.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9699\n\n📍 Pacajá, Pará\n\nA man is seen indoors at a table, transferring roasted cacao beans and husks into a glass jar. The video shows close-ups of the beans and the process of sorting them into different containers.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9699.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man is seen indoors at a table, transferring roasted cacao beans and husks into a glass jar. The video shows close-ups of the beans and the process of sorting them into different containers.",
+      "visual_framing": "mixed",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "cacao beans",
+        "glass jar",
+        "plastic container"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "roasted",
+      "cacao_visible_frames": [
+        0.956,
+        2.869,
+        4.782,
+        6.694,
+        10.52,
+        12.432,
+        14.345,
+        16.258,
+        18.17,
+        20.083
+      ],
+      "frame_times": [
+        0.956,
+        2.869,
+        4.782,
+        6.694,
+        8.607,
+        10.52,
+        12.432,
+        14.345,
+        16.258,
+        18.17,
+        20.083,
+        21.996
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T06:26:05Z"
     },
     {
       "file": "IMG_9700.MOV",
@@ -1828,8 +2173,51 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9700\n\n📍 Pacajá, Pará\n\nQuando estiver pronto você fala, tomei forte, tchau, tchau.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9700.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9700\n\n📍 Pacajá, Pará\n\nQuando estiver pronto você fala, tomei forte, tchau, tchau.\n\nA person is preparing a cacao tea by placing roasted cacao shells into a glass jar with hot water and covering it with a lid.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9700.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person is preparing a cacao tea by placing roasted cacao shells into a glass jar with hot water and covering it with a lid.",
+      "visual_framing": "close",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "cacao_bean",
+        "cacao_shell",
+        "glass_jar",
+        "person",
+        "table"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "roasted",
+      "cacao_visible_frames": [
+        0.669,
+        2.006,
+        3.343,
+        4.68,
+        6.018,
+        7.355,
+        8.692,
+        10.029,
+        11.367,
+        12.704,
+        14.041,
+        15.378
+      ],
+      "frame_times": [
+        0.669,
+        2.006,
+        3.343,
+        4.68,
+        6.018,
+        7.355,
+        8.692,
+        10.029,
+        11.367,
+        12.704,
+        14.041,
+        15.378
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T06:26:21Z"
     },
     {
       "file": "IMG_9701.MOV",
@@ -1854,8 +2242,45 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9701\n\n📍 Pacajá, Pará\n\nO que é o seu? Ele opitou o açúcar, geralmente a gente aconselha o açúcar bastante forte, mas você vai ver. Você pode experimentar, você tem a dimensão do que é isso. Que cheiroso isso aqui, né? Isso é forte. Mas acho que eu já acostumei. Agora, essa questão do chá, é tipo um alimento, você vai dar... Ah, chá? Bom, esperto. Bom, chefe de cozinha, né? Sim. Contratado pela... Fazer degustacionar os peitos. Muito bom. Só porque eu tomei coisa mac...",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9701.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9701\n\n📍 Pacajá, Pará\n\nO que é o seu? Ele opitou o açúcar, geralmente a gente aconselha o açúcar bastante forte, mas você vai ver. Você pode experimentar, você tem a dimensão do que é isso. Que cheiroso isso aqui, né? Isso é forte. Mas acho que eu já acostumei. Agora, essa questão do chá, é tipo um alimento, você vai dar... Ah, chá? Bom, esperto. Bom, chefe de cozinha, né? Sim. Contratado pela... Fazer degustacionar os peitos. Muito bom. Só porque eu tomei coisa mac...\n\nA group of people are preparing and tasting a dark liquid, likely cacao tea, made from roasted beans in an indoor kitchen setting.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9701.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people are preparing and tasting a dark liquid, likely cacao tea, made from roasted beans in an indoor kitchen setting.",
+      "visual_framing": "mixed",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "person",
+        "cacao_bean",
+        "cup",
+        "strainer",
+        "jar"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "roasted",
+      "cacao_visible_frames": [
+        8.795,
+        14.658,
+        20.521,
+        26.384,
+        32.247,
+        38.11
+      ],
+      "frame_times": [
+        2.932,
+        8.795,
+        14.658,
+        20.521,
+        26.384,
+        32.247,
+        38.11,
+        43.973,
+        49.836,
+        55.699,
+        61.562,
+        67.425
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T06:26:36Z"
     },
     {
       "file": "IMG_9702.MOV",
@@ -1880,8 +2305,41 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9702\n\n📍 Pacajá, Pará\n\nSim, Alexandre, ele é cooperado e também é da diretoria da filial CoopCao, aqui no inicio de Pakajá. Prazer. Então, ele tá gravando mais tão língua de fação.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9702.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9702\n\n📍 Pacajá, Pará\n\nSim, Alexandre, ele é cooperado e também é da diretoria da filial CoopCao, aqui no inicio de Pakajá. Prazer. Então, ele tá gravando mais tão língua de fação.\n\nA man in a tan shirt speaks to the camera before the view shifts to a man and woman sitting in a kitchen with bags of dried cacao beans.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9702.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a tan shirt speaks to the camera before the view shifts to a man and woman sitting in a kitchen with bags of dried cacao beans.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "kitchen",
+        "cacao beans"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        9.271,
+        10.697,
+        13.549
+      ],
+      "frame_times": [
+        0.713,
+        2.139,
+        3.566,
+        4.992,
+        6.418,
+        7.844,
+        9.271,
+        10.697,
+        12.123,
+        13.549,
+        14.976,
+        16.402
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T06:26:51Z"
     },
     {
       "file": "IMG_9703.MOV",
@@ -1906,8 +2364,43 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9703\n\n📍 Pacajá, Pará\n\nA ideia dele é procurar novas origens de cacau com a questão orgânica, água florestal para que ele possa vender para clientes que estão buscando novos produtos diferenciados. Por exemplo, ele faz degustação, agora estamos fazendo isso aqui em praça pública nos Estados Unidos. Então ele faz a demonstração de um chocolate mais artesanal, mais rústico para se acostumarem à bebida de cacau. Então significa que ele tem interesse de estar comprando um pequeno lote de alguns produtores nesse projeto Estados Unidos. Daquilo da nossa cooperativa, o único produtor que ele já trata está do seu Paulo, o Paulo Barbosa. É aquele projeto lá que ele contava, né? É, sim. Então ele tem um programa que hoje, por exemplo, pela análise dele, nós temos que plantar 500 árvores no estado do Parado pelo projeto dele. Aí significa quanto mais amêndoas ele vende, o chocolate lá, mais árvores tem que ser plantado. Só que assim, é uma coisa que ele está em crescimento, então se ele tiver uma demanda maior de cacau, ele precisa ter novas propriedades cada sábado, por isso que nós começamos a ampliar os cadastros. E agora ele está abrindo outra frente de trabalho na China, né? China, Europa. Então a intenção dele é, para os Estados Unidos, levar produtos processados. Tipo, manteiga, polo, barro de chocolate que possam ser derretidos. Então enquanto a Cintral não estiver no próximo ano, mas já tem essas fábricas das famílias que ele está cadastrando. Ana Rosa, Cleide, dona Jussara. E aí para China ele vai também, levar esses produtos, mas principalmente amêndoas. Ele acha que dá para iniciar também um negócio um pouco maior discutindo o volume de cacau na China. E a intenção é buscar essa discussão de um preço justo que seja bom para ambos lados. Então ele está interessado, ainda esse ano talvez levar um pequeno lote, né? Uma quantidade, um lote para China, né? Então seria um outro passo. Então tudo dando certo? A gente pode estar mapeando esses produtores. Aí o produtor que vai ser comprometido, a gente vai atender esse projeto aqui, entendeu? Então eu acho que é isso que ele está fazendo. Então agora ele veio, ele acompanhou mais de perto o trabalho dos produtores, ele foi com alguns produtores. É interessante para ele que as vozes sejam sombreadas. Ele está vendo que você está enriquecendo, você está plantando árvores no meio do cacau, isso é bom para ele. Ele quer saber como é que você fermenta, não pode ser uma coisa feita de qualquer jeito. Ele quer saber como é que você fermenta. E ele vai começar a verificar cada ano como a tua propriedade está mudando. Mais árvores, mais organizada. Então ele resista até um fono desse aí. Porque se ele precisar de uma amenda torrada que vem da casa dele, ele já resistou o fono, entendeu? Então ele resiste, ele resista o fono, ele resiste a geladeira, que é esse que é o chocolate. Então é isso. Não tem muito segredo assim em relação, ele faz um cadastro simples. Então aqui ele já vai gerar um relatório da tua propriedade. Ele já tem um cadastro no sistema. Se ele tiver o interesse de pegar o cacau aí, a gente vai ter que pegar dessas propriedades. Hoje nós temos oito propriedades cadastrados. Ele teria como ele gosta da parte da secagem, que eu acho que da fermentação também que é mais difícil pra gente. É, mas assim, ele... É cada um, né? É, isso por isso que ele leva uma mostra. Então se esse cacau aqui servem pra ele, então eu chego pro Alexandre e falo, Alexandre, aquilo, quanto fermentou esse aqui. Como você fermentou esse aqui, tu vai fazer de novo, entendeu? Então sim, ele entende que nós somos uma organização que tá viva, tá funcionando, né? Ele preza muito por isso. Já é a segunda vez que ele vem aqui, ele vem em 2024 e agora em 2016. Então ele tá muito otimista com esse projeto futuro. Eu te agradeço a tua atenção, mas eu acho que assim, a gente vai focar desses projetos, assim, no próximo ano, a gente não vai deixar mais as coisas muito soltas. Vai chegar aqui e dizer assim, Alexandre, sei lá, mas eu vou entender esse projeto aqui, porque talvez tu perca uma oportunidade. Então quem não veio não veio, já tem aquele contrato lá, não, mas vamos fazer uma negociação aberta com o Guelhery, que é se ele precisar, sei lá, de 12 toneladas, por exemplo. 12 toneladas de amêndoas. Aí vamos ter que pegar essas 12 toneladas de hoje das 8 farmas, das 8 propriedades. Aí não tem aquele negócio de, ah, eu quero, não, é assim, porque a gente tem que ser, se tiver uma demanda para entender o projeto dele, vai entender o projeto dele.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9703.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9703\n\n📍 Pacajá, Pará\n\nA ideia dele é procurar novas origens de cacau com a questão orgânica, água florestal para que ele possa vender para clientes que estão buscando novos produtos diferenciados. Por exemplo, ele faz degustação, agora estamos fazendo isso aqui em praça pública nos Estados Unidos. Então ele faz a demonstração de um chocolate mais artesanal, mais rústico para se acostumarem à bebida de cacau. Então significa que ele tem interesse de estar comprando um pequeno lote de alguns produtores nesse projeto Estados Unidos. Daquilo da nossa cooperativa, o único produtor que ele já trata está do seu Paulo, o Paulo Barbosa. É aquele projeto lá que ele contava, né? É, sim. Então ele tem um programa que hoje, por exemplo, pela análise dele, nós temos que plantar 500 árvores no estado do Parado pelo projeto dele. Aí significa quanto mais amêndoas ele vende, o chocolate lá, mais árvores tem que ser plantado. Só que assim, é uma coisa que ele está em crescimento, então se ele tiver uma demanda maior de cacau, ele precisa ter novas propriedades cada sábado, por isso que nós começamos a ampliar os cadastros. E agora ele está abrindo outra frente de trabalho na China, né? China, Europa. Então a intenção dele é, para os Estados Unidos, levar produtos processados. Tipo, manteiga, polo, barro de chocolate que possam ser derretidos. Então enquanto a Cintral não estiver no próximo ano, mas já tem essas fábricas das famílias que ele está cadastrando. Ana Rosa, Cleide, dona Jussara. E aí para China ele vai também, levar esses produtos, mas principalmente amêndoas. Ele acha que dá para iniciar também um negócio um pouco maior discutindo o volume de cacau na China. E a intenção é buscar essa discussão de um preço justo que seja bom para ambos lados. Então ele está interessado, ainda esse ano talvez levar um pequeno lote, né? Uma quantidade, um lote para China, né? Então seria um outro passo. Então tudo dando certo? A gente pode estar mapeando esses produtores. Aí o produtor que vai ser comprometido, a gente vai atender esse projeto aqui, entendeu? Então eu acho que é isso que ele está fazendo. Então agora ele veio, ele acompanhou mais de perto o trabalho dos produtores, ele foi com alguns produtores. É interessante para ele que as vozes sejam sombreadas. Ele está vendo que você está enriquecendo, você está plantando árvores no meio do cacau, isso é bom para ele. Ele quer saber como é que você fermenta, não pode ser uma coisa feita de qualquer jeito. Ele quer saber como é que você fermenta. E ele vai começar a verificar cada ano como a tua propriedade está mudando. Mais árvores, mais organizada. Então ele resista até um fono desse aí. Porque se ele precisar de uma amenda torrada que vem da casa dele, ele já resistou o fono, entendeu? Então ele resiste, ele resista o fono, ele resiste a geladeira, que é esse que é o chocolate. Então é isso. Não tem muito segredo assim em relação, ele faz um cadastro simples. Então aqui ele já vai gerar um relatório da tua propriedade. Ele já tem um cadastro no sistema. Se ele tiver o interesse de pegar o cacau aí, a gente vai ter que pegar dessas propriedades. Hoje nós temos oito propriedades cadastrados. Ele teria como ele gosta da parte da secagem, que eu acho que da fermentação também que é mais difícil pra gente. É, mas assim, ele... É cada um, né? É, isso por isso que ele leva uma mostra. Então se esse cacau aqui servem pra ele, então eu chego pro Alexandre e falo, Alexandre, aquilo, quanto fermentou esse aqui. Como você fermentou esse aqui, tu vai fazer de novo, entendeu? Então sim, ele entende que nós somos uma organização que tá viva, tá funcionando, né? Ele preza muito por isso. Já é a segunda vez que ele vem aqui, ele vem em 2024 e agora em 2016. Então ele tá muito otimista com esse projeto futuro. Eu te agradeço a tua atenção, mas eu acho que assim, a gente vai focar desses projetos, assim, no próximo ano, a gente não vai deixar mais as coisas muito soltas. Vai chegar aqui e dizer assim, Alexandre, sei lá, mas eu vou entender esse projeto aqui, porque talvez tu perca uma oportunidade. Então quem não veio não veio, já tem aquele contrato lá, não, mas vamos fazer uma negociação aberta com o Guelhery, que é se ele precisar, sei lá, de 12 toneladas, por exemplo. 12 toneladas de amêndoas. Aí vamos ter que pegar essas 12 toneladas de hoje das 8 farmas, das 8 proprieda",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9703.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man sits at a table indoors, gesturing while speaking, with dried cacao beans visible on the table in some frames. A woman and another man are briefly seen sitting in the background.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "table",
+        "cacao_bean",
+        "mug",
+        "container"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        43.07,
+        100.498,
+        301.493
+      ],
+      "frame_times": [
+        14.357,
+        43.07,
+        71.784,
+        100.498,
+        129.211,
+        157.925,
+        186.638,
+        215.352,
+        244.065,
+        272.779,
+        301.493,
+        330.206
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T06:27:07Z"
     },
     {
       "file": "IMG_9704.MOV",
