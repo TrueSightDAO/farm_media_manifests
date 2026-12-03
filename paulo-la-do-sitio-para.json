@@ -2653,7 +2653,7 @@
       "longitude": null,
       "objects": [],
       "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4011.MOV",
-      "visual_attempts": 1,
+      "visual_attempts": 2,
       "visual_error": "no usable duration ('')"
     },
     {
@@ -2995,7 +2995,36 @@
       ],
       "yt_id": "tdjIZx-kNM4",
       "uploaded_at": "2026-08-31T19:05:18Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4023.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4023.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a blue shirt holds green citrus fruits in an outdoor setting before the camera pans up to show a papaya tree laden with fruit.",
+      "description": "A man in a blue shirt holds green citrus fruits in an outdoor setting before the camera pans up to show a papaya tree laden with fruit.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "citrus fruit",
+        "papaya tree",
+        "banana tree"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.949,
+        2.848,
+        4.747,
+        6.645,
+        8.544,
+        10.442,
+        12.341,
+        14.24,
+        16.138,
+        18.037,
+        19.935,
+        21.834
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T23:59:14Z"
     },
     {
       "file": "IMG_4024.MOV",
@@ -3009,7 +3038,37 @@
       ],
       "yt_id": "VTnUM8n-DYk",
       "uploaded_at": "2026-08-31T19:07:23Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4024.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4024.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a blue polo shirt walks through an outdoor plantation, pointing at dragon fruit plants growing on wooden supports.",
+      "description": "A man in a blue polo shirt walks through an outdoor plantation, pointing at dragon fruit plants growing on wooden supports.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "dragon fruit plant",
+        "wooden post",
+        "trees",
+        "grass"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.998,
+        2.994,
+        4.99,
+        6.986,
+        8.982,
+        10.978,
+        12.974,
+        14.97,
+        16.966,
+        18.962,
+        20.958,
+        22.954
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-02T23:59:31Z"
     },
     {
       "file": "IMG_4025.MOV",
@@ -3023,7 +3082,36 @@
       ],
       "yt_id": "nnAU-DnnE4Y",
       "uploaded_at": "2026-08-31T19:07:28Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4025.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4025.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a blue shirt stands by a dragon fruit plant before a second man in a white shirt shows a dragon fruit and opens a long green pod.",
+      "description": "A man in a blue shirt stands by a dragon fruit plant before a second man in a white shirt shows a dragon fruit and opens a long green pod.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "dragon fruit plant",
+        "dragon fruit",
+        "green pod"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        2.709,
+        8.127,
+        13.546,
+        18.964,
+        24.383,
+        29.801,
+        35.219,
+        40.637,
+        46.056,
+        51.474,
+        56.892,
+        62.311
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T00:00:00Z"
     },
     {
       "file": "IMG_4026.MOV",
@@ -3038,7 +3126,38 @@
       ],
       "yt_id": "erwluJosAok",
       "uploaded_at": "2026-08-31T19:11:33Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4026.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4026.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in an outdoor setting tastes a fresh cacao bean and then shows the dark seed to the camera.",
+      "description": "A man in an outdoor setting tastes a fresh cacao bean and then shows the dark seed to the camera.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "glasses",
+        "cacao bean",
+        "wooden structure",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T00:00:17Z"
     },
     {
       "file": "IMG_4027.MOV",
@@ -3053,7 +3172,40 @@
       ],
       "yt_id": "wl4Z4hcGQOs",
       "uploaded_at": "2026-08-31T19:11:37Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4027.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4027.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person holds a single dark purple cacao bean in their palm and then pinches it between their fingers to show the germinating tip.",
+      "description": "A person holds a single dark purple cacao bean in their palm and then pinches it between their fingers to show the germinating tip.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "hand",
+        "cacao bean"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T00:00:42Z"
     },
     {
       "file": "IMG_4032.MOV",
@@ -3068,7 +3220,30 @@
       ],
       "yt_id": "YhoR5KFBBAg",
       "uploaded_at": "2026-08-31T19:11:42Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4032.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4032.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a blue shirt stands in an outdoor setting before the camera zooms in on a papaya tree in the background.",
+      "description": "A man in a blue shirt stands in an outdoor setting before the camera zooms in on a papaya tree in the background.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "papaya tree",
+        "wooden structure",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T00:01:03Z"
     },
     {
       "file": "IMG_4033.MOV",
@@ -3082,7 +3257,37 @@
       ],
       "yt_id": "yzGKBshpYHM",
       "uploaded_at": "2026-08-31T19:11:46Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4033.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4033.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A woman in a field eats the white pulp from a long seed pod while two men stand nearby. The camera pans from the woman to a man in an orange shirt and then to a man in a blue shirt.",
+      "description": "A woman in a field eats the white pulp from a long seed pod while two men stand nearby. The camera pans from the woman to a man in an orange shirt and then to a man in a blue shirt.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "woman",
+        "man",
+        "seed pod",
+        "trees",
+        "field"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.514,
+        1.543,
+        2.572,
+        3.6,
+        4.629,
+        5.657,
+        6.686,
+        7.715,
+        8.743,
+        9.772,
+        10.8,
+        11.829
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T00:01:38Z"
     },
     {
       "file": "IMG_4034.MOV",
@@ -3096,7 +3301,37 @@
       ],
       "yt_id": "FDt_3tscBtk",
       "uploaded_at": "2026-08-31T19:11:51Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4034.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4034.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a tropical farm landscape featuring dragon fruit cacti and other trees, eventually revealing a group of people standing near a silver pickup truck.",
+      "description": "A handheld camera pans across a tropical farm landscape featuring dragon fruit cacti and other trees, eventually revealing a group of people standing near a silver pickup truck.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "dragon fruit cacti",
+        "trees",
+        "people",
+        "pickup truck",
+        "grass"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.517,
+        1.551,
+        2.585,
+        3.62,
+        4.654,
+        5.688,
+        6.722,
+        7.756,
+        8.79,
+        9.825,
+        10.859,
+        11.893
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T00:02:09Z"
     },
     {
       "file": "IMG_4036.MOV",
@@ -3108,7 +3343,36 @@
       "objects": [],
       "yt_id": "a4x_4SO86dI",
       "uploaded_at": "2026-08-31T19:11:55Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4036.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4036.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a rural outdoor plot featuring papaya trees with green fruit and a barbed wire fence. The ground is covered in dry vegetation and large rocks.",
+      "description": "A handheld camera pans across a rural outdoor plot featuring papaya trees with green fruit and a barbed wire fence. The ground is covered in dry vegetation and large rocks.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "papaya tree",
+        "barbed wire fence",
+        "rocks",
+        "vegetation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.542,
+        1.626,
+        2.711,
+        3.795,
+        4.879,
+        5.964,
+        7.048,
+        8.132,
+        9.217,
+        10.301,
+        11.385,
+        12.47
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T00:02:46Z"
     },
     {
       "file": "IMG_4037.MOV",
@@ -3123,7 +3387,44 @@
       ],
       "yt_id": "d_OCkr4owTs",
       "uploaded_at": "2026-08-31T19:14:00Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4037.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4037.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A worker in a cacao plantation opens a white sack filled with wet cacao beans to show the harvest.",
+      "description": "A worker in a cacao plantation opens a white sack filled with wet cacao beans to show the harvest.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "white sack",
+        "cacao beans",
+        "cacao pods",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        16.385,
+        25.748,
+        30.429,
+        49.155,
+        53.836
+      ],
+      "frame_times": [
+        2.341,
+        7.022,
+        11.703,
+        16.385,
+        21.066,
+        25.748,
+        30.429,
+        35.11,
+        39.792,
+        44.473,
+        49.155,
+        53.836
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T00:03:12Z"
     },
     {
       "file": "IMG_4038.MOV",
@@ -3137,7 +3438,43 @@
       ],
       "yt_id": "7kgnPAaWzUw",
       "uploaded_at": "2026-08-31T19:16:05Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4038.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4038.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A young man speaks to the camera in a cacao grove before showing a sack of wet cacao beans being handled by a farm worker.",
+      "description": "A young man speaks to the camera in a cacao grove before showing a sack of wet cacao beans being handled by a farm worker.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_bean",
+        "sack",
+        "tree",
+        "truck"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "wet_beans",
+      "cacao_visible_frames": [
+        3.968,
+        5.555,
+        7.143,
+        8.73
+      ],
+      "frame_times": [
+        0.794,
+        2.381,
+        3.968,
+        5.555,
+        7.143,
+        8.73,
+        10.317,
+        11.904,
+        13.491,
+        15.079,
+        16.666,
+        18.253
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T00:03:43Z"
     },
     {
       "file": "IMG_4040.MOV",
@@ -3151,7 +3488,49 @@
       ],
       "yt_id": "dTcdegmZFm0",
       "uploaded_at": "2026-08-31T19:16:11Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4040.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4040.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men are working in a cacao grove, handling a large plastic tarp near a pile of harvested cacao pods.",
+      "description": "Two men are working in a cacao grove, handling a large plastic tarp near a pile of harvested cacao pods.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao pods",
+        "tarp",
+        "cacao trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5,
+        11.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T00:04:10Z"
     },
     {
       "file": "IMG_4041.MOV",
@@ -3166,7 +3545,31 @@
       ],
       "yt_id": "yR9YmlcJICk",
       "uploaded_at": "2026-08-31T19:18:15Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4041.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/paulo-la-do-sitio/IMG_4041.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A black Muscovy duck stands on a paved area near a concrete wall and wooden planks. The camera moves around the duck, showing it from different angles as it remains relatively still.",
+      "description": "A black Muscovy duck stands on a paved area near a concrete wall and wooden planks. The camera moves around the duck, showing it from different angles as it remains relatively still.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "duck",
+        "muscovy duck",
+        "pavement",
+        "wall"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T00:04:23Z"
     }
   ],
   "_remediation": {
