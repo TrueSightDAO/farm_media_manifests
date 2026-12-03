@@ -47,7 +47,43 @@
       "duration_s": 11.21,
       "yt_id": "9J8hWFicc5g",
       "uploaded_at": "2026-09-15T07:47:06Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7704.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7704.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk through a cacao plantation with green and yellow pods hanging from the trees. The ground is covered in a thick layer of dried leaves.",
+      "description": "Two men walk through a cacao plantation with green and yellow pods hanging from the trees. The ground is covered in a thick layer of dried leaves.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        4.5,
+        5.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T04:14:34Z"
     },
     {
       "file": "santa_anna_fazenda/IMG_7705.MOV",
@@ -61,7 +97,36 @@
       "duration_s": 6.64,
       "yt_id": "KK5m2n9eQHs",
       "uploaded_at": "2026-08-31T00:00:00Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7705.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7705.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk through a cacao plantation where green pods are growing on the trees and dried husks litter the ground.",
+      "description": "Two men walk through a cacao plantation where green pods are growing on the trees and dried husks litter the ground.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T04:14:48Z"
     },
     {
       "file": "santa_anna_fazenda/IMG_7706.MOV",
@@ -75,7 +140,43 @@
       "duration_s": 17.68,
       "yt_id": "VL9Hk7ifTbA",
       "uploaded_at": "2026-09-15T07:47:06Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7706.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7706.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk through a cacao plantation with many fallen leaves on the ground. They pass several cacao trees with visible pods growing on the trunks.",
+      "description": "Two men walk through a cacao plantation with many fallen leaves on the ground. They pass several cacao trees with visible pods growing on the trunks.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.737,
+        5.157,
+        6.63,
+        8.103,
+        16.943
+      ],
+      "frame_times": [
+        0.737,
+        2.21,
+        3.683,
+        5.157,
+        6.63,
+        8.103,
+        9.577,
+        11.05,
+        12.523,
+        13.997,
+        15.47,
+        16.943
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T04:15:10Z"
     },
     {
       "file": "santa_anna_fazenda/IMG_7707.MOV",
@@ -89,7 +190,25 @@
       "duration_s": 2.5,
       "yt_id": "8nU53PKSyHE",
       "uploaded_at": "2026-09-15T07:47:06Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7707.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7707.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a blue shirt points toward a cacao plantation while standing on a ground covered in dry leaves. The camera then pans down toward the leaf-covered forest floor.",
+      "description": "A man in a blue shirt points toward a cacao plantation while standing on a ground covered in dry leaves. The camera then pans down toward the leaf-covered forest floor.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao trees",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T04:15:14Z"
     },
     {
       "file": "santa_anna_fazenda/IMG_7708.HEIC",
@@ -146,7 +265,34 @@
       "duration_s": 10.17,
       "yt_id": "AWw5zgbSD68",
       "uploaded_at": "2026-09-15T07:47:06Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7713.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7713.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man walks through a cacao plantation, passing a fallen tree trunk and dense tropical foliage.",
+      "description": "A man walks through a cacao plantation, passing a fallen tree trunk and dense tropical foliage.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao tree",
+        "fallen tree",
+        "banana plants"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T04:15:29Z"
     },
     {
       "file": "santa_anna_fazenda/IMG_7714.MOV",
@@ -159,7 +305,9 @@
       "size_bytes": 5947537,
       "duration_s": 3.94,
       "yt_id": "UtK7O-8qUXU",
-      "uploaded_at": "2026-09-15T07:47:06Z"
+      "uploaded_at": "2026-09-15T07:47:06Z",
+      "visual_error": "ambiguous: 2 S3 copies of 'IMG_7714.MOV'",
+      "visual_status": "unindexable"
     },
     {
       "file": "santa_anna_fazenda/IMG_7715.HEIC",
@@ -184,7 +332,36 @@
       "duration_s": 12.01,
       "yt_id": "WwOY8lFyaM0",
       "uploaded_at": "2026-09-15T07:47:06Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7716.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7716.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a blue shirt walks along a dirt path in a rural area and stops to lean against a wooden post.",
+      "description": "A man in a blue shirt walks along a dirt path in a rural area and stops to lean against a wooden post.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "dirt path",
+        "trees",
+        "wooden post"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.501,
+        2.502,
+        3.503,
+        4.504,
+        5.505,
+        6.505,
+        7.506,
+        8.507,
+        9.508,
+        10.509,
+        11.51
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T04:15:52Z"
     },
     {
       "file": "santa_anna_fazenda/IMG_7717.HEIC",
@@ -220,7 +397,37 @@
       "duration_s": 16.41,
       "yt_id": "UWDA1SKfjAQ",
       "uploaded_at": "2026-09-15T07:47:06Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7721.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7721.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a rural scene with people walking near a house and a flock of guinea fowl moving toward a cacao grove. The camera pans from the house and yard toward the dense green trees of the plantation.",
+      "description": "A handheld video captures a rural scene with people walking near a house and a flock of guinea fowl moving toward a cacao grove. The camera pans from the house and yard toward the dense green trees of the plantation.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "guinea fowl",
+        "house",
+        "cacao trees",
+        "truck"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.684,
+        2.051,
+        3.419,
+        4.786,
+        6.154,
+        7.521,
+        8.889,
+        10.256,
+        11.624,
+        12.991,
+        14.359,
+        15.726
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T04:16:09Z"
     },
     {
       "file": "santa_anna_fazenda/IMG_7722.MOV",
@@ -234,7 +441,36 @@
       "duration_s": 86.97,
       "yt_id": "54qpxpM9urk",
       "uploaded_at": "2026-08-31T00:00:00Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7722.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7722.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing a t-shirt with a cacao pod illustration stands on a porch and speaks while gesturing, followed by a brief shot of a woman on the same porch.",
+      "description": "A man wearing a t-shirt with a cacao pod illustration stands on a porch and speaks while gesturing, followed by a brief shot of a woman on the same porch.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "porch",
+        "t-shirt"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        3.624,
+        10.871,
+        18.119,
+        25.366,
+        32.614,
+        39.861,
+        47.109,
+        54.356,
+        61.604,
+        68.851,
+        76.099,
+        83.346
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T04:16:25Z"
     },
     {
       "file": "santa_anna_fazenda/IMG_7723.HEIC",
@@ -281,7 +517,36 @@
       "duration_s": 23.59,
       "yt_id": "3eX_VRZs9xU",
       "uploaded_at": "2026-09-15T07:47:06Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7726.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7726.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people are gathered on a porch, talking and gesturing. One man wears a yellow t-shirt with a graphic illustration of a cacao pod.",
+      "description": "A group of people are gathered on a porch, talking and gesturing. One man wears a yellow t-shirt with a graphic illustration of a cacao pod.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "porch",
+        "house",
+        "cacao pod graphic"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.983,
+        2.949,
+        4.915,
+        6.88,
+        8.846,
+        10.812,
+        12.778,
+        14.744,
+        16.71,
+        18.675,
+        20.641,
+        22.607
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T04:16:47Z"
     },
     {
       "file": "santa_anna_fazenda/IMG_7728.PNG",
@@ -338,7 +603,41 @@
       "duration_s": 7.71,
       "yt_id": "Rr0QOztkFSw",
       "uploaded_at": "2026-08-31T00:00:00Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7734.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7734.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man walks through a cacao grove and stops to inspect green cacao pods growing directly on the trunk of a tree.",
+      "description": "A man walks through a cacao grove and stops to inspect green cacao pods growing directly on the trunk of a tree.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao tree",
+        "cacao pod"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T04:16:59Z"
     },
     {
       "file": "santa_anna_fazenda/IMG_7735.HEIC",
@@ -407,7 +706,30 @@
       "duration_s": 6.34,
       "yt_id": "9LeB2PtZ4UE",
       "uploaded_at": "2026-08-31T00:00:00Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7740.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7740.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men stand near a large wooden fermentation box outdoors, with one man lifting a wooden lid to reveal banana leaves inside.",
+      "description": "Two men stand near a large wooden fermentation box outdoors, with one man lifting a wooden lid to reveal banana leaves inside.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "fermentation_box",
+        "banana_leaves",
+        "wooden_structure"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "fermenting",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T04:17:08Z"
     },
     {
       "file": "santa_anna_fazenda/IMG_7741.MOV",
@@ -421,7 +743,47 @@
       "duration_s": 20.62,
       "yt_id": "U7tQ5-4eOEg",
       "uploaded_at": "2026-08-31T00:00:00Z",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7741.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/santa-anna-fazenda/IMG_7741.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man walks across a wooden bridge into a greenhouse structure where cacao beans are spread out on a wooden floor for drying. The camera follows him and then focuses on the beans spread across the drying bed.",
+      "description": "A man walks across a wooden bridge into a greenhouse structure where cacao beans are spread out on a wooden floor for drying. The camera follows him and then focuses on the beans spread across the drying bed.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "drying bed",
+        "greenhouse"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        6.014,
+        7.733,
+        9.451,
+        11.169,
+        12.888,
+        14.606,
+        16.324,
+        18.043,
+        19.761
+      ],
+      "frame_times": [
+        0.859,
+        2.578,
+        4.296,
+        6.014,
+        7.733,
+        9.451,
+        11.169,
+        12.888,
+        14.606,
+        16.324,
+        18.043,
+        19.761
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T04:17:26Z"
     },
     {
       "file": "santa_anna_fazenda/IMG_7742.HEIC",
