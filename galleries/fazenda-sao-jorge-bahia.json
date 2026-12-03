@@ -1,6 +1,244 @@
 {
  "schemaVersion": 1,
+ "hero": {
+  "type": "image",
+  "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1616.jpg",
+  "alt": "IMG_1616",
+  "latitude": -14.629606,
+  "longitude": -39.402436
+ },
  "gallery": [
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1616.jpg",
+   "alt": "IMG_1616",
+   "latitude": -14.629606,
+   "longitude": -39.402436
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1618.jpg",
+   "alt": "IMG_1618",
+   "latitude": -14.629081,
+   "longitude": -39.402447
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1620.jpg",
+   "alt": "IMG_1620",
+   "latitude": -14.6291,
+   "longitude": -39.40245
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1621.jpg",
+   "alt": "IMG_1621",
+   "latitude": -14.629114,
+   "longitude": -39.402469
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1626.jpg",
+   "alt": "IMG_1626",
+   "latitude": -14.629844,
+   "longitude": -39.402492
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1627.jpg",
+   "alt": "IMG_1627",
+   "latitude": -14.629847,
+   "longitude": -39.402497
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1628.jpg",
+   "alt": "IMG_1628",
+   "latitude": -14.629847,
+   "longitude": -39.402503
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1632.jpg",
+   "alt": "IMG_1632",
+   "latitude": -14.630311,
+   "longitude": -39.402542
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1633.jpg",
+   "alt": "IMG_1633",
+   "latitude": -14.630386,
+   "longitude": -39.402458
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1634.jpg",
+   "alt": "IMG_1634",
+   "latitude": -14.630406,
+   "longitude": -39.402517
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1635.jpg",
+   "alt": "IMG_1635",
+   "latitude": -14.630403,
+   "longitude": -39.402511
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1636.jpg",
+   "alt": "IMG_1636",
+   "latitude": -14.6304,
+   "longitude": -39.402508
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1639.jpg",
+   "alt": "IMG_1639",
+   "latitude": -14.629675,
+   "longitude": -39.402683
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1640.jpg",
+   "alt": "IMG_1640",
+   "latitude": -14.629569,
+   "longitude": -39.402533
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1649.jpg",
+   "alt": "IMG_1649",
+   "latitude": -14.629022,
+   "longitude": -39.402614
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1652.jpg",
+   "alt": "IMG_1652",
+   "latitude": -14.629092,
+   "longitude": -39.402764
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1660.jpg",
+   "alt": "IMG_1660",
+   "latitude": -14.629008,
+   "longitude": -39.402528
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1661.jpg",
+   "alt": "IMG_1661",
+   "latitude": -14.6291,
+   "longitude": -39.402539
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1662.jpg",
+   "alt": "IMG_1662",
+   "latitude": -14.6291,
+   "longitude": -39.402539
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1663.jpg",
+   "alt": "IMG_1663",
+   "latitude": -14.6291,
+   "longitude": -39.402539
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1665.jpg",
+   "alt": "IMG_1665",
+   "latitude": -14.629092,
+   "longitude": -39.40255
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1666.jpg",
+   "alt": "IMG_1666",
+   "latitude": -14.629089,
+   "longitude": -39.402539
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1671.jpg",
+   "alt": "IMG_1671",
+   "latitude": -14.629069,
+   "longitude": -39.402553
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1672.jpg",
+   "alt": "IMG_1672",
+   "latitude": -14.629069,
+   "longitude": -39.402553
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1675.jpg",
+   "alt": "IMG_1675",
+   "latitude": -14.629089,
+   "longitude": -39.402533
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1676.jpg",
+   "alt": "IMG_1676",
+   "latitude": -14.629111,
+   "longitude": -39.402581
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1677.jpg",
+   "alt": "IMG_1677",
+   "latitude": -14.629081,
+   "longitude": -39.402531
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1682.jpg",
+   "alt": "IMG_1682",
+   "latitude": -14.629078,
+   "longitude": -39.402553
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1683.jpg",
+   "alt": "IMG_1683",
+   "latitude": -14.629078,
+   "longitude": -39.402553
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1684.jpg",
+   "alt": "IMG_1684",
+   "latitude": -14.629072,
+   "longitude": -39.402542
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1685.jpg",
+   "alt": "IMG_1685",
+   "latitude": -14.629075,
+   "longitude": -39.402533
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1686.jpg",
+   "alt": "IMG_1686",
+   "latitude": -14.629075,
+   "longitude": -39.402533
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_1687.jpg",
+   "alt": "IMG_1687",
+   "latitude": -14.629111,
+   "longitude": -39.402481
+  },
   {
    "type": "youtube",
    "videoId": "sBbtuh2STxA",
@@ -264,6 +502,20 @@
    "latitude": -14.6291,
    "longitude": -39.4026,
    "caption": "Site walk 6 June 2023 · Ilhéus — A woman in a chef's coat and hairnet stands behind a counter with chocolate bars, interacting with a man also wearing a hairnet. The scene takes place in an indoor kitchen or shop setting with…"
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_8526.jpg",
+   "alt": "IMG_8526",
+   "latitude": -14.629067,
+   "longitude": -39.402511
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-sao-jorge-bahia-IMG_8532.jpg",
+   "alt": "IMG_8532",
+   "latitude": -14.629044,
+   "longitude": -39.402667
   },
   {
    "type": "youtube",
