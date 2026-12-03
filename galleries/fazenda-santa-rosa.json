@@ -2,17 +2,66 @@
  "schemaVersion": 1,
  "hero": {
   "type": "image",
-  "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8301.jpg",
-  "alt": "IMG_8301",
-  "latitude": -3.63390833333333,
-  "longitude": -53.6694861111111
+  "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8283.jpg",
+  "alt": "IMG_8283",
+  "latitude": -3.63435833333333,
+  "longitude": -53.67035
  },
  "gallery": [
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8283.jpg",
+   "alt": "IMG_8283",
+   "latitude": -3.63435833333333,
+   "longitude": -53.67035
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8287.jpg",
+   "alt": "IMG_8287",
+   "latitude": -3.63410277777778,
+   "longitude": -53.6701055555556
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8289.jpg",
+   "alt": "IMG_8289",
+   "latitude": -3.63412222222222,
+   "longitude": -53.6701861111111
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8290.jpg",
+   "alt": "IMG_8290",
+   "latitude": -3.63413055555556,
+   "longitude": -53.6701805555556
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8299.jpg",
+   "alt": "IMG_8299",
+   "latitude": -3.633875,
+   "longitude": -53.6694305555556
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8300.jpg",
+   "alt": "IMG_8300",
+   "latitude": -3.63389722222222,
+   "longitude": -53.6694833333333
+  },
   {
    "type": "image",
    "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8301.jpg",
    "alt": "IMG_8301",
    "latitude": -3.63390833333333,
+   "longitude": -53.6694861111111
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8302.jpg",
+   "alt": "IMG_8302",
+   "latitude": -3.63392777777778,
    "longitude": -53.6694861111111
   },
   {
@@ -52,10 +101,38 @@
   },
   {
    "type": "image",
+   "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8331.jpg",
+   "alt": "IMG_8331",
+   "latitude": -3.63413888888889,
+   "longitude": -53.6703333333333
+  },
+  {
+   "type": "image",
    "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8332.jpg",
    "alt": "IMG_8332",
    "latitude": -3.63420833333333,
    "longitude": -53.6703111111111
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8334.jpg",
+   "alt": "IMG_8334",
+   "latitude": -3.63414166666667,
+   "longitude": -53.6702722222222
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8338.jpg",
+   "alt": "IMG_8338",
+   "latitude": -3.63427222222222,
+   "longitude": -53.6703527777778
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/fazenda-santa-rosa-IMG_8341.jpg",
+   "alt": "IMG_8341",
+   "latitude": -3.63425833333333,
+   "longitude": -53.6703555555556
   },
   {
    "type": "youtube",
