@@ -810,7 +810,37 @@
       "gps_raw": "3 deg 17' 38.40\" S, 52 deg 34' 39.36\" W, 135.11 m Above Sea Level",
       "duration_s": 16.0,
       "size_bytes": 22072140,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7676.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7676.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video pans across a cacao plantation, showing two men walking down a dirt path alongside rows of cacao trees.",
+      "description": "A handheld video pans across a cacao plantation, showing two men walking down a dirt path alongside rows of cacao trees.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "dirt path",
+        "shade netting",
+        "tropical vegetation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.667,
+        2.0,
+        3.333,
+        4.667,
+        6.0,
+        7.333,
+        8.667,
+        10.0,
+        11.333,
+        12.667,
+        14.0,
+        15.333
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T03:10:07Z"
     },
     {
       "file": "plot2/IMG_7680.MOV",
@@ -822,7 +852,37 @@
       "gps_raw": "3 deg 17' 36.96\" S, 52 deg 34' 36.48\" W, 147.365 m Above Sea Level",
       "duration_s": 16.1,
       "size_bytes": 22203801,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7680.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7680.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows an irrigation system watering cacao trees in a plantation before transitioning to two men walking along a dirt road.",
+      "description": "A handheld video shows an irrigation system watering cacao trees in a plantation before transitioning to two men walking along a dirt road.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao tree",
+        "sprinkler",
+        "banana leaf",
+        "person",
+        "dirt road"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.671,
+        2.013,
+        3.354,
+        4.696,
+        6.038,
+        7.379,
+        8.721,
+        10.062,
+        11.404,
+        12.746,
+        14.088,
+        15.429
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T03:10:26Z"
     },
     {
       "file": "plot2/IMG_7662.MOV",
@@ -834,7 +894,40 @@
       "gps_raw": "3 deg 17' 36.96\" S, 52 deg 34' 40.44\" W, 131.531 m Above Sea Level",
       "duration_s": 18.4,
       "size_bytes": 22626432,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7662.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7662.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man walks through a cacao plantation on a hillside, carrying a whole cacao pod while another man in a sun hat looks on.",
+      "description": "A man walks through a cacao plantation on a hillside, carrying a whole cacao pod while another man in a sun hat looks on.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "plantation",
+        "irrigation line"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        17.633
+      ],
+      "frame_times": [
+        0.767,
+        2.3,
+        3.833,
+        5.367,
+        6.9,
+        8.433,
+        9.967,
+        11.5,
+        13.033,
+        14.567,
+        16.1,
+        17.633
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T03:10:47Z"
     },
     {
       "file": "plot2/IMG_7678.HEIC",
@@ -856,7 +949,41 @@
       "gps_raw": "3 deg 17' 36.96\" S, 52 deg 34' 36.48\" W, 135.599 m Above Sea Level",
       "duration_s": 17.7,
       "size_bytes": 34685904,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7679.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7679.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows a cacao tree with green pods and then follows two men walking down a dirt path through a plantation. One man points out various plants along the side of the road as they walk.",
+      "description": "A handheld video shows a cacao tree with green pods and then follows two men walking down a dirt path through a plantation. One man points out various plants along the side of the road as they walk.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "dirt path",
+        "plantation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.737,
+        2.212
+      ],
+      "frame_times": [
+        0.737,
+        2.212,
+        3.687,
+        5.162,
+        6.637,
+        8.112,
+        9.587,
+        11.062,
+        12.537,
+        14.012,
+        15.487,
+        16.962
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T03:11:02Z"
     },
     {
       "file": "plot2/IMG_7656.MOV",
@@ -868,7 +995,36 @@
       "gps_raw": "3 deg 17' 36.60\" S, 52 deg 34' 39.72\" W, 134.408 m Above Sea Level",
       "duration_s": 27.8,
       "size_bytes": 34093681,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7656.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7656.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man records a selfie video in a cacao plantation before the camera follows two other men walking through rows of young cacao trees.",
+      "description": "A man records a selfie video in a cacao plantation before the camera follows two other men walking through rows of young cacao trees.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "banana tree",
+        "plantation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.158,
+        3.475,
+        5.792,
+        8.108,
+        10.425,
+        12.742,
+        15.058,
+        17.375,
+        19.692,
+        22.008,
+        24.325,
+        26.642
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T03:11:18Z"
     },
     {
       "file": "plot2/IMG_7670.MOV",
@@ -880,7 +1036,42 @@
       "gps_raw": "3 deg 17' 39.12\" S, 52 deg 34' 41.88\" W, 132.112 m Above Sea Level",
       "duration_s": 8.1,
       "size_bytes": 10440303,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7670.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7670.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person in a cacao plantation holds a dark, partially opened cacao pod and hands it to another person before walking away through the trees.",
+      "description": "A person in a cacao plantation holds a dark, partially opened cacao pod and hands it to another person before walking away through the trees.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao pod",
+        "cacao tree",
+        "plantation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T03:11:28Z"
     },
     {
       "file": "plot2/IMG_7665.MOV",
@@ -892,7 +1083,28 @@
       "gps_raw": "3 deg 17' 37.32\" S, 52 deg 34' 40.80\" W, 133.25 m Above Sea Level",
       "duration_s": 3.6,
       "size_bytes": 4038436,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7665.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7665.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man wearing glasses and a white t-shirt records a handheld selfie video outdoors in a rural area with small wooden structures and vegetation.",
+      "description": "A man wearing glasses and a white t-shirt records a handheld selfie video outdoors in a rural area with small wooden structures and vegetation.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "glasses",
+        "wooden building",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T03:11:36Z"
     },
     {
       "file": "plot2/IMG_7669.MOV",
@@ -907,7 +1119,50 @@
       "variety": "A",
       "variety_attested_by": "farmer-verbatim",
       "variety_notes": "year-round fruiting tree; smooth shallow-ribbed pods green->yellow",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7669.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7669.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man walks through a cacao plantation, showing various green pods growing on the trees and holding a ripe reddish pod.",
+      "description": "A man walks through a cacao plantation, showing various green pods growing on the trees and holding a ripe reddish pod.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "plantation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        1.321,
+        3.962,
+        6.604,
+        9.246,
+        11.887,
+        14.529,
+        17.171,
+        19.812,
+        22.454,
+        25.096,
+        27.738,
+        30.379
+      ],
+      "frame_times": [
+        1.321,
+        3.962,
+        6.604,
+        9.246,
+        11.887,
+        14.529,
+        17.171,
+        19.812,
+        22.454,
+        25.096,
+        27.738,
+        30.379
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T03:11:53Z"
     },
     {
       "file": "plot2/IMG_7658.HEIC",
@@ -929,7 +1184,36 @@
       "gps_raw": "3 deg 17' 36.24\" S, 52 deg 34' 37.56\" W, 139.986 m Above Sea Level",
       "duration_s": 30.9,
       "size_bytes": 37932133,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7651.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7651.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man walks through a cacao plantation, followed by a second man in protective sun gear who strikes a pose.",
+      "description": "A man walks through a cacao plantation, followed by a second man in protective sun gear who strikes a pose.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao trees",
+        "plantation",
+        "truck"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.287,
+        3.862,
+        6.437,
+        9.012,
+        11.587,
+        14.162,
+        16.737,
+        19.312,
+        21.887,
+        24.462,
+        27.037,
+        29.612
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T03:12:09Z"
     },
     {
       "file": "plot2/IMG_7673.MOV",
@@ -943,7 +1227,9 @@
       "size_bytes": 26990925,
       "variety": "A vs B",
       "variety_attested_by": "farmer-verbatim",
-      "variety_notes": "grafting (enxertia) vs seed-planted cacau comum; seasonal contrast"
+      "variety_notes": "grafting (enxertia) vs seed-planted cacau comum; seasonal contrast",
+      "visual_error": "ambiguous: 2 S3 copies of 'IMG_7673.MOV'",
+      "visual_status": "unindexable"
     },
     {
       "file": "plot2/IMG_7667.MOV",
@@ -955,7 +1241,42 @@
       "gps_raw": "3 deg 17' 38.04\" S, 52 deg 34' 41.16\" W, 139.42 m Above Sea Level",
       "duration_s": 20.1,
       "size_bytes": 23210627,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7667.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7667.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk through a cacao plantation, with one man carrying a single harvested cacao pod. The camera follows them from behind as they navigate between rows of cacao trees.",
+      "description": "Two men walk through a cacao plantation, with one man carrying a single harvested cacao pod. The camera follows them from behind as they navigate between rows of cacao trees.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "plantation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.838,
+        10.888,
+        12.562,
+        15.912
+      ],
+      "frame_times": [
+        0.838,
+        2.513,
+        4.188,
+        5.862,
+        7.538,
+        9.213,
+        10.888,
+        12.562,
+        14.238,
+        15.912,
+        17.588,
+        19.262
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T03:12:24Z"
     },
     {
       "file": "plot2/IMG_7659.HEIC",
@@ -977,7 +1298,35 @@
       "gps_raw": "3 deg 17' 38.40\" S, 52 deg 34' 39.00\" W, 138.995 m Above Sea Level",
       "duration_s": 15.7,
       "size_bytes": 17465472,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7677.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7677.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk down a dirt road through a tropical plantation under a bright, sunny sky.",
+      "description": "Two men walk down a dirt road through a tropical plantation under a bright, sunny sky.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "plantation",
+        "dirt road"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.654,
+        1.962,
+        3.271,
+        4.579,
+        5.888,
+        7.196,
+        8.504,
+        9.812,
+        11.121,
+        12.429,
+        13.738,
+        15.046
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T03:12:43Z"
     },
     {
       "file": "plot2/IMG_7655.MOV",
@@ -989,7 +1338,48 @@
       "gps_raw": "3 deg 17' 36.60\" S, 52 deg 34' 39.00\" W, 138.176 m Above Sea Level",
       "duration_s": 30.1,
       "size_bytes": 35695449,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7655.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7655.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a cacao plantation shows green pods growing on trees and holds a harvested reddish-brown cacao pod.",
+      "description": "A man in a cacao plantation shows green pods growing on trees and holds a harvested reddish-brown cacao pod.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao pod",
+        "cacao tree",
+        "plantation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        1.254,
+        3.763,
+        6.271,
+        8.779,
+        11.287,
+        13.796,
+        16.304,
+        18.812,
+        21.321,
+        23.829
+      ],
+      "frame_times": [
+        1.254,
+        3.763,
+        6.271,
+        8.779,
+        11.287,
+        13.796,
+        16.304,
+        18.812,
+        21.321,
+        23.829,
+        26.337,
+        28.846
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T03:12:59Z"
     },
     {
       "file": "plot2/IMG_7671.MOV",
@@ -1001,7 +1391,9 @@
       "gps_raw": "3 deg 17' 40.20\" S, 52 deg 34' 43.68\" W, 136.479 m Above Sea Level",
       "duration_s": 26.3,
       "size_bytes": 29555631,
-      "yt_id": "BZRo4yPl8us"
+      "yt_id": "BZRo4yPl8us",
+      "visual_error": "ambiguous: 2 S3 copies of 'IMG_7671.MOV'",
+      "visual_status": "unindexable"
     },
     {
       "file": "plot2/IMG_7650.MOV",
@@ -1013,7 +1405,31 @@
       "gps_raw": "3 deg 17' 36.24\" S, 52 deg 34' 37.56\" W, 140.469 m Above Sea Level",
       "duration_s": 7.0,
       "size_bytes": 8610162,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7650.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7650.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video pans across a cacao plantation with young trees before showing two men standing near a silver pickup truck.",
+      "description": "A handheld video pans across a cacao plantation with young trees before showing two men standing near a silver pickup truck.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao trees",
+        "person",
+        "truck",
+        "plantation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T03:13:11Z"
     },
     {
       "file": "plot2/IMG_7661.HEIC",
@@ -1034,7 +1450,26 @@
       "gps_raw": "3 deg 17' 37.32\" S, 52 deg 34' 40.80\" W, 138.118 m Above Sea Level",
       "duration_s": 3.2,
       "size_bytes": 3557868,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7664.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7664.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in glasses speaks to the camera while standing in an outdoor agricultural setting with young cacao trees and a wooden structure in the background.",
+      "description": "A man in glasses speaks to the camera while standing in an outdoor agricultural setting with young cacao trees and a wooden structure in the background.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao trees",
+        "wooden building"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T03:13:16Z"
     },
     {
       "file": "plot2/IMG_7674.MOV",
