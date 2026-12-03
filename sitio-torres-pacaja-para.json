@@ -2425,8 +2425,40 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9704\n\n📍 Pacajá, Pará\n\nSe nós conseguimos criar um lote de cacau, dizer que esse cacau vem no meio de produtos de barte, grandes árvores, e do que criar uma embalagem com as árvores lá na coisa, e o chinês dizia assim, não importa se isso aqui é amargo, ou se é só doce, eu quero saber que isso aqui vem de árvore, ele acredita que aquilo vai cheio de energia pra ele. É assim, é a energia por cada árvore, porque é grandeza, tu imagina a energia de uma grande árvore naquela. Então vai dizer assim, o chinês tá comendo o lote das gameleiras, cacau da gameleira, cacau da castanheira, e aí se ele faz esse negócio, isso gera um negócio, eu acho que a gente tá aí com um futuro muito interessante nesse mercado diferenciado. O cara não vende lá o café que vem do pássaro aqui, o pássaro come, agora a gente vai explicar pro chinês, agora esse é o cacau da gameleira, e isso é produzir de bar da gameleira, porque as raízes entrelaçam, busca água na fonte, elas são tão altas que buscam energia no sol, então assim, eles acreditam muito nisso. Mas tem lógico que a gameleira, a raiz vai longe, a raiz da gameleira vai longe. Então nós vamos fazer um esforço ainda esse ano, talvez de mandar um pequeno lote, de pelo menos uns 600kg, 600kg.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9704.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9704\n\n📍 Pacajá, Pará\n\nSe nós conseguimos criar um lote de cacau, dizer que esse cacau vem no meio de produtos de barte, grandes árvores, e do que criar uma embalagem com as árvores lá na coisa, e o chinês dizia assim, não importa se isso aqui é amargo, ou se é só doce, eu quero saber que isso aqui vem de árvore, ele acredita que aquilo vai cheio de energia pra ele. É assim, é a energia por cada árvore, porque é grandeza, tu imagina a energia de uma grande árvore naquela. Então vai dizer assim, o chinês tá comendo o lote das gameleiras, cacau da gameleira, cacau da castanheira, e aí se ele faz esse negócio, isso gera um negócio, eu acho que a gente tá aí com um futuro muito interessante nesse mercado diferenciado. O cara não vende lá o café que vem do pássaro aqui, o pássaro come, agora a gente vai explicar pro chinês, agora esse é o cacau da gameleira, e isso é produzir de bar da gameleira, porque as raízes entrelaçam, busca água na fonte, elas são tão altas que buscam energia no sol, então assim, eles acreditam muito nisso. Mas tem lógico que a gameleira, a raiz vai longe, a raiz da gameleira vai longe. Então nós vamos fazer um esforço ainda esse ano, talvez de mandar um pequeno lote, de pelo menos uns 600kg, 600kg.\n\nA man sits at a table indoors, gesturing with his hands while talking. On the table in front of him are metal mugs and a pile of roasted cacao beans.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9704.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man sits at a table indoors, gesturing with his hands while talking. On the table in front of him are metal mugs and a pile of roasted cacao beans.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "table",
+        "mugs"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "roasted",
+      "cacao_visible_frames": [
+        10.78,
+        17.967
+      ],
+      "frame_times": [
+        3.593,
+        10.78,
+        17.967,
+        25.153,
+        32.34,
+        39.527,
+        46.713,
+        53.9,
+        61.087,
+        68.273,
+        75.46,
+        82.647
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T07:28:11Z"
     },
     {
       "file": "IMG_9705.MOV",
@@ -2451,8 +2483,42 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9705\n\n📍 Pacajá, Pará\n\nÉ importante entender que, nas primeiras visitas, não atingiu a fermentação no produtor, mas assim. Então, a gente manda 600 agora, uns pouquinho anos que vem ele quer uma tonelada, duas toneladas, dez toneladas. Então, o primeiro sinal é agora, a gente conseguir 600 quilos. Para ele, chegar um preço que seja um preço justo, produtor. E aí, o ano que vem, seria um ano com pensando em mais cacau, né? Não está a ser censível, é daqui, no caso. Não, é na cooperativa. Ele está levando algumas amostras. A tua amostra, ele está levando, mas tu não vai ter esse cacau, né? Mas ele vai dar um entendimento se isso é uma fermentação que ele gosta. Ele está levando a dona Rosa, do Raimundo, seu Paolo e da Cleide. Santana Fazenda, dona Rosa e Paolo e Alexandre, o rei grande, poderoso na Ávore Grande. Semanoso. Sim. Perforante. É, muito bom, muito bom.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9705.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9705\n\n📍 Pacajá, Pará\n\nÉ importante entender que, nas primeiras visitas, não atingiu a fermentação no produtor, mas assim. Então, a gente manda 600 agora, uns pouquinho anos que vem ele quer uma tonelada, duas toneladas, dez toneladas. Então, o primeiro sinal é agora, a gente conseguir 600 quilos. Para ele, chegar um preço que seja um preço justo, produtor. E aí, o ano que vem, seria um ano com pensando em mais cacau, né? Não está a ser censível, é daqui, no caso. Não, é na cooperativa. Ele está levando algumas amostras. A tua amostra, ele está levando, mas tu não vai ter esse cacau, né? Mas ele vai dar um entendimento se isso é uma fermentação que ele gosta. Ele está levando a dona Rosa, do Raimundo, seu Paolo e da Cleide. Santana Fazenda, dona Rosa e Paolo e Alexandre, o rei grande, poderoso na Ávore Grande. Semanoso. Sim. Perforante. É, muito bom, muito bom.\n\nA man sits at a table gesturing while talking, followed by a shot of a man and woman in a kitchen with a bag of dried cacao beans on the table.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9705.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man sits at a table gesturing while talking, followed by a shot of a man and woman in a kitchen with a bag of dried cacao beans on the table.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "table",
+        "kitchen",
+        "cacao_bean",
+        "bag"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        77.328,
+        84.693
+      ],
+      "frame_times": [
+        3.682,
+        11.047,
+        18.411,
+        25.776,
+        33.141,
+        40.505,
+        47.87,
+        55.234,
+        62.599,
+        69.964,
+        77.328,
+        84.693
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T07:28:26Z"
     }
   ],
   "roles_note": "Each item carries a 'role' field: photo (HEIC), video (MOV), screenshot (PNG). The 8 PNGs are phone screenshots, not farm photography, and must be kept OUT of the public farm gallery; they are retained here as part of the visit archive.",
