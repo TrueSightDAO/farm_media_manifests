@@ -91,8 +91,38 @@
       "place_name": "Pacajá",
       "place_address": null,
       "place_id": null,
-      "description": "Sítio Torres (Pacajá) — IMG_9623\n\n📍 Pacajá, Pará\n\nA japonesa fica pura, a cola como vê? É boquínio, sabe impediágua, comesa, por lá, querendo na vida de passei lá, conheço a mãe do nao dia muitos anos, tem duas meninas que são filhos da Aurenda, Aurenda foi casada com um tio dele, então as duas meninas, Aurenda está lá, então os meninas são o primo deles, eles são o primo dele, né?",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9623.MOV"
+      "description": "Sítio Torres (Pacajá) — IMG_9623\n\n📍 Pacajá, Pará\n\nA japonesa fica pura, a cola como vê? É boquínio, sabe impediágua, comesa, por lá, querendo na vida de passei lá, conheço a mãe do nao dia muitos anos, tem duas meninas que são filhos da Aurenda, Aurenda foi casada com um tio dele, então as duas meninas, Aurenda está lá, então os meninas são o primo deles, eles são o primo dele, né?\n\nA handheld video taken from a moving vehicle traveling along a dirt road through a tropical rural landscape with various trees and agricultural plots.",
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sitio-torres-pacaja-para/IMG_9623.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video taken from a moving vehicle traveling along a dirt road through a tropical rural landscape with various trees and agricultural plots.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "dirt road",
+        "trees",
+        "palm trees",
+        "grass",
+        "cacao trees",
+        "wooden structure"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        6.453,
+        19.358,
+        32.264,
+        45.17,
+        58.075,
+        70.981,
+        83.886,
+        96.792,
+        109.697,
+        122.603,
+        135.509,
+        148.414
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T04:17:46Z"
     },
     {
       "file": "IMG_9624.MOV",
