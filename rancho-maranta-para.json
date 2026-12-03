@@ -1480,7 +1480,9 @@
       "longitude": -52.5783,
       "gps_raw": "3 deg 17' 39.12\" S, 52 deg 34' 41.88\" W, 133.621 m Above Sea Level",
       "duration_s": 5.3,
-      "size_bytes": 6042792
+      "size_bytes": 6042792,
+      "visual_error": "ambiguous: 2 S3 copies of 'IMG_7674.MOV'",
+      "visual_status": "unindexable"
     },
     {
       "file": "plot2/IMG_7675.MOV",
@@ -1492,7 +1494,47 @@
       "gps_raw": "3 deg 17' 39.84\" S, 52 deg 34' 41.88\" W, 130.008 m Above Sea Level",
       "duration_s": 53.6,
       "size_bytes": 80566125,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7675.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7675.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk through a cacao plantation and along a dirt road while carrying several harvested cacao pods. One man wears a wide-brimmed hat and a long-sleeved shirt, while the other wears an orange polo shirt.",
+      "description": "Two men walk through a cacao plantation and along a dirt road while carrying several harvested cacao pods. One man wears a wide-brimmed hat and a long-sleeved shirt, while the other wears an orange polo shirt.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_pod",
+        "cacao_tree",
+        "dirt_road"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        2.233,
+        11.167,
+        15.633,
+        20.1,
+        24.567,
+        33.5,
+        37.967,
+        46.9,
+        51.367
+      ],
+      "frame_times": [
+        2.233,
+        6.7,
+        11.167,
+        15.633,
+        20.1,
+        24.567,
+        29.033,
+        33.5,
+        37.967,
+        42.433,
+        46.9,
+        51.367
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T04:14:16Z"
     }
   ],
   "cacao_varieties": {
