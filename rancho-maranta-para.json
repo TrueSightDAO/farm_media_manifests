@@ -179,7 +179,28 @@
       "gps_raw": "3 deg 17' 45.96\" S, 52 deg 34' 59.52\" W, 127.13 m Above Sea Level",
       "duration_s": 4.2,
       "size_bytes": 4881699,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7692.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7692.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A woman stands in an outdoor field holding two bunches of green bananas.",
+      "description": "A woman stands in an outdoor field holding two bunches of green bananas.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "woman",
+        "bananas",
+        "field",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T02:06:09Z"
     },
     {
       "file": "plot1b/IMG_7685.MOV",
@@ -191,7 +212,36 @@
       "gps_raw": "3 deg 17' 45.96\" S, 52 deg 34' 59.52\" W, 122.694 m Above Sea Level",
       "duration_s": 11.3,
       "size_bytes": 16080305,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7685.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7685.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people are inspecting a newly planted field with a blue irrigation pipe system. The video pans across the field showing young saplings and the surrounding tropical landscape.",
+      "description": "A group of people are inspecting a newly planted field with a blue irrigation pipe system. The video pans across the field showing young saplings and the surrounding tropical landscape.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "woman",
+        "irrigation pipe",
+        "saplings",
+        "field"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T02:06:23Z"
     },
     {
       "file": "plot1b/IMG_7687.MOV",
@@ -203,7 +253,36 @@
       "gps_raw": "3 deg 17' 45.96\" S, 52 deg 34' 59.52\" W, 127.13 m Above Sea Level",
       "duration_s": 20.2,
       "size_bytes": 29419532,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7687.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7687.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people are walking through a dense outdoor area with thick vegetation and piles of dry branches. One person is seen using a machete to clear a path through the brush.",
+      "description": "A group of people are walking through a dense outdoor area with thick vegetation and piles of dry branches. One person is seen using a machete to clear a path through the brush.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "machete",
+        "vegetation",
+        "dry branches"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.842,
+        2.525,
+        4.208,
+        5.892,
+        7.575,
+        9.258,
+        10.942,
+        12.625,
+        14.308,
+        15.992,
+        17.675,
+        19.358
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T02:06:42Z"
     },
     {
       "file": "plot1b/IMG_7690.MOV",
@@ -215,7 +294,36 @@
       "gps_raw": "3 deg 17' 44.52\" S, 52 deg 34' 58.08\" W, 119.099 m Above Sea Level",
       "duration_s": 28.6,
       "size_bytes": 34796377,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7690.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7690.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man harvests a bunch of green bananas from a tree using a machete in an outdoor setting.",
+      "description": "A man harvests a bunch of green bananas from a tree using a machete in an outdoor setting.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "banana tree",
+        "machete",
+        "bananas"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.192,
+        3.575,
+        5.958,
+        8.342,
+        10.725,
+        13.108,
+        15.492,
+        17.875,
+        20.258,
+        22.642,
+        25.025,
+        27.408
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T02:07:01Z"
     },
     {
       "file": "plot1b/IMG_7698.HEIC",
@@ -247,7 +355,37 @@
       "gps_raw": "3 deg 17' 45.60\" S, 52 deg 34' 58.80\" W, 109.925 m Above Sea Level",
       "duration_s": 16.5,
       "size_bytes": 19721799,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7695.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7695.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man walks through a tropical plantation carrying a large bunch of green bananas and a machete. He approaches another man standing in a cleared field.",
+      "description": "A man walks through a tropical plantation carrying a large bunch of green bananas and a machete. He approaches another man standing in a cleared field.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "bananas",
+        "machete",
+        "plantation",
+        "field"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.688,
+        2.062,
+        3.438,
+        4.812,
+        6.188,
+        7.562,
+        8.938,
+        10.312,
+        11.688,
+        13.062,
+        14.438,
+        15.812
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T02:07:17Z"
     },
     {
       "file": "plot1b/IMG_7697.HEIC",
@@ -268,7 +406,9 @@
       "longitude": -52.5828,
       "gps_raw": "3 deg 17' 44.52\" S, 52 deg 34' 58.08\" W, 117.877 m Above Sea Level",
       "duration_s": 20.9,
-      "size_bytes": 27444162
+      "size_bytes": 27444162,
+      "visual_error": "ambiguous: 2 S3 copies of 'IMG_7688.MOV'",
+      "visual_status": "unindexable"
     },
     {
       "file": "plot1b/IMG_7684.MOV",
@@ -281,7 +421,36 @@
       "duration_s": 20.9,
       "size_bytes": 23643000,
       "yt_id": "CQMPvCXaHfs",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7684.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7684.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man picks and eats a red fruit from a tree in an outdoor setting while another man stands nearby.",
+      "description": "A man picks and eats a red fruit from a tree in an outdoor setting while another man stands nearby.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "tree",
+        "fruit",
+        "leaves"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.871,
+        2.612,
+        4.354,
+        6.096,
+        7.837,
+        9.579,
+        11.321,
+        13.062,
+        14.804,
+        16.546,
+        18.287,
+        20.029
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T02:07:34Z"
     },
     {
       "file": "plot1b/IMG_7693.HEIC",
@@ -312,7 +481,31 @@
       "gps_raw": "3 deg 17' 46.68\" S, 52 deg 34' 57.72\" W, 119.486 m Above Sea Level",
       "duration_s": 6.2,
       "size_bytes": 8269132,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7686.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7686.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows a newly planted field with an irrigation system of blue pipes and small cacao saplings. People are seen walking through the field inspecting the progress of the plantation.",
+      "description": "A handheld video shows a newly planted field with an irrigation system of blue pipes and small cacao saplings. People are seen walking through the field inspecting the progress of the plantation.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao sapling",
+        "irrigation pipe",
+        "field",
+        "trees"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T02:07:46Z"
     },
     {
       "file": "plot1b/IMG_7691.MOV",
@@ -324,7 +517,27 @@
       "gps_raw": "3 deg 17' 45.96\" S, 52 deg 34' 59.52\" W, 127.13 m Above Sea Level",
       "duration_s": 3.5,
       "size_bytes": 4685565,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7691.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7691.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a plantation is seen harvesting green bananas using a machete. He carries one bunch and places it on the ground near another bunch among dry leaves.",
+      "description": "A man in a plantation is seen harvesting green bananas using a machete. He carries one bunch and places it on the ground near another bunch among dry leaves.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "bananas",
+        "machete",
+        "plantation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T02:07:52Z"
     },
     {
       "file": "plot1b/IMG_7689.MOV",
@@ -336,7 +549,36 @@
       "gps_raw": "3 deg 17' 45.96\" S, 52 deg 34' 59.52\" W, 127.13 m Above Sea Level",
       "duration_s": 34.6,
       "size_bytes": 49930061,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7689.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7689.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people walks through a narrow, overgrown path and emerges into a cleared field with dry brush and irrigation lines.",
+      "description": "A group of people walks through a narrow, overgrown path and emerges into a cleared field with dry brush and irrigation lines.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "vegetation",
+        "field",
+        "irrigation_lines"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        1.442,
+        4.325,
+        7.208,
+        10.092,
+        12.975,
+        15.858,
+        18.742,
+        21.625,
+        24.508,
+        27.392,
+        30.275,
+        33.158
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T02:08:12Z"
     },
     {
       "file": "plot1b/IMG_7683.MOV",
@@ -348,7 +590,31 @@
       "gps_raw": "3 deg 17' 46.32\" S, 52 deg 34' 59.52\" W, 127.603 m Above Sea Level",
       "duration_s": 7.4,
       "size_bytes": 7975587,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7683.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7683.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a sun hat harvests and examines a red fruit from a tree in an outdoor setting. The fruit is a water apple, not cacao.",
+      "description": "A man in a sun hat harvests and examines a red fruit from a tree in an outdoor setting. The fruit is a water apple, not cacao.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "tree",
+        "fruit",
+        "sun hat"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T02:08:22Z"
     },
     {
       "file": "plot1b/IMG_7699.MOV",
@@ -360,7 +626,27 @@
       "gps_raw": "3 deg 17' 45.96\" S, 52 deg 34' 59.52\" W, 126.957 m Above Sea Level",
       "duration_s": 2.9,
       "size_bytes": 4797901,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7699.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranata/IMG_7699.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a dragon fruit cactus growing on a wooden post in a rural outdoor setting with a brick building under construction in the background.",
+      "description": "A handheld video captures a dragon fruit cactus growing on a wooden post in a rural outdoor setting with a brick building under construction in the background.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "dragon fruit cactus",
+        "wooden post",
+        "construction site",
+        "plants"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T02:08:28Z"
     },
     {
       "file": "plot2/IMG_7660.HEIC",
@@ -382,7 +668,49 @@
       "gps_raw": "3 deg 17' 36.60\" S, 52 deg 34' 38.64\" W, 137.299 m Above Sea Level",
       "duration_s": 16.9,
       "size_bytes": 21897178,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7653.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7653.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in an orange shirt walks through a cacao plantation and harvests a ripe pod from a tree.",
+      "description": "A man in an orange shirt walks through a cacao plantation and harvests a ripe pod from a tree.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.704,
+        2.112,
+        3.521,
+        4.929,
+        6.337,
+        7.746,
+        9.154,
+        10.562,
+        11.971,
+        13.379,
+        14.787,
+        16.196
+      ],
+      "frame_times": [
+        0.704,
+        2.112,
+        3.521,
+        4.929,
+        6.337,
+        7.746,
+        9.154,
+        10.562,
+        11.971,
+        13.379,
+        14.787,
+        16.196
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T02:08:49Z"
     },
     {
       "file": "plot2/IMG_7657.HEIC",
@@ -406,7 +734,9 @@
       "size_bytes": 19147109,
       "variety": "B + A",
       "variety_attested_by": "farmer-verbatim",
-      "variety_notes": "farmer names CCN-51 'Ponta Verde'; holds furrowed red-purple pod (B) vs smooth green pods (A)"
+      "variety_notes": "farmer names CCN-51 'Ponta Verde'; holds furrowed red-purple pod (B) vs smooth green pods (A)",
+      "visual_error": "ambiguous: 3 S3 copies of 'IMG_7654.MOV'",
+      "visual_status": "unindexable"
     },
     {
       "file": "plot2/IMG_7663.MOV",
@@ -418,7 +748,41 @@
       "gps_raw": "3 deg 17' 36.96\" S, 52 deg 34' 40.44\" W, 135.253 m Above Sea Level",
       "duration_s": 13.0,
       "size_bytes": 15202198,
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7663.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/rancho-maranta-plot-2/IMG_7663.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men walk through a cacao plantation under a cloudy sky, with one man carrying a harvested cacao pod.",
+      "description": "Two men walk through a cacao plantation under a cloudy sky, with one man carrying a harvested cacao pod.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "plantation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        2.708,
+        3.792,
+        12.458
+      ],
+      "frame_times": [
+        0.542,
+        1.625,
+        2.708,
+        3.792,
+        4.875,
+        5.958,
+        7.042,
+        8.125,
+        9.208,
+        10.292,
+        11.375,
+        12.458
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T02:09:10Z"
     },
     {
       "file": "plot2/IMG_7672.MOV",
@@ -432,7 +796,9 @@
       "size_bytes": 33608139,
       "variety": "A",
       "variety_attested_by": "farmer-verbatim",
-      "variety_notes": "large smooth bright-yellow pod; pest-vs-fungi teaching"
+      "variety_notes": "large smooth bright-yellow pod; pest-vs-fungi teaching",
+      "visual_error": "ambiguous: 2 S3 copies of 'IMG_7672.MOV'",
+      "visual_status": "unindexable"
     },
     {
       "file": "plot2/IMG_7676.MOV",
