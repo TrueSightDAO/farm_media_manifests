@@ -753,7 +753,37 @@
       "transcript_lang": "pt",
       "transcript_chars": 66,
       "transcript": "Ah, fermentação de tanque. Ah, para fazer fermentação. Ok, eu sei.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0924.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0924.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera moves through a cluttered indoor storage area, focusing on large blue plastic water tanks and various tools.",
+      "description": "A handheld camera moves through a cluttered indoor storage area, focusing on large blue plastic water tanks and various tools.",
+      "visual_framing": "medium",
+      "visual_setting": "indoor",
+      "visual_subjects": [
+        "water tank",
+        "boots",
+        "sprayer",
+        "tiled floor",
+        "plastic lid"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.583,
+        1.748,
+        2.913,
+        4.078,
+        5.242,
+        6.408,
+        7.572,
+        8.738,
+        9.902,
+        11.068,
+        12.232,
+        13.398
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T08:32:52Z"
     },
     {
       "file": "IMG_0927.MOV",
@@ -771,7 +801,33 @@
       "transcript_lang": "pt",
       "transcript_chars": 0,
       "transcript": "",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0927.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0927.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a concrete water tank filled with green water and small fish, with cacao trees and lush tropical vegetation in the background.",
+      "description": "A handheld camera pans across a concrete water tank filled with green water and small fish, with cacao trees and lush tropical vegetation in the background.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "water tank",
+        "fish",
+        "cacao trees",
+        "banana leaves",
+        "vegetation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T08:32:57Z"
     },
     {
       "file": "IMG_0928.MOV",
@@ -789,7 +845,28 @@
       "transcript_lang": "pt",
       "transcript_chars": 5,
       "transcript": "Um...",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0928.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0928.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a stone patio featuring two small, heart-shaped or curved pools filled with murky water, surrounded by a balustrade and lush tropical vegetation.",
+      "description": "A handheld camera pans across a stone patio featuring two small, heart-shaped or curved pools filled with murky water, surrounded by a balustrade and lush tropical vegetation.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "pool",
+        "balustrade",
+        "patio",
+        "trees",
+        "water_tank"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T08:33:03Z"
     },
     {
       "file": "IMG_0929.MOV",
@@ -807,7 +884,30 @@
       "transcript_lang": "pt",
       "transcript_chars": 109,
       "transcript": "Eu vou colocar na casa para poder cortar Eu vou colocar para comer, mãe Porque aqui ali é a dúvida De recorde",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0929.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0929.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a yellow shirt and black cap stands in an outdoor area, pointing and then shaking hands with someone off-camera.",
+      "description": "A man in a yellow shirt and black cap stands in an outdoor area, pointing and then shaking hands with someone off-camera.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "handshake",
+        "construction"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T08:33:33Z"
     },
     {
       "file": "IMG_0930.MOV",
@@ -825,7 +925,34 @@
       "transcript_lang": "pt",
       "transcript_chars": 0,
       "transcript": "",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0930.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0930.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures the exterior of a two-story rural house featuring a small statue of Christ on the facade and a pink lower level. The camera pans across the patio area showing a water tank, a hammock, and household items.",
+      "description": "A handheld video captures the exterior of a two-story rural house featuring a small statue of Christ on the facade and a pink lower level. The camera pans across the patio area showing a water tank, a hammock, and household items.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "house",
+        "statue",
+        "water tank",
+        "hammock",
+        "patio"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T08:33:48Z"
     },
     {
       "file": "IMG_0931.MOV",
@@ -843,7 +970,46 @@
       "transcript_lang": "pt",
       "transcript_chars": 108,
       "transcript": "Então essa farmácia é 4 hectares grande, Potentemente produzindo 4 tons de cacao. Oh, 4 tons de cacao a ano.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0931.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0931.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a grey t-shirt and glasses speaks to the camera while standing in a cacao grove where workers are harvesting pods.",
+      "description": "A man in a grey t-shirt and glasses speaks to the camera while standing in a cacao grove where workers are harvesting pods.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao tree",
+        "cacao pod",
+        "worker"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T08:34:05Z"
     },
     {
       "file": "IMG_0932.MOV",
@@ -861,7 +1027,46 @@
       "transcript_lang": "pt",
       "transcript_chars": 287,
       "transcript": "As truques, aí é remédio. Organico. Organico, é. Ali é para contuzões e para verminócio, para vermífigos. Ah, as medicinas. Mericina. Mericina. Tudo fora do tamanho. O que você fez? Eu estou com o fraco. Eu tenho o fraco. Um segundo. Mas você sabe o que é isso? É bom para o digesto. Ok.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0932.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0932.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A group of people are walking through a cacao plantation, observing the trees and tasting fresh cacao beans from a pod.",
+      "description": "A group of people are walking through a cacao plantation, observing the trees and tasting fresh cacao beans from a pod.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_tree",
+        "cacao_pod",
+        "leaf"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        9.092,
+        12.728,
+        16.365,
+        20.002,
+        27.275,
+        34.548,
+        38.185,
+        41.822
+      ],
+      "frame_times": [
+        1.818,
+        5.455,
+        9.092,
+        12.728,
+        16.365,
+        20.002,
+        23.638,
+        27.275,
+        30.912,
+        34.548,
+        38.185,
+        41.822
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T08:34:24Z"
     },
     {
       "file": "IMG_0933.MOV",
@@ -879,7 +1084,33 @@
       "transcript_lang": "pt",
       "transcript_chars": 49,
       "transcript": "um species de cn19, que é basicamente um híbrido.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0933.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0933.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a grey shirt and glasses speaks directly to a handheld camera while standing in a cacao grove. Numerous colorful cacao pods are visible hanging from the trees in the background.",
+      "description": "A man in a grey shirt and glasses speaks directly to a handheld camera while standing in a cacao grove. Numerous colorful cacao pods are visible hanging from the trees in the background.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T08:34:31Z"
     },
     {
       "file": "IMG_0934.MOV",
@@ -897,7 +1128,45 @@
       "transcript_lang": "pt",
       "transcript_chars": 14,
       "transcript": "e é o composto",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0934.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0934.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person walks through a cacao plantation, pointing at a small red cacao pod growing on a tree trunk near some plastic containers.",
+      "description": "A person walks through a cacao plantation, pointing at a small red cacao pod growing on a tree trunk near some plastic containers.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "plastic container"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        1.5,
+        2.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        10.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T08:34:52Z"
     },
     {
       "file": "IMG_0935.MOV",
@@ -915,7 +1184,44 @@
       "transcript_lang": "pt",
       "transcript_chars": 132,
       "transcript": "Então, eles são basicamente todos organicos e utilizam a composta, sabe? Esta é a composta, que é feita de todas as vegetais rojais.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0935.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0935.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man walks through a cacao grove, showing the trees and pods before pointing to a fallen green fruit on the ground.",
+      "description": "A man walks through a cacao grove, showing the trees and pods before pointing to a fallen green fruit on the ground.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_pod",
+        "cacao_tree",
+        "ground"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        9.5,
+        10.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T08:35:08Z"
     },
     {
       "file": "IMG_0936.MOV",
@@ -933,7 +1239,40 @@
       "transcript_lang": "pt",
       "transcript_chars": 27,
       "transcript": "O que é isso? O que é isso?",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0936.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0936.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera moves through a cacao plantation, showing cacao pods growing on trees and a banana plant.",
+      "description": "A handheld camera moves through a cacao plantation, showing cacao pods growing on trees and a banana plant.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao tree",
+        "cacao pod",
+        "banana plant",
+        "foliage"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T08:35:27Z"
     },
     {
       "file": "IMG_0938.MOV",
@@ -951,7 +1290,34 @@
       "transcript_lang": "pt",
       "transcript_chars": 17,
       "transcript": "Aí ele está verde",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0938.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0938.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows several dark reddish-purple cacao pods growing directly on the trunk and branches of a cacao tree in an outdoor plantation. The camera moves slightly, capturing the pods from different angles against a ground covered in dry leaves.",
+      "description": "A handheld video shows several dark reddish-purple cacao pods growing directly on the trunk and branches of a cacao tree in an outdoor plantation. The camera moves slightly, capturing the pods from different angles against a ground covered in dry leaves.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao tree",
+        "cacao pods",
+        "leaves",
+        "ground"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T08:35:34Z"
     },
     {
       "file": "IMG_0939.MOV",
@@ -969,7 +1335,36 @@
       "transcript_lang": "pt",
       "transcript_chars": 0,
       "transcript": "",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0939.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0939.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video pans through a cacao plantation showing numerous ripe and ripening pods hanging from the trees. A person in a yellow shirt walks through the grove, gesturing toward the crop.",
+      "description": "A handheld video pans through a cacao plantation showing numerous ripe and ripening pods hanging from the trees. A person in a yellow shirt walks through the grove, gesturing toward the crop.",
+      "visual_framing": "wide",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao trees",
+        "cacao pods",
+        "person",
+        "plantation"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T08:35:45Z"
     },
     {
       "file": "IMG_0944.MOV",
@@ -987,7 +1382,41 @@
       "transcript_lang": "pt",
       "transcript_chars": 97,
       "transcript": "Então eles traem as leis para que a luz passe a um eficiente lixo para a sintética de fotos. Bom!",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0944.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0944.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans from cut vegetation on the ground up to cacao pods hanging on trees, ending on a group of people standing in a tropical grove.",
+      "description": "A handheld camera pans from cut vegetation on the ground up to cacao pods hanging on trees, ending on a group of people standing in a tropical grove.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao_pod",
+        "person",
+        "tree",
+        "leaves",
+        "palm_tree"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T08:35:59Z"
     },
     {
       "file": "IMG_0950.MOV",
@@ -1005,7 +1434,49 @@
       "transcript_lang": "pt",
       "transcript_chars": 149,
       "transcript": "E depois que essa aqui é uma das roças atípicas, é um exemplo, é difícil encontrar. Não tem na região. Aqui é massa. Eu não sai de dentro, né, velho?",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0950.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0950.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video captures a group of people walking through a tropical farm with banana trees and cacao trees bearing pods. The camera pans from the treetops down to the people and the surrounding vegetation.",
+      "description": "A handheld video captures a group of people walking through a tropical farm with banana trees and cacao trees bearing pods. The camera pans from the treetops down to the people and the surrounding vegetation.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_tree",
+        "cacao_pod",
+        "banana_tree",
+        "palm_tree"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T08:36:19Z"
     },
     {
       "file": "IMG_0951.MOV",
@@ -1023,7 +1494,34 @@
       "transcript_lang": "pt",
       "transcript_chars": 0,
       "transcript": "",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0951.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_0951.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a yellow shirt and cap stands in a cacao grove before the camera tilts down to the leaf-strewn ground.",
+      "description": "A man in a yellow shirt and cap stands in a cacao grove before the camera tilts down to the leaf-strewn ground.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao trees",
+        "cacao pods",
+        "ground"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T08:36:27Z"
     },
     {
       "file": "IMG_0954.MOV",
