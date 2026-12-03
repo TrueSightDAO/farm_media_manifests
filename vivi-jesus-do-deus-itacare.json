@@ -8252,7 +8252,49 @@
       "transcript_lang": "pt",
       "transcript_chars": 14,
       "transcript": "Não, não, não.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1695.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1695.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person is shown tending to cacao beans spread out on a concrete surface for drying. The video captures close-up views of the beans and the person's hands as they inspect and move them.",
+      "description": "A person is shown tending to cacao beans spread out on a concrete surface for drying. The video captures close-up views of the beans and the person's hands as they inspect and move them.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao beans",
+        "drying floor"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        1.535,
+        4.604,
+        7.673,
+        10.742,
+        13.811,
+        16.88,
+        19.95,
+        23.019,
+        26.088,
+        29.157,
+        32.226,
+        35.295
+      ],
+      "frame_times": [
+        1.535,
+        4.604,
+        7.673,
+        10.742,
+        13.811,
+        16.88,
+        19.95,
+        23.019,
+        26.088,
+        29.157,
+        32.226,
+        35.295
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T18:15:56Z"
     },
     {
       "file": "IMG_1696.MOV",
@@ -8270,7 +8312,50 @@
       "transcript_lang": "pt",
       "transcript_chars": 184,
       "transcript": "Não, não vá assim não. Vou por ele agora até morrer, não achei. Hum, hum. Volve ele a ruim, bota o rebanha a perder. Desça aqui, ó. Desça aqui, bota com a calcadona, perdei aí, ó. Hum.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1696.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1696.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Two men are outdoors on a concrete drying floor, manually inspecting and sorting a large spread of cacao beans. They bend down to pick up specific beans, showing them to the camera.",
+      "description": "Two men are outdoors on a concrete drying floor, manually inspecting and sorting a large spread of cacao beans. They bend down to pick up specific beans, showing them to the camera.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "drying floor",
+        "rake"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        2.786,
+        8.357,
+        13.929,
+        19.501,
+        25.072,
+        30.644,
+        36.216,
+        41.787,
+        47.359,
+        52.931,
+        58.502,
+        64.074
+      ],
+      "frame_times": [
+        2.786,
+        8.357,
+        13.929,
+        19.501,
+        25.072,
+        30.644,
+        36.216,
+        41.787,
+        47.359,
+        52.931,
+        58.502,
+        64.074
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T18:16:16Z"
     },
     {
       "file": "IMG_1697.MOV",
@@ -8288,7 +8373,42 @@
       "transcript_lang": "pt",
       "transcript_chars": 60,
       "transcript": "É um que eu sou da manitina, então eles são pegados no sete.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1697.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1697.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld camera pans across a scattering of cacao beans drying on a concrete surface outdoors.",
+      "description": "A handheld camera pans across a scattering of cacao beans drying on a concrete surface outdoors.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao_bean",
+        "concrete"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T18:16:29Z"
     },
     {
       "file": "IMG_1698.MOV",
@@ -8306,7 +8426,44 @@
       "transcript_lang": "pt",
       "transcript_chars": 55,
       "transcript": "Você vê a diferença entre este e este. Muito diferente.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1698.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1698.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld video shows cacao beans being dried on a concrete patio while two workers stand in the background near a building. The camera pans from a close-up of scattered beans to a wide view of a large drying area.",
+      "description": "A handheld video shows cacao beans being dried on a concrete patio while two workers stand in the background near a building. The camera pans from a close-up of scattered beans to a wide view of a large drying area.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "cacao beans",
+        "person",
+        "rake",
+        "building"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T18:16:44Z"
     },
     {
       "file": "IMG_1699.MOV",
@@ -8324,7 +8481,47 @@
       "transcript_lang": "pt",
       "transcript_chars": 37,
       "transcript": "Lily! Ah, de Francia! Não, não é bom!",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1699.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1699.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man outdoors examines and breaks open cacao beans that are being dried on the ground. He picks up a bean from a large spread of drying cacao and splits it to show the internal color.",
+      "description": "A man outdoors examines and breaks open cacao beans that are being dried on the ground. He picks up a bean from a large spread of drying cacao and splits it to show the internal color.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "drying area"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        0.719,
+        2.156,
+        5.031,
+        6.469,
+        7.906,
+        9.344,
+        10.781,
+        13.656,
+        15.094,
+        16.531
+      ],
+      "frame_times": [
+        0.719,
+        2.156,
+        3.594,
+        5.031,
+        6.469,
+        7.906,
+        9.344,
+        10.781,
+        12.219,
+        13.656,
+        15.094,
+        16.531
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T18:17:06Z"
     },
     {
       "file": "IMG_1700.MOV",
@@ -8342,7 +8539,51 @@
       "transcript_lang": "pt",
       "transcript_chars": 4,
       "transcript": "Aham",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1700.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1700.MOV",
+      "visual_attempts": 1,
+      "visual_description": "Workers are seen spreading and sorting cacao beans on a large outdoor drying floor near a house. One worker uses a bucket to collect or distribute beans while others work by hand.",
+      "description": "Workers are seen spreading and sorting cacao beans on a large outdoor drying floor near a house. One worker uses a bucket to collect or distribute beans while others work by hand.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_bean",
+        "bucket",
+        "drying_floor",
+        "house"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        2.811,
+        8.432,
+        14.054,
+        19.676,
+        25.297,
+        30.919,
+        36.541,
+        42.162,
+        47.784,
+        53.406,
+        59.027,
+        64.649
+      ],
+      "frame_times": [
+        2.811,
+        8.432,
+        14.054,
+        19.676,
+        25.297,
+        30.919,
+        36.541,
+        42.162,
+        47.784,
+        53.406,
+        59.027,
+        64.649
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T18:17:20Z"
     },
     {
       "file": "IMG_1701.MOV",
@@ -8360,7 +8601,50 @@
       "transcript_lang": "pt",
       "transcript_chars": 0,
       "transcript": "",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1701.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1701.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a blue long-sleeved shirt and tan pants is tending to cacao beans spread out on a drying floor outdoors. He moves across the drying area, occasionally touching the beans and carrying a black bucket.",
+      "description": "A man in a blue long-sleeved shirt and tan pants is tending to cacao beans spread out on a drying floor outdoors. He moves across the drying area, occasionally touching the beans and carrying a black bucket.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "bucket",
+        "drying floor"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        0.835,
+        2.506,
+        4.177,
+        5.848,
+        7.519,
+        9.19,
+        10.86,
+        12.531,
+        14.202,
+        15.873,
+        17.544,
+        19.215
+      ],
+      "frame_times": [
+        0.835,
+        2.506,
+        4.177,
+        5.848,
+        7.519,
+        9.19,
+        10.86,
+        12.531,
+        14.202,
+        15.873,
+        17.544,
+        19.215
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T18:17:44Z"
     },
     {
       "file": "IMG_1702.MOV",
@@ -8378,7 +8662,47 @@
       "transcript_lang": "pt",
       "transcript_chars": 88,
       "transcript": "É como você faz o gaco amado, grato e branco e consistente. Grato e branco, consistente.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1702.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1702.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A handheld close-up shot shows a person holding a handful of dried cacao beans outdoors, with a drying area and buildings in the background.",
+      "description": "A handheld close-up shot shows a person holding a handful of dried cacao beans outdoors, with a drying area and buildings in the background.",
+      "visual_framing": "close",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_bean",
+        "drying_bed"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "dried_beans",
+      "cacao_visible_frames": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T18:18:05Z"
     },
     {
       "file": "IMG_1707.MOV",
@@ -8396,7 +8720,50 @@
       "transcript_lang": "pt",
       "transcript_chars": 104,
       "transcript": "Eu não sei o que eu estou falando, eu já perguntei para você e senti o vôo lá, para vir o vôo lá em cima",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1707.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1707.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man walks across a large concrete surface covered in cacao beans spread out for drying. The camera pans around him as he moves through the outdoor drying area near several buildings.",
+      "description": "A man walks across a large concrete surface covered in cacao beans spread out for drying. The camera pans around him as he moves through the outdoor drying area near several buildings.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "man",
+        "cacao beans",
+        "drying area",
+        "buildings"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "drying",
+      "cacao_visible_frames": [
+        1.012,
+        3.036,
+        5.06,
+        7.085,
+        9.109,
+        11.133,
+        13.157,
+        15.181,
+        17.205,
+        19.23,
+        21.254,
+        23.278
+      ],
+      "frame_times": [
+        1.012,
+        3.036,
+        5.06,
+        7.085,
+        9.109,
+        11.133,
+        13.157,
+        15.181,
+        17.205,
+        19.23,
+        21.254,
+        23.278
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T18:18:20Z"
     },
     {
       "file": "IMG_1741.MOV",
@@ -8414,7 +8781,49 @@
       "transcript_lang": "pt",
       "transcript_chars": 181,
       "transcript": "Bom dia, bivinho! Rapaz, eu vendi de 960! Eu peguei... Peguei umas duas vezes, boa! Peguei 40 e 2 mil de uma vez, peguei 28 de outra, peguei 25 de outra... Peguei um bocado de feno!",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1741.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1741.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A farmer walks through a cacao plantation, passing by trees with ripe pods hanging from the branches.",
+      "description": "A farmer walks through a cacao plantation, passing by trees with ripe pods hanging from the branches.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "farm tools"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.945,
+        2.835,
+        4.725,
+        8.505,
+        10.395,
+        12.285,
+        14.175,
+        16.065,
+        17.955,
+        19.845,
+        21.735
+      ],
+      "frame_times": [
+        0.945,
+        2.835,
+        4.725,
+        6.615,
+        8.505,
+        10.395,
+        12.285,
+        14.175,
+        16.065,
+        17.955,
+        19.845,
+        21.735
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T18:18:40Z"
     },
     {
       "file": "IMG_1742.MOV",
@@ -8432,7 +8841,25 @@
       "transcript_lang": "pt",
       "transcript_chars": 7,
       "transcript": "Amendo!",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1742.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1742.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person wearing a white shirt, blue jeans, and a black glove holds a pair of red-handled shears near a wire fence.",
+      "description": "A person wearing a white shirt, blue jeans, and a black glove holds a pair of red-handled shears near a wire fence.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "shears",
+        "fence"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T18:18:49Z"
     },
     {
       "file": "IMG_1743.MOV",
@@ -8450,7 +8877,47 @@
       "transcript_lang": "pt",
       "transcript_chars": 173,
       "transcript": "mas o cacau é muito bom, o cacau é gratificante, né? é uma coisa que você se apaixona, você é uma terapia, né? você vai para a academia, aqui não precisa ser para a academia",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1743.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1743.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person uses pruning shears to harvest cacao pods from a tree in an outdoor setting. The camera follows the action from the upper branches down to the lower trunk.",
+      "description": "A person uses pruning shears to harvest cacao pods from a tree in an outdoor setting. The camera follows the action from the upper branches down to the lower trunk.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "cacao pod",
+        "pruning shears",
+        "motorcycle"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.809,
+        2.426,
+        4.044,
+        5.661,
+        12.131,
+        13.749,
+        16.984,
+        18.601
+      ],
+      "frame_times": [
+        0.809,
+        2.426,
+        4.044,
+        5.661,
+        7.279,
+        8.896,
+        10.514,
+        12.131,
+        13.749,
+        15.366,
+        16.984,
+        18.601
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T18:19:10Z"
     },
     {
       "file": "IMG_1744.MOV",
@@ -8468,7 +8935,49 @@
       "transcript_lang": "pt",
       "transcript_chars": 46,
       "transcript": "Guilherme? Hum hum. Pode ir para lá. Aham. Ah.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1744.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1744.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A farmer walks through a cacao plantation and uses pruning shears to cut a small branch from a tree. The video shows the maintenance of cacao trees with visible ripe pods hanging from the trunks.",
+      "description": "A farmer walks through a cacao plantation and uses pruning shears to cut a small branch from a tree. The video shows the maintenance of cacao trees with visible ripe pods hanging from the trunks.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_tree",
+        "cacao_pod",
+        "pruning_shears"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.995,
+        2.986,
+        4.977,
+        6.968,
+        8.959,
+        10.95,
+        12.94,
+        14.931,
+        16.922,
+        18.913,
+        22.895
+      ],
+      "frame_times": [
+        0.995,
+        2.986,
+        4.977,
+        6.968,
+        8.959,
+        10.95,
+        12.94,
+        14.931,
+        16.922,
+        18.913,
+        20.904,
+        22.895
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T18:19:28Z"
     },
     {
       "file": "IMG_1746.MOV",
@@ -8486,7 +8995,44 @@
       "transcript_lang": "pt",
       "transcript_chars": 127,
       "transcript": "e vai ter para falar aham então isso é para retirar o flume de vichas ah, aqui é vou tirar tudo daqui, não é? e vou cortar esse",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1746.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1746.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person in a white shirt and cap uses pruning shears to remove leafy branches from the base of a cacao tree. The video shows the pruning process and the resulting cut branches on the ground.",
+      "description": "A person in a white shirt and cap uses pruning shears to remove leafy branches from the base of a cacao tree. The video shows the pruning process and the resulting cut branches on the ground.",
+      "visual_framing": "mixed",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "pruning shears",
+        "gloves"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.908,
+        4.54,
+        8.171,
+        11.803,
+        13.619,
+        15.435
+      ],
+      "frame_times": [
+        0.908,
+        2.724,
+        4.54,
+        6.355,
+        8.171,
+        9.987,
+        11.803,
+        13.619,
+        15.435,
+        17.25,
+        19.066,
+        20.882
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T18:19:49Z"
     },
     {
       "file": "IMG_1748.MOV",
@@ -8504,7 +9050,50 @@
       "transcript_lang": "pt",
       "transcript_chars": 86,
       "transcript": "Aqui, sempre para cima, não para baixo. Ande seu, você... Boa, ok? Só acus. Para cima.",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1748.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1748.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A man in a white t-shirt and cap harvests cacao pods from trees in a plantation using pruning shears.",
+      "description": "A man in a white t-shirt and cap harvests cacao pods from trees in a plantation using pruning shears.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao_pod",
+        "cacao_tree",
+        "pruning_shears"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "whole_pod",
+      "cacao_visible_frames": [
+        0.67,
+        2.01,
+        3.35,
+        4.69,
+        6.03,
+        7.37,
+        8.71,
+        10.05,
+        11.39,
+        12.73,
+        14.07,
+        15.41
+      ],
+      "frame_times": [
+        0.67,
+        2.01,
+        3.35,
+        4.69,
+        6.03,
+        7.37,
+        8.71,
+        10.05,
+        11.39,
+        12.73,
+        14.07,
+        15.41
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T18:20:10Z"
     },
     {
       "file": "IMG_1749.MOV",
@@ -8522,7 +9111,33 @@
       "transcript_lang": "pt",
       "transcript_chars": 13,
       "transcript": "O que é isso?",
-      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1749.MOV"
+      "raw_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/vivi-jesus-do-deus-itacare/IMG_1749.MOV",
+      "visual_attempts": 1,
+      "visual_description": "A person in a white t-shirt and gloves works at the base of a cacao tree in an outdoor plantation setting.",
+      "description": "A person in a white t-shirt and gloves works at the base of a cacao tree in an outdoor plantation setting.",
+      "visual_framing": "medium",
+      "visual_setting": "outdoor",
+      "visual_subjects": [
+        "person",
+        "cacao tree",
+        "leaves",
+        "gloves"
+      ],
+      "visual_camera": "handheld",
+      "cacao_stage": "none",
+      "frame_times": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "visual_model": "gemini-3-flash-preview",
+      "visual_recorded_at": "2026-12-03T18:20:23Z"
     },
     {
       "file": "IMG_1750.MOV",
