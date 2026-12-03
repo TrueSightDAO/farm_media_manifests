@@ -1,5 +1,10 @@
 {
  "schemaVersion": 1,
+ "hero": {
+  "type": "image",
+  "src": "../../assets/images/farms/rancho-maranta-para-IMG_7624.jpg",
+  "alt": "IMG_7624"
+ },
  "gallery": [
   {
    "type": "youtube",
@@ -10,6 +15,46 @@
    "caption": "plot RM-P1"
   },
   {
+   "type": "image",
+   "src": "../../assets/images/farms/rancho-maranta-para-IMG_7624.jpg",
+   "alt": "IMG_7624"
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/rancho-maranta-para-IMG_7625.jpg",
+   "alt": "IMG_7625"
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/rancho-maranta-para-IMG_7626.jpg",
+   "alt": "IMG_7626"
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/rancho-maranta-para-IMG_7627.jpg",
+   "alt": "IMG_7627"
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/rancho-maranta-para-IMG_7657.jpg",
+   "alt": "IMG_7657"
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/rancho-maranta-para-IMG_7658.jpg",
+   "alt": "IMG_7658"
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/rancho-maranta-para-IMG_7659.jpg",
+   "alt": "IMG_7659"
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/rancho-maranta-para-IMG_7660.jpg",
+   "alt": "IMG_7660"
+  },
+  {
    "type": "youtube",
    "videoId": "BZRo4yPl8us",
    "title": "IMG_7671 (26 s)",
@@ -18,12 +63,37 @@
    "caption": "plot RM-P1"
   },
   {
+   "type": "image",
+   "src": "../../assets/images/farms/rancho-maranta-para-IMG_7678.jpg",
+   "alt": "IMG_7678"
+  },
+  {
    "type": "youtube",
    "videoId": "CQMPvCXaHfs",
    "title": "IMG_7684 (21 s)",
    "latitude": -3.2962,
    "longitude": -52.583,
    "caption": "plot RM-P1"
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/rancho-maranta-para-IMG_7693.jpg",
+   "alt": "IMG_7693"
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/rancho-maranta-para-IMG_7694.jpg",
+   "alt": "IMG_7694"
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/rancho-maranta-para-IMG_7697.jpg",
+   "alt": "IMG_7697"
+  },
+  {
+   "type": "image",
+   "src": "../../assets/images/farms/rancho-maranta-para-IMG_7698.jpg",
+   "alt": "IMG_7698"
   }
  ]
 }
