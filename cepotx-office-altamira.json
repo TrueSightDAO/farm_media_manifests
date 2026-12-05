@@ -373,7 +373,11 @@
       "longitude": -52.2328194444444,
       "duration_s": 0,
       "s3_url": "https://s3.us-east-1.amazonaws.com/media.agroverse.shop/raw/sorting/IMG_7854.HEIC",
-      "source_zip": "sorting.zip"
+      "source_zip": "sorting.zip",
+      "transcription_status": "missing",
+      "transcription_error": "no raw_url/preview_url and no S3 basename match",
+      "visual_error": "no raw_url/preview_url and no file name",
+      "visual_status": "unindexable"
     }
   ],
   "cross_refs": [
