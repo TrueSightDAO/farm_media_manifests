@@ -117,6 +117,36 @@
       "farm_id": "vivi-jesus-do-deus-itacare",
       "manifest": "vivi-jesus-do-deus-itacare.json",
       "updated": "2026-11-29"
+    },
+    {
+      "farm_id": "event-media",
+      "manifest": "event-media.json",
+      "updated": "2026-12-12",
+      "entity_type": "event"
+    },
+    {
+      "farm_id": "la-do-sitio",
+      "manifest": "la-do-sitio.json",
+      "updated": "2026-12-12",
+      "entity_type": "farm"
+    },
+    {
+      "farm_id": "sitio-catarinense-para",
+      "manifest": "sitio-catarinense-para.json",
+      "updated": "2026-12-12",
+      "entity_type": "farm"
+    },
+    {
+      "farm_id": "venue-dr-wang-tcm-retreat",
+      "manifest": "venue-dr-wang-tcm-retreat.json",
+      "updated": "2026-12-12",
+      "entity_type": "venue"
+    },
+    {
+      "farm_id": "venue-puyuan-organic-farm",
+      "manifest": "venue-puyuan-organic-farm.json",
+      "updated": "2026-12-12",
+      "entity_type": "venue"
     }
   ],
   "note": "Index of media manifests (Media Archives Pipeline / MAP). Keyed by entity id per MEDIA_ARCHIVE_PIPELINE.md. `entity_type` (farm|program) added 2026-09-11 (governor decision, thread 25181) — first program entity: crf-anapu-para. `site` entity_type added 2026-09-13 (first non-farm MAP manifest: cepotx-office-altamira, a breaking/sorting site). `partner` entity_type added 2026-10-01 (first partner/venue collection: founderhaus — Founder Haus Startup Summit 2026 activation media, Florianopolis). `facility` entity_type added 2026-10-25 (first facility/exporter-warehouse collection: facility-black-king-warehouse — Black King export warehouse, Ilhéus BA; outfitting, strapping and weigh-in point for the 2026-10 air freight to San Francisco, AWB 047-3175 3223)."
