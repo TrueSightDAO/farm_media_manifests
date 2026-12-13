@@ -173,5 +173,58 @@
     "farm": "Fazenda Sao Jorge (Itajuipe, Bahia)",
     "cooperative": "Cooperativa Cabruca Sul Bahia (@coopercabrucasulbahia)",
     "introduced_by": "@orlantildes4"
+  },
+  "qa": {
+    "performed": "2026-12-13",
+    "performed_by": "sophia@truesight.me",
+    "timing_note": "QA ran AFTER distribution to Instagram and TikTok; the defects below shipped to both platforms.",
+    "visual": {
+      "method": "ffmpeg frame extraction (t=2,20,45,65s) + gemini_visual_qa image path",
+      "frames_checked": 4,
+      "passed": 3,
+      "findings": [
+        "title card truncated: renders 'Sao Jorge: Beans to Ceremoni' (clipped)",
+        "Agroverse logo present on title card only; absent from body frames",
+        "captions burned in and legible throughout; pt->en translation working"
+      ],
+      "tool_gap": "gemini_visual_qa video path failed deterministically (\"response was not parseable JSON\") on this H.264 master; the image path succeeded"
+    },
+    "audio": {
+      "method": "reel_audio_qa (ebur128 + Gemini listening pass)",
+      "verdict": "WARN",
+      "master": {
+        "integrated_lufs": -18.98,
+        "true_peak_dbtp": -0.81
+      },
+      "share_9mb": {
+        "integrated_lufs": -15.6,
+        "true_peak_dbtp": 1.04,
+        "defect": "true peak exceeds 0 dBFS - inter-sample clipping"
+      },
+      "share": {
+        "integrated_lufs": -15.46,
+        "true_peak_dbtp": 0.36,
+        "defect": "true peak exceeds 0 dBFS - inter-sample clipping"
+      },
+      "field_caveat": "the top-level audio.integrated_lufs of -16.0 describes the normalised share copies only; the archived master measures -18.98 LUFS",
+      "findings": [
+        "two abrupt cuts at 00:09 and 00:27",
+        "master is 2.7 LU below the -16.0 target"
+      ],
+      "not_a_defect": "no voiceover track - raw camera audio with burned-in captions is by design (see notes)"
+    },
+    "caption_errors_shipped": {
+      "note": "known_asr_errors were recorded in captions.known_asr_errors but not corrected before captions were burned in; they are irreversible on the distributed copies.",
+      "errors": [
+        "our Milan -> our land",
+        "renewing facility -> winnowing facility",
+        "Neap Kakao -> nib cacao"
+      ]
+    },
+    "remediation": [
+      "add a true-peak limiter (-tp -1.5) to the share encode and record true_peak_dbtp in the manifest",
+      "shorten the title string or widen its box so it does not clip",
+      "apply known_asr_errors as a correction pass BEFORE burning captions"
+    ]
   }
 }
