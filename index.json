@@ -119,6 +119,12 @@
       "updated": "2026-11-29"
     },
     {
+      "farm_id": "sao-jorge-beans-to-ceremonial-agroverse-v1",
+      "manifest": "generated/sao-jorge-beans-to-ceremonial-agroverse-v1.json",
+      "updated": "2026-12-13",
+      "entity_type": "generated"
+    },
+    {
       "farm_id": "event-media",
       "manifest": "event-media.json",
       "updated": "2026-12-12",
