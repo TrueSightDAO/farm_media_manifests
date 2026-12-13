@@ -1,0 +1,169 @@
+{
+  "schema": "farm-media-manifest/generated/v1",
+  "schemaVersion": 1,
+  "entity_type": "generated",
+  "generated_id": "sao-jorge-beans-to-ceremonial-agroverse-v1",
+  "title": "Fazenda Sao Jorge: Beans to Ceremonial Cacao",
+  "variant": "agroverse",
+  "version": 1,
+  "scope": "field",
+  "created": "2026-12-13",
+  "created_by": "Sophia Truesight (admin+sophia@truesight.me)",
+  "produced_with": "reel_factory (python -m app.reel_factory render -> verify)",
+  "cut_file": "cuts/sao-jorge-beans-to-ceremonial/agroverse/v1.json",
+  "cut_schema": "reel-factory/cut/v1",
+  "duration_seconds": 69.5,
+  "beat_count": 12,
+  "artifacts": {
+    "master": {
+      "file": "sao-jorge-beans-to-ceremonial-agroverse-v1-master.mp4",
+      "s3_key": "generated/sao-jorge-beans-to-ceremonial-agroverse-v1-master.mp4",
+      "bytes": 68220951,
+      "sha256": "8a58277f6af46852783799422f65c8199a26971b1c3646476972830b3ef15904",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "duration_seconds": 69.52
+    },
+    "share": {
+      "file": "sao-jorge-reel-9mb.mp4",
+      "s3_key": "generated/sao-jorge-beans-to-ceremonial-agroverse-v1-share.mp4",
+      "bytes": 8499956,
+      "sha256": "f529e4cc45772e6b8d2e56fb3f753fdbee469893bdf2d16b5a2294a3747acce3",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "duration_seconds": 69.89
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "s3_key": "generated/sao-jorge-beans-to-ceremonial-agroverse-v1-poster.jpg",
+      "bytes": 64933,
+      "sha256": "165a0896f2f0718aa8b437dae67d99ad059ab18a04e7abf64cfb0a01ad21f5cb",
+      "width": 1080,
+      "height": 1920,
+      "fps": "25/1",
+      "duration_seconds": null
+    }
+  },
+  "captions": {
+    "source": "reel_factory.captions (faster-whisper, task=translate pt->en) on each beat's own audio",
+    "hand_authored": false,
+    "known_asr_errors": [
+      "our Milan -> our land",
+      "Neap Kakao/raw kakao -> nib cacao",
+      "renewing facility -> winnowing facility",
+      "loaning area -> loading area",
+      "beat 10 garbled"
+    ]
+  },
+  "branding": {
+    "logos": [
+      "agroverse_logo.png"
+    ],
+    "variant_lock": "assert_variant_logo passed",
+    "watermark": false
+  },
+  "audio": {
+    "integrated_lufs": -16.0,
+    "encoding_note": "share copy normalised to -16 LUFS for social"
+  },
+  "render_assertions": {
+    "passed": 7,
+    "failed": 0
+  },
+  "provenance": {
+    "entity_id": "fazenda-sao-jorge-bahia",
+    "provenance_class": "field",
+    "source_bucket": "s3://media.agroverse.shop/raw/fazenda-sao-jorge-bahia/",
+    "source_clips": [
+      {
+        "beat": 1,
+        "clip": "IMG_8521.MOV",
+        "in_point": 0.43,
+        "duration": 9.0
+      },
+      {
+        "beat": 2,
+        "clip": "IMG_8531.MOV",
+        "in_point": 0.18,
+        "duration": 7.0
+      },
+      {
+        "beat": 3,
+        "clip": "IMG_8535.MOV",
+        "in_point": 0.0,
+        "duration": 5.0
+      },
+      {
+        "beat": 4,
+        "clip": "IMG_1646.MOV",
+        "in_point": 20.5,
+        "duration": 6.0
+      },
+      {
+        "beat": 5,
+        "clip": "IMG_8545.MOV",
+        "in_point": 0.08,
+        "duration": 7.0
+      },
+      {
+        "beat": 6,
+        "clip": "IMG_8547.MOV",
+        "in_point": 0.88,
+        "duration": 8.0
+      },
+      {
+        "beat": 7,
+        "clip": "IMG_8543.MOV",
+        "in_point": 0.0,
+        "duration": 7.0
+      },
+      {
+        "beat": 8,
+        "clip": "IMG_8524.MOV",
+        "in_point": 0.3,
+        "duration": 4.5
+      },
+      {
+        "beat": 9,
+        "clip": "IMG_8559.MOV",
+        "in_point": 0.0,
+        "duration": 4.0
+      },
+      {
+        "beat": 10,
+        "clip": "IMG_8557.MOV",
+        "in_point": 3.5,
+        "duration": 3.0
+      },
+      {
+        "beat": 11,
+        "clip": "IMG_1646.MOV",
+        "in_point": 29.5,
+        "duration": 4.0
+      },
+      {
+        "beat": 12,
+        "clip": "IMG_1659.MOV",
+        "in_point": 53.5,
+        "duration": 5.0
+      }
+    ]
+  },
+  "notes": "Real archive footage, 2023-09-21 processing walkthrough + 2023-06-06 roasting/tasting. Captions derived from each beat's own audio via reel_factory.captions (faster-whisper, pt->en translate).",
+  "social_distribution": [
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/share/ELlOAly5a",
+      "posted": "2026-12-13",
+      "caption": "shared the cacao from #saojosefazenda from @coopercabrucasulbahia network introduced by @orlantildes4 today at the #boondockersbash this morning",
+      "posted_by": "Gary Teh"
+    }
+  ],
+  "attribution": {
+    "farm": "Fazenda Sao Jorge (Itajuipe, Bahia)",
+    "cooperative": "Cooperativa Cabruca Sul Bahia (@coopercabrucasulbahia)",
+    "introduced_by": "@orlantildes4"
+  }
+}
